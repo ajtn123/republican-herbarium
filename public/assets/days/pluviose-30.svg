@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="pluviose30-title pluviose30-desc">
+  <title id="pluviose30-title">Traîneau — wooden freight sledge</title>
+  <desc id="pluviose30-desc">A simple eighteenth-century rural freight sledge in three-quarter view. Two parallel steam-bent wooden runners turn upward at the front, beneath a low platform of five weathered planks. Pegged timber crossmembers and short risers carry the platform. Thin wrought-iron shoes protect the runners, and a modest rope bridle is tied to the two raised noses. Pale wood grain, end grain, mortises and muted iron fastenings describe its working construction.</desc>
+  <defs>
+    <linearGradient id="pluviose30-runner" x1="163" y1="162" x2="171" y2="193" gradientUnits="userSpaceOnUse"><stop stop-color="#c4b797" stop-opacity=".9"/><stop offset=".46" stop-color="#b4a583" stop-opacity=".94"/><stop offset="1" stop-color="#97886b"/></linearGradient>
+    <linearGradient id="pluviose30-near-runner" x1="194" y1="222" x2="204" y2="258" gradientUnits="userSpaceOnUse"><stop stop-color="#cebea0" stop-opacity=".92"/><stop offset=".45" stop-color="#bba98a"/><stop offset="1" stop-color="#9e8e72"/></linearGradient>
+    <linearGradient id="pluviose30-deck" x1="167" y1="132" x2="202" y2="207" gradientUnits="userSpaceOnUse"><stop stop-color="#dbd0b6" stop-opacity=".9"/><stop offset=".48" stop-color="#cfc1a3" stop-opacity=".91"/><stop offset="1" stop-color="#bdaf91" stop-opacity=".94"/></linearGradient>
+    <linearGradient id="pluviose30-sill" x1="196" y1="207" x2="203" y2="228" gradientUnits="userSpaceOnUse"><stop stop-color="#b3a386"/><stop offset=".5" stop-color="#bdae90"/><stop offset="1" stop-color="#93846a"/></linearGradient>
+    <linearGradient id="pluviose30-crossbeam" x1="122" y1="204" x2="137" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#b9aa8b"/><stop offset=".5" stop-color="#a49476"/><stop offset="1" stop-color="#8d8066"/></linearGradient>
+    <linearGradient id="pluviose30-iron" x1="97" y1="263" x2="103" y2="276" gradientUnits="userSpaceOnUse"><stop stop-color="#a09d8e"/><stop offset=".5" stop-color="#797c70"/><stop offset="1" stop-color="#626b61"/></linearGradient>
+    <clipPath id="pluviose30-deck-clip"><path d="M84 167L244 111L290 171L130 227Z"/></clipPath>
+  </defs>
+
+  <!-- Only a few faint contact marks suggest the ground beneath the skids. -->
+  <g stroke="#9eaa9c" stroke-width=".8" opacity=".25"><path d="M134 290C157 289 181 281 198 274M230 263L270 249M85 230L107 224M283 246L309 237"/></g>
+
+  <!-- Far runner: a continuous curved timber, with a narrow iron wearing shoe. -->
+  <path d="M58 156C49 157 47 169 48 183C49 202 59 217 75 223Q82 226 92 222L274 159L270 148L89 211C80 214 72 213 66 205C58 196 55 184 58 170Q61 162 58 156Z" fill="url(#pluviose30-runner)" stroke="#716751" stroke-width="1.45"/>
+  <path d="M58 156L63 160C64 165 62 170 62 177C61 190 65 201 73 207C77 211 83 211 89 209L270 146L270 148L89 211C80 214 72 213 66 205C58 196 55 184 58 170Q61 162 58 156Z" fill="#ded0af" stroke="#81755b" stroke-width=".8"/>
+  <path d="M48 184C50 203 60 219 76 224Q83 227 93 223L274 160L274 156L92 219Q83 223 76 220C62 215 52 201 51 184Z" fill="#8f9383" stroke="#636c5e" stroke-width=".85"/>
+  <path d="M53 170C50 183 55 202 65 212Q77 224 92 218L267 157M56 166C54 174 54 184 56 190M70 214C77 220 85 219 92 216M103 214L133 203M150 198L185 186M204 180L240 167" stroke="#e0d2b4" stroke-width=".65" opacity=".8"/>
+  <path d="M52 180C52 194 58 206 68 214M84 217L115 207M126 203L161 191M177 186L212 174M230 168L263 156" stroke="#8a795c" stroke-width=".65"/>
+  <g stroke="#766d57" stroke-width=".48" opacity=".75"><path d="M53 194L57 196M57 204L62 206M66 215L71 215M103 217L111 214M145 202L153 199M188 188L196 185M233 172L241 169M259 163L267 160"/></g>
+
+  <!-- Short risers fit into the runners and the two transverse beams above. -->
+  <path d="M105 179L117 177L121 209L109 214Z" fill="#ad9c7d" stroke="#756b53" stroke-width="1.15"/>
+  <path d="M117 177L123 181L127 207L121 209Z" fill="#928367" stroke="#746a52" stroke-width=".8"/>
+  <path d="M217 140L228 138L233 169L221 174Z" fill="#ad9d7e" stroke="#746a52" stroke-width="1.1"/>
+  <path d="M228 138L234 142L239 167L233 169Z" fill="#918266" stroke="#746a52" stroke-width=".8"/>
+  <path d="M109 184L113 207M113 183L117 204M222 146L226 167M227 146L230 162" stroke="#d1c09d" stroke-width=".7"/>
+  <path d="M114 187L117 200M225 149L228 161" stroke="#82745a" stroke-width=".6"/>
+
+  <!-- Crossmembers are mortised into the long sills and project slightly at the sides. -->
+  <path d="M103 176L116 171L163 231L150 237Z" fill="#c4b492" stroke="#776b52" stroke-width="1.1"/>
+  <path d="M103 176L150 237L150 249L103 188Z" fill="url(#pluviose30-crossbeam)" stroke="#72674f" stroke-width="1.3"/>
+  <path d="M150 237L163 231L163 243L150 249Z" fill="#97886b" stroke="#72674f" stroke-width=".9"/>
+  <path d="M216 137L229 132L277 192L264 198Z" fill="#c1b18f" stroke="#776b52" stroke-width="1.1"/>
+  <path d="M216 137L264 198L264 210L216 149Z" fill="url(#pluviose30-crossbeam)" stroke="#72674f" stroke-width="1.3"/>
+  <path d="M264 198L277 192L277 204L264 210Z" fill="#94866a" stroke="#72674f" stroke-width=".9"/>
+  <g stroke="#7d6e54" stroke-width=".58"><path d="M108 184L121 201M127 208L144 230M108 180L120 195M134 219L147 237M220 145L234 164M241 172L258 195M224 144L232 154M248 178L259 192"/></g>
+  <g stroke="#d4c19e" stroke-width=".65" opacity=".8"><path d="M109 186L124 205M132 215L145 232M222 147L239 170M247 181L259 197M155 239L160 237M269 200L274 198"/></g>
+  <g fill="#7e7259" stroke="#cfbd9a" stroke-width=".5"><ellipse cx="114" cy="186" rx="1.7" ry="2" transform="rotate(-35 114 186)"/><ellipse cx="225" cy="148" rx="1.7" ry="2" transform="rotate(-35 225 148)"/></g>
+
+  <!-- Near risers remain visible in the open space beneath the shallow deck. -->
+  <path d="M148 240L160 236L165 269L153 275Z" fill="#bcaa89" stroke="#746850" stroke-width="1.2"/>
+  <path d="M160 236L166 240L171 267L165 269Z" fill="#95866a" stroke="#746850" stroke-width=".85"/>
+  <path d="M261 201L273 197L278 230L266 236Z" fill="#b8a688" stroke="#746850" stroke-width="1.2"/>
+  <path d="M273 197L279 201L284 228L278 230Z" fill="#94846a" stroke="#746850" stroke-width=".85"/>
+  <path d="M152 247L156 269M157 247L160 264M265 208L269 230M270 208L273 224" stroke="#ddc9a5" stroke-width=".7"/>
+  <path d="M155 251L158 262M268 212L270 224M163 246L166 262M276 207L280 224" stroke="#82745a" stroke-width=".65"/>
+  <g fill="#786f56" stroke="#d0bd98" stroke-width=".6"><ellipse cx="156.2" cy="250.5" rx="2" ry="2.5" transform="rotate(-10 156.2 250.5)"/><ellipse cx="269" cy="211.5" rx="2" ry="2.5" transform="rotate(-10 269 211.5)"/></g>
+
+  <!-- The second runner is parallel to the first, including its upturned nose. -->
+  <path d="M102 216C93 217 91 229 92 243C93 262 103 277 119 283Q126 286 136 282L318 219L314 208L133 271C124 274 116 273 110 265C102 256 99 244 102 230Q105 222 102 216Z" fill="url(#pluviose30-near-runner)" stroke="#6f654e" stroke-width="1.55"/>
+  <path d="M102 216L107 220C108 225 106 230 106 237C105 250 109 261 117 267C121 271 127 271 133 269L314 206L314 208L133 271C124 274 116 273 110 265C102 256 99 244 102 230Q105 222 102 216Z" fill="#e1d1ae" stroke="#817358" stroke-width=".85"/>
+  <path d="M92 244C94 263 104 279 120 284Q127 287 137 283L318 220L318 216L136 279Q127 283 120 280C106 275 96 261 95 244Z" fill="url(#pluviose30-iron)" stroke="#61695d" stroke-width="1"/>
+  <path d="M97 230C94 243 99 262 109 272Q121 284 136 278L311 217" stroke="#e1d1af" stroke-width=".8"/>
+  <path d="M98 227C96 238 98 249 102 257M116 275C122 279 128 278 135 276M146 274L178 263M193 258L226 246M242 241L276 229M286 226L308 218" stroke="#8e7c5f" stroke-width=".68"/>
+  <path d="M101 226C99 233 99 240 100 246M109 266C115 274 123 276 132 273M145 276L166 269M181 263L205 254M221 249L248 240M265 234L291 225" stroke="#e7d9bd" stroke-width=".6" opacity=".8"/>
+  <path d="M96 247C99 263 109 278 122 281Q129 284 137 281L314 220" stroke="#b3b2a1" stroke-width=".6"/>
+  <path d="M210 252C213 248 223 246 228 247C224 251 215 254 210 252ZM207 251C212 245 224 243 232 245M208 255C217 257 230 251 234 248" stroke="#8b795d" stroke-width=".55"/>
+  <g stroke="#776b53" stroke-width=".47" opacity=".8"><path d="M96 252L101 254M100 263L105 264M108 274L113 273M119 279L123 277M145 280L152 277M173 270L182 267M192 263L200 260M246 244L254 241M274 234L283 231M299 225L307 222M310 212L315 215"/></g>
+  <g fill="#696e60" stroke="#c4bfa8" stroke-width=".4"><ellipse cx="102.5" cy="265" rx="1.1" ry="1.45" transform="rotate(-30 102.5 265)"/><ellipse cx="146" cy="279.2" rx="1.2" ry=".85" transform="rotate(-19 146 279.2)"/><ellipse cx="247" cy="244" rx="1.2" ry=".85" transform="rotate(-19 247 244)"/><ellipse cx="307" cy="223" rx="1.1" ry=".8" transform="rotate(-19 307 223)"/></g>
+
+  <!-- Two long sills carry the five boards; the near sill exposes pegged joinery. -->
+  <path d="M84 174L244 118L246 131L86 187Z" fill="#a29478" stroke="#766b54" stroke-width="1.15"/>
+  <path d="M130 234L290 178L292 191L132 247Z" fill="url(#pluviose30-sill)" stroke="#71664f" stroke-width="1.35"/>
+  <path d="M130 234L132 247L122 241L120 228Z" fill="#9c8d70" stroke="#71664f" stroke-width=".85"/>
+  <path d="M136 237L173 224M184 220L216 209M230 204L283 185M138 242L161 234M174 230L204 219M219 214L248 204M260 200L285 191" stroke="#7d6d53" stroke-width=".62"/>
+  <path d="M136 236L165 226M202 213L228 204M245 198L282 185" stroke="#ddcaa7" stroke-width=".68"/>
+  <path d="M204 217C208 212 216 210 221 211C217 215 210 219 204 217ZM201 217C204 211 216 207 225 209M203 220C212 222 223 216 227 212" stroke="#857559" stroke-width=".53"/>
+  <g fill="#9c8b6e" stroke="#72654f" stroke-width=".65"><path d="M145 230L156 226L158 240L147 244Z"/><path d="M258 191L269 187L271 201L260 205Z"/></g>
+  <g fill="#73694f" stroke="#d3c09a" stroke-width=".6"><ellipse cx="151.5" cy="235" rx="2" ry="2.3" transform="rotate(-18 151.5 235)"/><ellipse cx="264.5" cy="196" rx="2" ry="2.3" transform="rotate(-18 264.5 196)"/></g>
+  <g stroke="#75694f" stroke-width=".45" opacity=".7"><path d="M137 243L141 245M164 233L168 235M170 231L174 233M238 207L242 209M245 204L249 206M280 192L285 194"/></g>
+
+  <!-- The low platform has solid thickness, with all plank ends exposed at the front. -->
+  <path d="M84 167L130 227L130 234L84 174Z" fill="#b4a284" stroke="#756a51" stroke-width="1.1"/>
+  <path d="M130 227L290 171L290 178L130 234Z" fill="#bbaa8b" stroke="#756a51" stroke-width="1.1"/>
+  <path d="M84 167L244 111L290 171L130 227Z" fill="url(#pluviose30-deck)" stroke="#766b52" stroke-width="1.45"/>
+  <g clip-path="url(#pluviose30-deck-clip)">
+    <path d="M93.2 179L253.2 123L262.4 135L102.4 191Z" fill="#ded1b3" fill-opacity=".48"/>
+    <path d="M111.6 203L271.6 147L280.8 159L120.8 215Z" fill="#b6a98e" fill-opacity=".23"/>
+    <g stroke="#8e7e62" stroke-width=".8"><path d="M93.2 179L253.2 123M102.4 191L262.4 135M111.6 203L271.6 147M120.8 215L280.8 159"/></g>
+    <g stroke="#f0e4c9" stroke-width=".6" opacity=".75"><path d="M94.7 179.6L252.4 124.4M104 191.6L261.6 136.4M113.2 203.6L270.8 148.4M122.4 215.6L280 160.4"/></g>
+    <g stroke="#9a886a" stroke-width=".58" opacity=".86">
+      <path d="M93 169C113 163 131 155 151 150M164 145L196 134M208 130L238 120M97 173L126 163M141 158C159 151 179 145 193 140M207 135L240 124"/>
+      <path d="M101 183C119 176 136 172 150 166M163 162L185 154M198 150L243 134M105 187L125 180M139 175L170 164M183 160L215 149M230 144L248 138"/>
+      <path d="M112 196C128 191 142 186 156 180M171 175L201 165M214 160L254 146M113 199L138 190M149 188L175 178M188 174L218 164M233 159L260 149"/>
+      <path d="M120 209L149 199M163 194C178 188 190 185 204 180M219 175L245 165M257 162L268 158M124 212L145 205M160 200L185 191M199 187L230 176M244 172L270 163"/>
+      <path d="M130 222C146 216 163 212 180 205M193 201L224 190M237 186L277 172M133 225L156 216M169 213L195 204M214 197L243 187M255 183L281 174"/>
+      <path d="M150 167C154 162 162 159 169 160C165 165 156 168 150 167ZM147 166C151 160 164 155 174 157M148 171C158 172 171 165 177 160"/>
+      <path d="M220 180C225 174 235 171 242 172C237 177 227 181 220 180ZM217 180C222 173 235 167 247 169M220 184C231 185 245 177 249 172"/>
+    </g>
+    <g stroke="#eee0c0" stroke-width=".65" opacity=".83"><path d="M102 170L132 159M152 152L175 144M201 136L224 128M112 181L139 171M179 158L209 148M222 144L242 137M120 195L145 187M164 180L187 172M219 160L249 150M133 208L156 200M182 191L207 182M256 165L273 159M142 222L170 211M194 203L213 197M244 186L273 176"/></g>
+    <g stroke="#8b7b61" stroke-width=".45" opacity=".64"><path d="M95 170L101 168M115 166L124 163M176 140L187 136M219 124L229 121M111 182L119 179M179 155L188 152M222 143L231 140M134 190L142 187M173 180L183 177M238 152L247 149M146 202L155 199M184 184L194 181M260 161L267 158M146 218L153 215M186 205L194 202M258 179L266 176"/></g>
+  </g>
+  <path d="M93.2 179L93.2 186M102.4 191L102.4 198M111.6 203L111.6 210M120.8 215L120.8 222" stroke="#817053" stroke-width=".8"/>
+  <g stroke="#8a785c" stroke-width=".48"><path d="M86 172L90 174M88 176L92 179M95 185L99 187M97 189L101 191M104 197L109 200M107 203L111 205M114 210L118 213M116 215L120 217M123 223L128 226M125 228L129 230"/></g>
+  <g fill="#8d8064" stroke="#f0dfbc" stroke-width=".45"><ellipse cx="102" cy="166.8" rx="1.15" ry="1.5" transform="rotate(-36 102 166.8)"/><ellipse cx="120.5" cy="191" rx="1.15" ry="1.5" transform="rotate(-36 120.5 191)"/><ellipse cx="139" cy="215.2" rx="1.15" ry="1.5" transform="rotate(-36 139 215.2)"/><ellipse cx="230" cy="122" rx="1.15" ry="1.5" transform="rotate(-36 230 122)"/><ellipse cx="248.5" cy="146.2" rx="1.15" ry="1.5" transform="rotate(-36 248.5 146.2)"/><ellipse cx="267" cy="170.5" rx="1.15" ry="1.5" transform="rotate(-36 267 170.5)"/></g>
+
+  <!-- Simple iron nose straps hold the towing bridle; no ornamental scrollwork. -->
+  <path d="M49 173L58 174L58 182L49 181Z" fill="#929384" stroke="#646c5f" stroke-width=".9"/>
+  <path d="M93 233L102 234L102 242L93 241Z" fill="#969587" stroke="#646c5f" stroke-width=".95"/>
+  <g stroke="#c1bcaa" stroke-width=".55"><path d="M51 175L56 176M95 235L100 236"/></g>
+  <g fill="#646b5e" stroke="#d1c9ae" stroke-width=".4"><circle cx="53.5" cy="177.8" r="1.05"/><circle cx="97.5" cy="237.8" r="1.05"/></g>
+  <path d="M51 179C43 195 39 211 40 226C57 238 77 244 96 241" stroke="#887958" stroke-width="2.5"/>
+  <path d="M51 179C43 195 39 211 40 226C57 238 77 244 96 241" stroke="#d2c09a" stroke-width="1.1"/>
+  <path d="M39 226C36 234 33 244 34 251C35 258 39 261 43 258C47 255 44 248 39 250" stroke="#887958" stroke-width="2.6"/>
+  <path d="M39 226C36 234 33 244 34 251C35 258 39 261 43 258C47 255 44 248 39 250" stroke="#d2c09a" stroke-width="1.05"/>
+  <path d="M48 181L53 183M47 184L51 186M94 239L98 243M91 241L95 245M37 224L42 227M37 227L42 230" stroke="#796f53" stroke-width="1.3"/>
+  <g stroke="#7d7257" stroke-width=".55"><path d="M45 194L48 196M42 204L45 206M40 216L42 218M49 232L50 235M61 237L61 240M74 240L74 243M86 240L86 243M35 238L38 240M33 247L36 249M35 256L38 255"/></g>
+</svg>

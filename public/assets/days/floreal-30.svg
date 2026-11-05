@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="floreal-30-title floreal-30-desc">
+  <title id="floreal-30-title">Houlette — shepherd’s hooked staff</title>
+  <desc id="floreal-30-desc">A long, slender ash staff laid diagonally, with a plain open crook of hand-forged iron at its upper end. The small inward-returning hook has a rounded working tip and joins the natural wooden shaft through a tapered, riveted socket. Uneven longitudinal grain, two small branch knots, rubbed wood and a short worn foot ferrule describe a practical eighteenth-century shepherd’s implement. Fine umber engraving and translucent brown and grey-green washes on a transparent ground.</desc>
+  <defs>
+    <linearGradient id="floreal-30-ash" x1="-5" y1="40" x2="5" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8f7956" stop-opacity=".91"/><stop offset=".24" stop-color="#c3ad86" stop-opacity=".85"/><stop offset=".49" stop-color="#d4bd94" stop-opacity=".77"/><stop offset=".75" stop-color="#b6a078" stop-opacity=".87"/><stop offset="1" stop-color="#8e7b59" stop-opacity=".93"/>
+    </linearGradient>
+    <linearGradient id="floreal-30-iron" x1="-5" y1="-125" x2="46" y2="-115" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5f675b"/><stop offset=".29" stop-color="#949584" stop-opacity=".94"/><stop offset=".58" stop-color="#858a79" stop-opacity=".9"/><stop offset="1" stop-color="#5e695a"/>
+    </linearGradient>
+    <linearGradient id="floreal-30-socket" x1="-6" y1="-85" x2="6" y2="-85" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#586252"/><stop offset=".37" stop-color="#92917d"/><stop offset=".57" stop-color="#9b9985"/><stop offset="1" stop-color="#596454"/>
+    </linearGradient>
+    <clipPath id="floreal-30-shaft-clip"><path d="M-3.8-83Q-.5-86 3.8-83C4.2-53 3-26 3.5 3C4.4 29 3.3 58 4 87C4.9 114 5 139 5.6 165Q5.4 170 .6 170Q-4.1 170-4.3 166C-4.8 139-5.7 112-5.4 87C-5.3 59-4.7 33-4.5 5C-4.3-27-4.2-55-3.8-83Z"/></clipPath>
+  </defs>
+  <g transform="translate(182 169) rotate(32)">
+    <!-- Continuous ash pole, gently uneven in thickness rather than machine turned. -->
+    <path d="M-3.8-83Q-.5-86 3.8-83C4.2-53 3-26 3.5 3C4.4 29 3.3 58 4 87C4.9 114 5 139 5.6 165Q5.4 170 .6 170Q-4.1 170-4.3 166C-4.8 139-5.7 112-5.4 87C-5.3 59-4.7 33-4.5 5C-4.3-27-4.2-55-3.8-83Z" fill="url(#floreal-30-ash)" stroke="#76664c" stroke-width="1.18"/>
+    <g clip-path="url(#floreal-30-shaft-clip)">
+      <path d="M-1.6-73C-2.3-47-1.7-26-1.7-7M-1.5 3C-2 20-1.2 36-1.7 52M-1.6 70C-2 91-.9 116-.8 133M-.7 144L.5 165" stroke="#e0c9a1" stroke-width=".86" opacity=".82"/>
+      <g stroke="#8c7753" stroke-width=".57" opacity=".78">
+        <path d="M.7-75C1.6-58 .3-43 .9-27M1-17C1.4-6 .7 6 1.7 18M1.6 25C2.8 37 1.9 50 1.6 58M1.8 69C2.6 89 2.4 104 3 116M2.4 128L3.4 148M3.3 154L3.8 163M-3.1-65L-3.1-45M-3.2-35L-3.4-13M-3.2-3L-3.6 16M-3.5 29L-3.7 46M-3.7 79L-3.6 98M-3.7 108L-3.2 128M-3.1 140L-2.4 161"/>
+        <path d="M-.3 64C-2.5 62-2.8 56-.7 53C1.2 54 1.9 61-.3 64ZM-1.7 50C-4.4 54-4 63-1.4 68M.4 49C3.8 54 3.7 63 1.5 68"/>
+        <path d="M-.1-22C-1.6-24-1.8-28-.3-30C1.4-28 1.5-24-.1-22ZM-1.6-33C-3.3-29-3-23-1.1-19M.7-32C2.8-28 2.7-23 1.4-19"/>
+      </g>
+      <g stroke="#776348" stroke-width=".45" opacity=".58">
+        <path d="M3.1-64L3-54M-3.8-17L-3.9-7M2.8 2L2.9 12M-3.9 35L-4 44M3.5 80L3.8 92M-4.5 91L-4.4 104M3.7 115L3.9 123M-3.7 132L-3.4 142M1.7 148L2 158"/>
+        <path d="M-4-55L-2.9-53M-4-48L-2.9-46M-4.1 25L-2.9 27M-4.1 33L-2.9 35M-4.4 113L-3.1 115M-4.1 121L-2.8 123M3.1 100L4.1 102M3.4 108L4.4 110M3.8 136L4.8 138M4 144L5 146"/>
+      </g>
+      <!-- Hand wear polishes the upper middle while the foot retains darker grain. -->
+      <path d="M-3-10C-1.5-14 1.7-14 3-9L3 29C1 32-1 31-3 28Z" fill="#e2cda7" opacity=".14"/>
+      <path d="M-4.7 148C-1 151 2 149 5 147L6 170L-5 171Z" fill="#89734f" opacity=".12"/>
+      <path d="M-3 153Q.2 155 4.1 152M-2.6 159Q1 162 4.1 158" stroke="#9e845c" stroke-width=".55" opacity=".6"/>
+    </g>
+    <!-- A narrow lapped socket seats the crook over the wood; its rim and pin are visible. -->
+    <path d="M-3.1-100L3.1-100L4.3-90L5.2-72Q.3-69.2-4.8-72L-4.1-89Z" fill="url(#floreal-30-socket)" stroke="#5b6252" stroke-width="1.05"/>
+    <path d="M-4.8-74Q.1-71.6 5.1-74M-4.1-89Q0-87.5 4.3-89" stroke="#b4ad92" stroke-width=".62" opacity=".8"/>
+    <path d="M2.2-98L3.2-85L3.7-75" stroke="#465746" stroke-width=".68"/>
+    <path d="M-1.5-95L-1.7-82M-1.8-78L-1.8-75" stroke="#bcb49a" stroke-width=".66" opacity=".67"/>
+    <ellipse cx="-.4" cy="-80.2" rx="1.3" ry="1.45" fill="#4f5c4b" stroke="#c1b89c" stroke-width=".5"/>
+    <path d="M-3.7-84L-2.7-82M-3.9-78L-3-76M3.9-79L4.5-77" stroke="#59624f" stroke-width=".45"/>
+    <!-- Plain forged hook: broad round bend, open throat and a softly turned working tip. -->
+    <path d="M-3.1-99C-4.2-113-5.8-129 2.5-141C8.1-149.2 18-153.1 27.5-151.1C39.4-148.7 46.1-138.9 47.5-127.7C48.9-117.9 46.2-108.1 40.8-101.8Q39.3-100.2 37.7-101.7Q36.7-102.9 37.9-104.7C42.1-110.9 43.7-119 42.5-126.5C41.1-136.5 35.1-144.4 26.4-146.2C18.8-147.8 11.5-144.2 7.1-137.7C.5-127.4 1.8-112.8 3.1-99Z" fill="url(#floreal-30-iron)" stroke="#566152" stroke-width="1.15"/>
+    <path d="M-.7-103C-2-117-3-129 4.7-140.1C9.9-147.3 18.6-150.7 27-148.9C37.2-146.7 43.7-138.3 45.3-128.4" stroke="#b5b39c" stroke-width=".72" opacity=".79"/>
+    <path d="M45.7-124.8C46.2-117.4 43.9-108.9 39.3-103.2" stroke="#b3b29a" stroke-width=".62" opacity=".72"/>
+    <path d="M1.2-110C.6-120 1.1-130 5.9-137.7M11.1-143.2C16.6-147.3 22.1-148 27-146.5M34.9-141.8C39-137.8 41.5-132.6 42.4-127.1" stroke="#5f6c59" stroke-width=".6" opacity=".78"/>
+    <g stroke="#52614f" stroke-width=".48" opacity=".72">
+      <path d="M-3.3-113L.8-114.3M-3.8-120L.4-120.8M-3.4-127L1-127.1M-1.7-134L2.8-132.9M1.5-140.2L5.6-137.7M6.5-145.4L9.4-142M13.1-149.1L14.6-145M20.1-151L20.5-146.7M27.7-150.6L26.7-146.6M34.7-147.5L32.4-144M40.1-142.4L36.9-139.5M44.2-136.4L40.4-134.7M46.3-130L42.5-129M47.2-122.7L43.1-122.5M46.5-115.5L42.7-116.6M44.1-108.7L40.8-110.7"/>
+    </g>
+    <g stroke="#a38d6c" stroke-width=".6" opacity=".62"><path d="M-.7-123L-.4-118M5-140L7-142.1M29.5-148L32-146.9M44.6-120L44.3-116.9M-2.5-90L-2.7-86"/></g>
+    <!-- A short iron shoe protects the staff end, with a rubbed, slightly oblique bottom. -->
+    <path d="M-4.4 159Q.6 161.1 5.4 158.7L5.8 167Q5.3 172 .6 172Q-4.1 171.8-4.5 167.7Z" fill="url(#floreal-30-socket)" stroke="#606451" stroke-width="1"/>
+    <path d="M-4.2 161Q.7 163.1 5.4 160.6M-3.4 168.7Q.7 171.7 4.7 168.4" stroke="#b8af92" stroke-width=".6" opacity=".78"/>
+    <path d="M2.9 163L3.1 167.9M-2.7 163.2L-2.8 166.7" stroke="#4d5c49" stroke-width=".55"/>
+    <path d="M-.9 164L-.8 168" stroke="#a69e80" stroke-width=".7"/>
+  </g>
+</svg>

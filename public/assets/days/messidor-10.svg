@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="messidor-10-title messidor-10-desc">
+  <title id="messidor-10-title">Faucille — hand harvesting sickle</title>
+  <desc id="messidor-10-desc">A short one-handed harvesting sickle with a generous open semicircular iron blade and a rounded hardwood grip. The continuous pale cutting bevel follows the concave inner edge, while a narrow dark outer spine reveals the thickness of the forged metal. A plain iron ferrule secures the tang in the worn wood. Fine curved engraving and translucent grey olive and walnut washes describe the steel and flowing wood grain.</desc>
+  <defs>
+    <linearGradient id="messidor-10-steel" x1="114" y1="63" x2="246" y2="222" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a9aa98" stop-opacity=".85"/><stop offset=".28" stop-color="#a0a492" stop-opacity=".9"/><stop offset=".54" stop-color="#8c9584" stop-opacity=".92"/><stop offset=".78" stop-color="#a5a895" stop-opacity=".88"/><stop offset="1" stop-color="#768572" stop-opacity=".96"/>
+    </linearGradient>
+    <linearGradient id="messidor-10-bevel" x1="137" y1="77" x2="217" y2="211" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c9c7b1"/><stop offset=".36" stop-color="#ded8c0"/><stop offset=".7" stop-color="#c0c3ad"/><stop offset="1" stop-color="#d3ceb6"/>
+    </linearGradient>
+    <linearGradient id="messidor-10-wood" x1="-13" y1="46" x2="14" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8d7351" stop-opacity=".97"/><stop offset=".24" stop-color="#b0966d" stop-opacity=".91"/><stop offset=".52" stop-color="#c5ab80" stop-opacity=".87"/><stop offset=".79" stop-color="#ad9066" stop-opacity=".93"/><stop offset="1" stop-color="#856d4d"/>
+    </linearGradient>
+    <linearGradient id="messidor-10-collar" x1="-12" y1="2" x2="12" y2="3" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5f6a58"/><stop offset=".33" stop-color="#a2a28a"/><stop offset=".63" stop-color="#b2ad93"/><stop offset="1" stop-color="#6d7763"/>
+    </linearGradient>
+    <clipPath id="messidor-10-grip"><path d="M-10 10Q0 7 10 10C12 25 15 44 14 59C13 73 15 86 10 94Q0 100-11 94C-16 85-13 74-14 59C-15 43-12 25-10 10Z"/></clipPath>
+  </defs>
+  <!-- A narrow rear face follows the unsharpened back of the blade. -->
+  <path d="M234 218L236 219C279 187 300 140 276 95C254 51 204 38 154 53C100 69 64 119 56 179C65 120 100 71 155 55C203 40 253 52 274 96C298 141 276 187 234 218Z" fill="#67745f" stroke="#5c6956" stroke-width="1.05"/>
+  <!-- The wide, relaxed arc leaves an open mouth above the short hand grip. -->
+  <path d="M234 218C276 187 298 141 274 96C253 52 203 40 155 55C100 71 65 120 56 179C84 129 128 96 174 90C216 83 250 105 258 138C265 169 245 197 218 215L214 229Z" fill="url(#messidor-10-steel)" stroke="#5b6855" stroke-width="1.55"/>
+  <!-- Broad uneven washes, kept translucent like the other natural-history plates. -->
+  <path d="M69 146C83 105 117 75 157 62C193 50 230 57 254 78C223 61 193 60 164 72C123 89 94 116 69 146Z" fill="#c3c1aa" opacity=".24"/>
+  <path d="M262 92C282 122 283 147 270 172C257 196 244 210 228 222L218 224C248 199 264 178 267 152C270 128 268 111 262 92Z" fill="#5e765e" opacity=".18"/>
+  <path d="M93 109C118 82 150 69 181 66C206 64 232 71 245 84C216 72 191 72 168 78C139 84 116 96 93 109Z" fill="#8c8970" opacity=".16"/>
+  <path d="M76 141C98 116 125 98 153 91M175 68C196 64 218 69 234 77M271 118C276 139 270 159 261 175" stroke="#c4c5af" stroke-width=".9" opacity=".75"/>
+  <!-- Only the concave edge is sharpened; its pale bevel runs uninterrupted to the heel. -->
+  <path d="M56 179C84 129 128 96 174 90C216 83 250 105 258 138C265 169 245 197 218 215L214 229L221 225C250 204 272 170 264 136C256 101 220 78 173 84C125 91 79 126 56 179Z" fill="url(#messidor-10-bevel)" stroke="#9aab91" stroke-width=".6"/>
+  <path d="M56 179C84 129 128 96 174 90C216 83 250 105 258 138C265 169 245 197 218 215L214 229" stroke="#ded8be" stroke-width=".88"/>
+  <path d="M65 163C93 120 133 91 173 85C216 79 253 101 263 136C271 169 250 201 224 222" stroke="#6f8069" stroke-width=".63" opacity=".9"/>
+  <!-- Sparse radial strokes and long facets follow the forging rather than filling the open centre. -->
+  <g stroke="#63725c" stroke-width=".62" opacity=".8">
+    <path d="M66 149L72 145M70 136L77 132M76 123L83 120M83 111L91 109M92 101L100 100M103 90L112 91M115 81L124 84M128 74L136 78M142 68L148 73M157 63L161 70M172 60L174 68M188 59L188 67M204 60L202 68M219 64L215 72M233 70L228 78M245 78L239 84M255 88L249 94M263 100L256 105M270 113L263 117M275 126L267 129M276 140L268 140M274 154L266 153M270 167L263 164M264 180L257 176M256 191L250 186M247 202L241 196M237 211L232 205"/>
+    <path d="M99 100C114 85 133 75 149 70M164 62C181 58 199 59 211 63M225 70C241 77 253 89 260 101M276 132C277 146 272 161 266 171M255 190L244 203M77 132C82 123 88 116 94 110M117 98L130 91M149 80L159 77M186 73L197 74M218 80L228 85M246 106L251 114M269 150L266 159"/>
+  </g>
+  <g stroke="#ddd6bd" stroke-width=".65" opacity=".77">
+    <path d="M83 122C95 103 110 90 124 83M137 72L150 67M170 59C185 56 200 57 210 60M227 65L238 71M252 84L260 94M272 115L276 129M276 145L273 156M265 179L258 190M248 204L239 213M91 115L99 108M137 89L149 85M170 77L182 76M207 79L215 82M242 102L246 108M269 141L268 149"/>
+  </g>
+  <g stroke="#7d8068" stroke-width=".46" opacity=".7">
+    <path d="M68 155L73 149M89 115L95 111M108 94L114 91M133 79L138 78M154 72L160 70M182 62L190 62M213 68L220 70M238 85L242 88M260 112L263 117M271 134L272 141M260 177L257 182M237 209L232 214"/>
+  </g>
+  <!-- A short tang enters the grip on the same axis as the heel. -->
+  <g transform="translate(224 223) rotate(-29)">
+    <path d="M-8-11L8-11L7 84L0 91L-7 84Z" fill="#64715b" stroke="#596651" stroke-width=".8"/>
+    <path d="M-10 10Q0 7 10 10C12 25 15 44 14 59C13 73 15 86 10 94Q0 100-11 94C-16 85-13 74-14 59C-15 43-12 25-10 10Z" fill="url(#messidor-10-wood)" stroke="#715f44" stroke-width="1.45"/>
+    <path d="M9 13C10 29 13 45 11 60C11 76 13 86 7 95Q12 95 14 86C15 75 13 68 14 59C15 44 12 25 10 10Z" fill="#755f44" opacity=".3"/>
+    <g clip-path="url(#messidor-10-grip)">
+      <g stroke="#816b49" stroke-width=".65" opacity=".85">
+        <path d="M-7 16C-8 29-10 40-9 51C-7 66-11 78-8 91M-2 15C-1 29-5 40-3 49C-1 57-2 65-3 73M2 78L2 94M4 14C3 31 8 43 7 55C5 70 9 84 7 93M11 33L12 47M11 66C10 75 12 83 10 89"/>
+        <path d="M0 65C-4 62-5 53-2 49C2 52 3 61 0 65ZM-4 45C-9 52-7 65-2 71M1 45C7 52 6 66 3 72M-5 77C-7 83-6 89-4 94"/>
+      </g>
+      <g stroke="#ddc69d" stroke-width=".7" opacity=".76">
+        <path d="M-5 17C-6 29-8 39-7 45M-7 66C-6 74-9 82-6 91M0 17C0 28 2 37 2 45M4 55L4 66M5 76L5 91M10 29L11 40M-8 94Q0 98 9 93"/>
+      </g>
+      <g stroke="#725e42" stroke-width=".45" opacity=".65">
+        <path d="M-12 30L-9 35M-13 40L-10 46M-13 71L-10 77M-13 81L-10 87M11 76L15 72M11 87L14 83M-2 28L-2 36M8 47L9 54M-5 84L-4 90M0 72L0 79"/>
+      </g>
+      <path d="M-14 88Q0 94 14 87L13 101L-13 102Z" fill="#8a704d" opacity=".2"/>
+    </g>
+    <path d="M-10 93Q0 98 10 93M-7 96Q0 99 6 96" stroke="#b39a70" stroke-width=".65"/>
+    <path d="M-11-4Q0-7 11-4L12 12Q0 17-12 12Z" fill="url(#messidor-10-collar)" stroke="#5a6552" stroke-width="1.15"/>
+    <path d="M-11-4Q0 0 11-4M-11 9Q0 13 11 9M-7 0L-7 8" stroke="#d0c7a7" stroke-width=".65" opacity=".8"/>
+    <path d="M8-2L9 11M-10 2L-10 8M-3 13L3 13" stroke="#5e6b55" stroke-width=".6" opacity=".85"/>
+    <!-- A small peened pin holds the enclosed tang; the ferrule prevents splitting. -->
+    <path d="M-2 26C1 24 4 26 4 29C3 32 0 33-2 31C-4 30-4 27-2 26Z" fill="#7f8068" stroke="#62654f" stroke-width=".75"/>
+    <path d="M-1 27Q1 26 2 28M0 30L2 29" stroke="#cbc2a0" stroke-width=".65"/>
+  </g>
+</svg>

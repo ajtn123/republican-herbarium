@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="pluviose-20-title pluviose-20-desc">
+  <title id="pluviose-20-title">Serpette — hand pruning billhook</title>
+  <desc id="pluviose-20-desc">A small old pruning billhook lies diagonally, its single broad iron blade turning into a pronounced inward hook. The pale sharpened bevel follows the concave inner edge; a narrow dark spine shows the thickness of the forged steel. A short, rounded fruitwood grip has a plain iron ferrule, two peened tang rivets, worn edges and fine flowing wood grain. Grey olive steel and muted walnut watercolor washes accompany delicate engraved lines.</desc>
+  <defs>
+    <linearGradient id="pluviose-20-steel" x1="-25" y1="-110" x2="72" y2="-92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#777d71" stop-opacity=".91"/><stop offset=".28" stop-color="#a2a393" stop-opacity=".87"/><stop offset=".55" stop-color="#b3b1a0" stop-opacity=".82"/><stop offset=".8" stop-color="#8e9585" stop-opacity=".91"/><stop offset="1" stop-color="#697669" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="pluviose-20-bevel" x1="12" y1="-70" x2="27" y2="-69" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a8ae9e"/><stop offset=".55" stop-color="#d4d0bb"/><stop offset="1" stop-color="#babda9"/>
+    </linearGradient>
+    <linearGradient id="pluviose-20-wood" x1="-18" y1="59" x2="19" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8c7152" stop-opacity=".95"/><stop offset=".26" stop-color="#b3966d" stop-opacity=".91"/><stop offset=".55" stop-color="#c1a77e" stop-opacity=".87"/><stop offset=".82" stop-color="#a78b62" stop-opacity=".94"/><stop offset="1" stop-color="#7d694d"/>
+    </linearGradient>
+    <linearGradient id="pluviose-20-ferrule" x1="-15" y1="5" x2="15" y2="5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5e695b"/><stop offset=".3" stop-color="#9c9e89"/><stop offset=".57" stop-color="#b4b09a"/><stop offset="1" stop-color="#6b7566"/>
+    </linearGradient>
+    <clipPath id="pluviose-20-grip"><path d="M-12 9Q0 4 12 9C14 25 19 45 18 64C17 80 20 99 16 108Q12 118 1 118Q-12 118-17 109C-21 95-17 78-17 64C-18 43-14 25-12 9Z"/></clipPath>
+  </defs>
+  <g transform="translate(136 211) rotate(35)">
+    <!-- A narrow rear plane gives the forged spine a tangible thickness. -->
+    <path d="M-11 2L-15-1C-20-34-26-68-26-99C-26-140-9-173 21-184C45-194 73-180 84-160L81-157C70-178 45-190 22-180C-6-168-22-137-22-97C-22-64-13-25-11 2Z" fill="#697365" stroke="#566052" stroke-width="1.1"/>
+    <path d="M-23-98C-23-135-8-169 22-181C41-188 61-181 74-166" stroke="#b5b4a0" stroke-width=".66" opacity=".8"/>
+    <!-- The continuous blade turns back toward its own heel, forming the hook. -->
+    <path d="M-11 2C-13-25-22-64-22-97C-22-137-6-168 22-180C45-190 70-178 81-157C96-127 79-95 43-78C51-95 59-115 55-131C51-141 40-147 31-140C22-131 20-113 19-94C17-62 14-30 11 2Z" fill="url(#pluviose-20-steel)" stroke="#576253" stroke-width="1.5"/>
+    <!-- Transparent uneven washes sit within the iron face. -->
+    <path d="M-17-106C-14-139 1-163 23-174C46-183 66-171 76-154C62-168 49-170 36-165C17-157 7-138 5-116C1-86 5-57 5-33C-5-54-17-82-17-106Z" fill="#bfc0ab" opacity=".22"/>
+    <path d="M-19-91C-19-63-11-27-10-1L4 0C0-34-3-61-7-84C-13-110-10-132 0-151C-15-136-19-112-19-91Z" fill="#657662" opacity=".19"/>
+    <path d="M44-177C65-172 79-154 79-134C78-112 64-93 43-78C68-102 70-120 65-143C62-158 55-169 44-177Z" fill="#596e5d" opacity=".16"/>
+    <!-- A slim polished bevel follows only the inner, sharpened edge. -->
+    <path d="M43-78C51-95 59-115 55-131C51-141 40-147 31-140C22-131 20-113 19-94C17-62 14-30 11 2L5 1C8-31 11-63 13-95C14-116 18-136 28-145C40-156 55-148 61-134C67-117 55-90 43-78Z" fill="url(#pluviose-20-bevel)" stroke="#8e9985" stroke-width=".65"/>
+    <path d="M43-78C51-95 59-115 55-131C51-141 40-147 31-140C22-131 20-113 19-94C17-62 14-30 11 2" stroke="#d9d3bb" stroke-width=".8"/>
+    <path d="M5-2C8-33 10-65 13-95C14-116 18-136 28-145C39-155 52-149 59-138" stroke="#697b64" stroke-width=".65" opacity=".9"/>
+    <!-- Long, irregular facets and small crosswise marks suggest wrought steel. -->
+    <g stroke="#606e5c" stroke-width=".6" opacity=".77">
+      <path d="M-15-121C-12-140-2-156 11-166M-16-98C-17-83-14-67-12-54M-9-44L-5-22M-8-108C-8-124-2-141 8-152M-4-92L-3-73M4-123C7-141 17-157 29-161M39-171C51-170 62-162 67-153M72-141C75-124 69-110 60-101"/>
+      <path d="M-18-113L-11-110M-19-104L-12-101M-18-91L-12-88M-16-79L-9-76M-13-65L-6-62M-10-51L-3-48M-7-36L0-33M-4-21L2-18M-10-139L-3-135M-6-147L1-143M0-156L6-151M8-165L14-159M18-172L23-166M29-176L31-170M43-176L42-169M55-171L51-165M65-164L59-158M72-153L66-149M77-141L71-139M77-129L70-129M73-116L67-118M66-104L61-108"/>
+    </g>
+    <g stroke="#e0dac2" stroke-width=".65" opacity=".75">
+      <path d="M-13-117C-10-133-4-145 4-154M-15-101L-15-87M-11-76L-9-63M-5-48L-2-34M18-166C28-175 40-176 50-171M59-167L67-157M74-141L74-132M69-115L65-107M-2-112L0-122"/>
+    </g>
+    <g stroke="#7b826f" stroke-width=".45" opacity=".68">
+      <path d="M13-13L8-16M14-26L9-29M15-39L10-42M16-53L11-56M17-67L12-70M18-81L13-84M19-97L14-100M21-112L16-115M24-126L20-130M31-138L27-142M42-143L42-149M53-135L58-140M56-121L62-124M53-107L59-108M48-94L52-94"/>
+      <path d="M-6-104L-3-103M-9-85L-5-83M0-133L3-132M10-151L13-150M24-166L28-167M47-162L51-160M62-144L65-140M-9-58L-6-57M-4-30L-1-28M2-67L4-64"/>
+    </g>
+    <!-- The blade continues as an enclosed tang through a compact fruitwood grip. -->
+    <path d="M-10-2L11-2L10 99L0 110L-9 103Z" fill="#5d6958" stroke="#57604f" stroke-width=".8"/>
+    <path d="M-12 9Q0 4 12 9C14 25 19 45 18 64C17 80 20 99 16 108Q12 118 1 118Q-12 118-17 109C-21 95-17 78-17 64C-18 43-14 25-12 9Z" fill="url(#pluviose-20-wood)" stroke="#6d5c44" stroke-width="1.45"/>
+    <path d="M11 11C12 34 17 48 15 68C15 86 17 103 12 111Q7 117 1 118Q12 119 16 108C20 99 17 80 18 64C19 45 14 25 12 9Z" fill="#796447" opacity=".36"/>
+    <g clip-path="url(#pluviose-20-grip)">
+      <g stroke="#806747" stroke-width=".65" opacity=".8">
+        <path d="M-9 17C-10 35-13 50-12 64C-11 80-15 94-12 109M-4 14C-3 34-7 44-6 58C-4 73-8 91-6 109M4 13C3 30 8 43 8 56C8 75 7 96 9 111M11 27C14 40 15 49 13 62M12 73C11 86 14 97 11 107"/>
+        <path d="M-5 70C-9 66-10 58-7 54C-3 55-2 66-5 70ZM-7 49C-14 57-11 71-7 77M-3 49C3 57 2 73-3 79M-1 82C-2 92-1 102 0 108"/>
+      </g>
+      <g stroke="#dfc69b" stroke-width=".7" opacity=".77">
+        <path d="M-7 19C-7 30-9 40-9 47M-10 79C-9 88-12 99-9 109M0 15C-1 31 3 42 3 52M4 65L3 91M5 99L6 111M11 40L12 52M-3 110Q2 114 8 111"/>
+      </g>
+      <g stroke="#765e43" stroke-width=".45" opacity=".65">
+        <path d="M-15 35L-12 39M-16 44L-13 49M-16 82L-12 87M-17 93L-14 98M-16 103L-12 109M14 84L18 80M14 96L18 92M-1 24L0 35M-3 38L-3 45M2 87L1 97M10 66L10 74M-9 91L-8 100"/>
+      </g>
+      <path d="M-17 108Q0 115 17 107L18 118L-18 121Z" fill="#8d714f" opacity=".24"/>
+    </g>
+    <path d="M-16 108Q0 114 16 108M-12 112Q0 118 12 112" stroke="#c0a57a" stroke-width=".64" opacity=".8"/>
+    <!-- Two small, gently irregular iron peens fasten the hidden tang. -->
+    <g fill="#7b7c66" stroke="#5d614f" stroke-width=".8">
+      <path d="M-2 31C1 29 4 31 4 34C4 37 0 38-2 36C-4 34-4 32-2 31Z"/>
+      <path d="M-2 92C1 90 4 92 4 95C4 98 0 99-2 97C-4 95-4 93-2 92Z"/>
+    </g>
+    <path d="M-1 32Q1 31 2 33M-1 93Q1 92 2 94" stroke="#cbc4a4" stroke-width=".7"/>
+    <path d="M0 35L2 34M0 96L2 95" stroke="#596351" stroke-width=".52"/>
+    <!-- Plain wrapped ferrule with a modest seam, without a projecting guard. -->
+    <path d="M-12-3Q0-6 12-3L14 11Q1 16-14 11Z" fill="url(#pluviose-20-ferrule)" stroke="#586251" stroke-width="1.15"/>
+    <path d="M-12-3Q0 1 12-3M-13 8Q0 13 13 8M-8 1L-8 8M10 0L11 7" stroke="#d0c8aa" stroke-width=".6" opacity=".78"/>
+    <path d="M8-1L9 10M-11 2L-10 8M-5 11L1 12" stroke="#5e6956" stroke-width=".58" opacity=".79"/>
+  </g>
+</svg>

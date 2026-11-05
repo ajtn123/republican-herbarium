@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="ventose-20-title ventose-20-desc">
+  <title id="ventose-20-title">Cordeau — a gardener's planting line</title>
+  <desc id="ventose-20-desc">Two pointed, weathered wooden stakes hold a fine hemp cord stretched perfectly straight between them. The line is secured with turns and a small hitch beneath each notched head. A little wooden winding spindle rests beside the nearer stake, its barrel wrapped with spare twine and its short working end leading up to the fastening. Fine wood grain, twisted hemp and sparse earth scratches are engraved over quiet ochre washes.</desc>
+  <defs>
+    <linearGradient id="ventose-20-wood" x1="65" y1="200" x2="91" y2="199" gradientUnits="userSpaceOnUse"><stop stop-color="#b5a17a" stop-opacity=".84"/><stop offset=".4" stop-color="#d1bb92" stop-opacity=".79"/><stop offset=".72" stop-color="#b49c72" stop-opacity=".9"/><stop offset="1" stop-color="#8f7955" stop-opacity=".92"/></linearGradient>
+    <linearGradient id="ventose-20-farwood" x1="268" y1="120" x2="293" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#b6a27c" stop-opacity=".84"/><stop offset=".4" stop-color="#cbb68d" stop-opacity=".8"/><stop offset="1" stop-color="#99815b" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="ventose-20-reel" x1="141" y1="260" x2="157" y2="290" gradientUnits="userSpaceOnUse"><stop stop-color="#d0b88f" stop-opacity=".86"/><stop offset=".48" stop-color="#ac9166" stop-opacity=".9"/><stop offset="1" stop-color="#8b7655" stop-opacity=".94"/></linearGradient>
+    <linearGradient id="ventose-20-hemp" x1="152" y1="262" x2="158" y2="289" gradientUnits="userSpaceOnUse"><stop stop-color="#d7c9a6"/><stop offset=".32" stop-color="#c5b48b"/><stop offset=".65" stop-color="#d8c9a4"/><stop offset="1" stop-color="#a2926c"/></linearGradient>
+  </defs>
+  <!-- The ground is only suggested at the two inserted points and under the reel. -->
+  <g stroke="#9b9279" stroke-width=".65" opacity=".56">
+    <path d="M55 281Q67 278 77 281M94 284L109 282M61 287L69 286M96 290L101 289M267 188Q276 184 286 187M292 189L307 186M277 194L284 193M308 190L313 189M119 302Q141 306 164 304M175 310L193 308M194 298L212 300"/>
+    <path d="M63 278L66 275M100 280L104 277M268 184L270 181M301 184L304 180M129 307L133 306M203 305L207 304"/>
+  </g>
+  <!-- Far stake: the top and narrow dark edge establish the timber's thickness. -->
+  <path d="M269 62L278 57L290 60L291 69L286 68L287 94L292 95L292 103L288 105L293 160L286 190L279 163L274 107L269 106L268 98L272 96L270 72L266 71Z" fill="url(#ventose-20-farwood)" stroke="#75664d" stroke-width="1.25"/>
+  <path d="M278 57L290 60L294 65L294 72L290 74L291 94L295 97L295 104L292 107L297 160L286 190L293 160L288 105L292 103L292 95L287 94L286 68L291 69L291 64Z" fill="#8d7959" fill-opacity=".8" stroke="#75664d" stroke-width=".85"/>
+  <path d="M269 62L281 64L290 60M281 64L281 72" stroke="#e0c9a2" stroke-width=".75" opacity=".85"/>
+  <g stroke="#8c7653" stroke-width=".57" opacity=".84">
+    <path d="M274 77L275 93M280 75L281 90M277 112C277 128 280 142 281 155L285 177M284 113C285 129 283 143 286 157M273 116L276 143M290 118L293 152M285 170L287 179M280 148C276 145 277 137 280 134C283 139 283 145 280 148ZM277 131C273 138 275 151 280 156M283 131C287 140 286 150 283 155"/>
+  </g>
+  <g stroke="#e3cda5" stroke-width=".6" opacity=".8"><path d="M273 76L274 91M276 113L278 130M279 160L284 179M283 112L284 130M287 113L289 135"/></g>
+  <g stroke="#74654b" stroke-width=".45" opacity=".65"><path d="M270 66L274 69M276 65L280 68M284 64L287 67M290 132L293 135M291 142L294 146M291 154L294 157M283 165L287 170"/></g>
+  <!-- A single taut working line bridges the stakes. The pale core has short oblique hemp fibers. -->
+  <path d="M83 196L282 103" stroke="#817459" stroke-width="2.1"/>
+  <path d="M84 195.6L281 103.5" stroke="#d6c7a1" stroke-width="1.05"/>
+  <g stroke="#8d7c58" stroke-width=".55" opacity=".88">
+    <path d="M92 191L94 193M99 188L101 190M106 185L108 187M113 181L115 183M120 178L122 180M127 175L129 177M134 171L136 173M141 168L143 170M148 165L150 167M155 162L157 164M162 158L164 160M169 155L171 157M176 152L178 154M183 148L185 150M190 145L192 147M197 142L199 144M204 138L206 140M211 135L213 137M218 132L220 134M225 129L227 131M232 125L234 127M239 122L241 124M246 119L248 121M253 115L255 117M260 112L262 114M267 109L269 111M274 105L276 107"/>
+  </g>
+  <!-- The far hitch sits in the notched neck and has a visible returning tail. -->
+  <path d="M270 98Q279 94 292 97Q296 99 292 101Q280 104 270 102Q266 101 270 98ZM271 103Q280 100 291 102Q295 104 290 106Q279 109 272 106" stroke="#8e7f5e" stroke-width="2.45"/>
+  <path d="M270 98Q279 95 292 98M271 103Q281 101 290 103" stroke="#d9cba6" stroke-width="1.05"/>
+  <path d="M282 102C279 99 280 95 283 96C287 98 284 105 282 107L289 115L288 125" stroke="#877959" stroke-width="2.25"/>
+  <path d="M282 102C280 99 281 96 283 97M283 107L288 115L287.5 122" stroke="#d5c59c" stroke-width=".85"/>
+  <g stroke="#827253" stroke-width=".5"><path d="M273 97L274 100M278 97L279 100M284 97L285 100M289 98L290 100M275 102L276 105M281 102L282 105M287 103L288 106M286 112L289 111M287 118L289 117"/></g>
+  <!-- Near stake, larger in perspective: the lower faces are hewn to an inserted point. -->
+  <path d="M63 148L75 142L87 145L87 154L82 155L84 185L90 188L90 196L85 199L91 251L85 288L75 256L69 203L64 202L63 194L68 191L66 162L61 160Z" fill="url(#ventose-20-wood)" stroke="#72634b" stroke-width="1.4"/>
+  <path d="M75 142L87 145L92 151L92 160L87 161L89 184L94 188L94 197L90 201L96 251L85 288L91 251L85 199L90 196L90 188L84 185L82 155L87 154L87 150Z" fill="#8f7956" fill-opacity=".85" stroke="#72634b" stroke-width=".95"/>
+  <path d="M63 148L76 151L87 145M76 151L77 159M76 151L75 154" stroke="#e2cba1" stroke-width=".8"/>
+  <g stroke="#87724f" stroke-width=".62" opacity=".86">
+    <path d="M70 166L72 187M77 163L78 181M73 207C72 221 77 235 78 249L83 272M79 207C81 224 80 241 84 254L86 267M86 209L89 238M73 212L75 225M77 238L78 248M81 263L83 276M82 231C78 229 78 220 81 217C85 222 85 228 82 231ZM78 215C74 223 77 234 81 239M84 214C89 224 87 234 85 240M89 212L92 239M91 244L92 250"/>
+  </g>
+  <g stroke="#e4cca3" stroke-width=".7" opacity=".78"><path d="M69 168L71 185M73 208L75 231M78 246L83 269M79 163L80 178M82 239L85 253M86 209L88 225"/></g>
+  <g stroke="#756448" stroke-width=".48" opacity=".75"><path d="M65 153L69 156M70 152L73 155M79 149L82 152M86 225L90 229M87 235L91 239M88 245L92 249M79 257L84 261M80 265L84 269M90 169L92 178"/></g>
+  <!-- Two snug turns and an overhand hitch hold the straight line on the nearer peg. -->
+  <path d="M67 190Q76 185 89 188Q94 189 91 193Q78 197 66 194Q62 193 67 190ZM66 196Q78 192 91 195Q95 198 89 200Q78 204 67 201" stroke="#877756" stroke-width="2.9"/>
+  <path d="M67 190Q77 187 89 189M66 196Q78 193 90 196M68 201Q78 202 89 199" stroke="#dfcfaa" stroke-width="1.15"/>
+  <path d="M83 196C80 193 79 188 83 188C89 188 86 197 82 200C81 203 84 205 86 207" stroke="#8b7957" stroke-width="2.8"/>
+  <path d="M83 196C80 192 81 189 83 189C87 189 84 197 82 199M83 202L85 205" stroke="#ddcba2" stroke-width="1"/>
+  <g stroke="#877453" stroke-width=".55"><path d="M69 189L70 192M75 188L76 191M81 188L82 191M87 189L88 192M69 195L70 198M75 194L76 198M82 195L83 198M88 196L89 199M72 200L72 203M78 201L78 204"/></g>
+  <!-- A short reserve end runs down to the reel, separate from the straight working span. -->
+  <path d="M85 205C92 220 88 240 99 253C106 262 118 262 132 271" stroke="#8e7e5a" stroke-width="1.9"/>
+  <path d="M85 205C92 220 88 240 99 253C106 262 118 262 132 271" stroke="#d7c69e" stroke-width=".8"/>
+  <g stroke="#8b7955" stroke-width=".5"><path d="M87 212L90 212M89 220L92 220M89 229L92 230M91 239L94 239M95 248L98 246M101 255L103 252M108 259L110 256M116 262L118 259M124 266L126 263"/></g>
+  <!-- The small reel is a solid wooden spindle with two turned end cheeks. -->
+  <path d="M113 261L121 258L194 286L207 288Q212 290 209 295Q207 298 202 296L190 291L118 270L111 266Z" fill="url(#ventose-20-reel)" stroke="#7a6648" stroke-width="1.1"/>
+  <path d="M118 261L192 287M199 290L207 292" stroke="#e3c69b" stroke-width=".75" opacity=".87"/>
+  <path d="M122 251C130 250 136 262 135 272C134 280 129 285 123 282C116 278 112 266 115 258Q117 253 122 251Z" fill="url(#ventose-20-reel)" stroke="#786547" stroke-width="1.2"/>
+  <path d="M122 251L126 250C135 251 140 263 139 273C139 279 135 283 130 284L123 282C131 284 136 279 135 272C136 262 130 250 122 251Z" fill="#9d835b" fill-opacity=".85" stroke="#786547" stroke-width=".75"/>
+  <path d="M123 255C130 258 133 272 128 278C123 278 117 266 119 260Q119 257 123 255ZM121 260Q124 263 125 270M121 271L124 276M129 258L131 264" stroke="#8c7550" stroke-width=".6"/>
+  <!-- Twine forms an orderly tapered barrel; curved parallel turns follow its volume. -->
+  <path d="M135 260C147 260 164 267 177 275C182 280 183 291 178 295C164 294 146 288 134 281C130 275 131 265 135 260Z" fill="url(#ventose-20-hemp)" stroke="#8c7c58" stroke-width="1.05"/>
+  <g stroke="#9b8961" stroke-width=".78">
+    <path d="M136 261C133 266 133 275 136 282M140 261C137 267 137 278 141 284M144 263C141 269 141 279 145 286M148 264C145 270 145 281 149 287M152 266C149 272 149 282 153 289M156 267C153 274 153 284 157 290M160 269C157 275 157 286 161 292M164 271C161 277 161 287 165 293M168 273C165 279 165 289 169 294M172 274C169 281 169 290 173 294M176 276C173 283 173 290 177 295"/>
+  </g>
+  <g stroke="#ece0be" stroke-width=".65" opacity=".85"><path d="M137 263C135 268 135 274 137 278M145 265C143 270 143 277 146 283M153 268C151 273 151 280 154 286M161 271C159 276 159 283 162 288M169 275C167 279 167 286 170 291M177 279C175 284 175 288 178 292"/></g>
+  <g stroke="#8e7c55" stroke-width=".47" opacity=".8"><path d="M134 269L138 271M138 277L141 279M142 268L146 270M146 279L150 281M150 272L154 274M154 283L158 285M158 275L162 277M162 286L166 288M166 278L170 280M170 289L174 291M174 281L178 283"/></g>
+  <path d="M182 269C189 270 195 282 194 292C194 300 188 305 182 301C174 296 171 284 174 276Q177 268 182 269Z" fill="url(#ventose-20-reel)" stroke="#786547" stroke-width="1.25"/>
+  <path d="M182 269L187 268C194 269 200 281 199 291Q199 302 190 304L182 301C188 305 194 300 194 292C195 282 189 270 182 269Z" fill="#977e57" fill-opacity=".9" stroke="#786547" stroke-width=".85"/>
+  <path d="M182 273C188 275 193 287 190 295Q188 301 183 297C177 292 175 282 178 277Q179 274 182 273Z" stroke="#b79c71" stroke-width=".65"/>
+  <ellipse cx="184.5" cy="285.5" rx="3.9" ry="6.3" transform="rotate(-19 184.5 285.5)" fill="#a0875e" stroke="#786547" stroke-width=".85"/>
+  <path d="M183 280L186 290M179 279Q178 286 181 292M186 274L190 281M184 296L188 299M195 280L197 286M196 294L194 299M205 290L208 291" stroke="#7d6848" stroke-width=".52"/>
+  <path d="M177 276Q175 283 179 291M183 274Q187 275 189 280M184 299L187 300M195 274L197 278" stroke="#e0c399" stroke-width=".6" opacity=".8"/>
+</svg>

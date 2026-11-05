@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="prairial30-title prairial30-desc">
+  <title id="prairial30-title">Chariot — rural hay wagon</title>
+  <desc id="prairial30-desc">An empty eighteenth-century timber hay wagon, seen obliquely from its front and left side. Its weathered plank bed stands on two transverse axles with four iron-shod wooden spoked wheels; the far wheels are partly concealed by the platform. Outward-raking stakes carry three open horizontal rails on each long side and matching end racks. A long central drawbar projects from the pivoting front axle. Mortised rails, oak pegs, wrought-iron straps, wheel felloe joints and restrained engraved grain describe the wagon's working construction.</desc>
+  <defs>
+    <linearGradient id="prairial30-wood" x1="160" y1="119" x2="181" y2="211" gradientUnits="userSpaceOnUse"><stop stop-color="#d0bc96" stop-opacity=".94"/><stop offset=".46" stop-color="#baa27b" stop-opacity=".94"/><stop offset="1" stop-color="#a58c68"/></linearGradient>
+    <linearGradient id="prairial30-deck" x1="159" y1="124" x2="195" y2="201" gradientUnits="userSpaceOnUse"><stop stop-color="#ddd0af" stop-opacity=".9"/><stop offset=".54" stop-color="#cbb894" stop-opacity=".93"/><stop offset="1" stop-color="#baa27d"/></linearGradient>
+    <linearGradient id="prairial30-under" x1="178" y1="184" x2="185" y2="219" gradientUnits="userSpaceOnUse"><stop stop-color="#ad9873"/><stop offset=".55" stop-color="#948061"/><stop offset="1" stop-color="#837255"/></linearGradient>
+    <linearGradient id="prairial30-rim" x1="-21" y1="-32" x2="20" y2="36" gradientUnits="userSpaceOnUse"><stop stop-color="#cfb58a"/><stop offset=".48" stop-color="#b39a71"/><stop offset="1" stop-color="#947c58"/></linearGradient>
+    <linearGradient id="prairial30-hub" x1="-3" y1="-9" x2="10" y2="9" gradientUnits="userSpaceOnUse"><stop stop-color="#c3aa7e"/><stop offset=".55" stop-color="#a38b62"/><stop offset="1" stop-color="#7f7053"/></linearGradient>
+    <linearGradient id="prairial30-iron" x1="0" y1="-40" x2="8" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#929483"/><stop offset=".48" stop-color="#767c6c"/><stop offset="1" stop-color="#606959"/></linearGradient>
+    <clipPath id="prairial30-deckclip"><path d="M64 161L230 114L296 161L130 208Z"/></clipPath>
+    <g id="prairial30-wheel">
+      <!-- The narrow back face gives the wooden rim and iron tyre real thickness. -->
+      <path d="M36-3A40 40 0 1 1-44-3A40 40 0 1 1 36-3ZM29-3A33 33 0 1 0-37-3A33 33 0 1 0 29-3Z" fill="#988262" fill-rule="evenodd" stroke="#75694f" stroke-width=".9"/>
+      <path d="M-4-43A40 40 0 0 1 36-3L40 0A40 40 0 0 0 0-40Z" fill="#a9a38b" stroke="#6b705e" stroke-width=".75"/>
+      <!-- Twelve tapered oak spokes are tenoned into the hub and the felloes. -->
+      <g transform="rotate(0)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(30)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(60)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(90)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(120)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(150)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(180)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(210)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(240)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(270)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(300)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <g transform="rotate(330)"><path d="M6-2.65L33.8-1.8L34 1.85L6 3.05Z" fill="#bda47a" stroke="#79694d" stroke-width=".7"/><path d="M11-1.1L30-.65" stroke="#e1c79d" stroke-width=".6"/><path d="M16 1.4L29 1.1" stroke="#8d7755" stroke-width=".45"/></g>
+      <path d="M40 0A40 40 0 1 1-40 0A40 40 0 1 1 40 0ZM32.8 0A32.8 32.8 0 1 0-32.8 0A32.8 32.8 0 1 0 32.8 0Z" fill="url(#prairial30-rim)" fill-rule="evenodd" stroke="#74674d" stroke-width="1.05"/>
+      <circle r="40.2" stroke="url(#prairial30-iron)" stroke-width="2.8"/>
+      <circle r="38.8" stroke="#d1c6a6" stroke-width=".65" opacity=".8"/>
+      <circle r="33" stroke="#877352" stroke-width=".9"/>
+      <path d="M-29-21C-21-32-7-37 6-35M15-32C24-28 30-20 34-10M34 9C30 23 18 32 7 35M-10 34C-22 30-29 21-33 12M-35 3C-36-4-34-11-31-16" stroke="#ddc299" stroke-width=".6" opacity=".85"/>
+      <path d="M-28-24L-24-20M-2-39L-2-33M27-29L23-24M39 2L33 2M25 30L21 25M-3 39L-3 33M-31 25L-26 21M-39-5L-33-4" stroke="#76674b" stroke-width=".7"/>
+      <g stroke="#837152" stroke-width=".45" opacity=".76"><path d="M-21-31L-16-33M10-35L15-33M30-19L32-14M33 17L30 22M16 33L11 35M-16 33L-21 30M-33 17L-35 11M-35-13L-33-18"/></g>
+      <ellipse rx="9" ry="10.8" fill="#a18c65" stroke="#716348" stroke-width="1.1"/>
+      <path d="M0-10.8L7-8.8C15-6.1 16 8.2 7 11L0 10.8C7 7 8-6.4 0-10.8Z" fill="url(#prairial30-hub)" stroke="#716348" stroke-width=".8"/>
+      <ellipse cx="7" cy="1.1" rx="7.1" ry="9.8" fill="url(#prairial30-hub)" stroke="#716348" stroke-width=".95"/>
+      <path d="M4-7C1-4 1 2 3 6M9-6L11-2M10 6L8 9" stroke="#dbc096" stroke-width=".6"/>
+      <ellipse cx="7.5" cy="1.2" rx="3.25" ry="4.3" fill="#777c68" stroke="#59634f" stroke-width=".8"/>
+      <path d="M8-3L7 7M5.5 6.5L9 7.2" stroke="#505c49" stroke-width="1.3"/>
+      <path d="M5-1L8-2" stroke="#b9b79b" stroke-width=".6"/>
+    </g>
+  </defs>
+  <g transform="translate(0 8)">
+    <!-- Both far wheels lie on the same two axle lines as the near wheels. -->
+    <use href="#prairial30-wheel" transform="matrix(.876 -.252 0 1.08 80 211)" opacity=".93"/>
+    <use href="#prairial30-wheel" transform="matrix(.876 -.252 0 1.08 214 172)" opacity=".91"/>
+
+    <g transform="translate(0 14)">
+    <!-- Axle beams and the front bolster: the draught pole is fixed at their centre. -->
+    <path d="M78 190L147 239L150 248L80 199Z" fill="#958362" stroke="#70644c" stroke-width="1.25"/>
+    <path d="M78 190L83 188L151 237L147 239Z" fill="#c1aa80" stroke="#7b6b50" stroke-width=".8"/>
+    <path d="M212 151L281 200L284 209L214 160Z" fill="#94815f" stroke="#6e634b" stroke-width="1.25"/>
+    <path d="M212 151L217 149L285 198L281 200Z" fill="#baa47d" stroke="#79694f" stroke-width=".8"/>
+    <path d="M84 194L105 209M121 221L140 235M216 155L237 170M251 181L276 200" stroke="#d0b78e" stroke-width=".7"/>
+    <path d="M88 199L102 209M125 225L141 237M220 160L235 171M256 186L276 201" stroke="#77694d" stroke-width=".6"/>
+    <path d="M106 212L119 208L126 220L112 227L104 223Z" fill="#b09a73" stroke="#73664b" stroke-width="1.05"/>
+    <ellipse cx="114.5" cy="217.5" rx="4.6" ry="3.1" transform="rotate(33 114.5 217.5)" fill="#797c65" stroke="#59624f" stroke-width=".9"/>
+    <path d="M117 217L113 224" stroke="#56614e" stroke-width="1.5"/>
+
+    <!-- The single oak drawbar follows the wagon's longitudinal centre line. -->
+    <path d="M114 219C88 226 60 235 34 243L33 251C61 244 91 234 118 226Z" fill="#ad9570" stroke="#71634a" stroke-width="1.35"/>
+    <path d="M114 219L117 215C89 223 61 231 36 240L34 243C60 235 88 226 114 219Z" fill="#ceb48a" stroke="#7c6b50" stroke-width=".8"/>
+    <path d="M39 244L65 236M75 233L103 225M41 248L59 243M72 239L94 232" stroke="#7f6b4e" stroke-width=".65"/>
+    <path d="M41 243L70 234M88 229L108 223" stroke="#e0c59a" stroke-width=".6"/>
+    <path d="M34 242L44 239L43 248L33 251Z" fill="#858977" stroke="#5b6554" stroke-width=".95"/>
+    <path d="M34 244L29 246C24 249 26 255 31 254L35 252L35 249L31 251Q28 251 31 249L35 247Z" fill="#858977" stroke="#5b6554" stroke-width="1"/>
+    <circle cx="39.2" cy="244.6" r="1.3" fill="#56614e" stroke="#b5b29a" stroke-width=".4"/>
+    <path d="M109 218L116 216L121 227L114 229Z" fill="#80836c" stroke="#59624f" stroke-width=".85"/>
+    <path d="M111 219L115 218M115 226L119 225" stroke="#b2ac8e" stroke-width=".55"/>
+
+    </g>
+    <!-- Mortised longitudinal sills and upright axle saddles support the planked bed. -->
+    <path d="M72 167L230 122L230 133L74 178Z" fill="#968463" stroke="#72664c" stroke-width="1.15"/>
+    <path d="M136 214L292 169L292 182L138 227Z" fill="url(#prairial30-under)" stroke="#70634a" stroke-width="1.3"/>
+    <path d="M138 227L130 222L128 210L136 214Z" fill="#8d7b5c" stroke="#70634a" stroke-width=".9"/>
+    <path d="M144 216L170 209M183 205L219 195M233 191L283 176M147 222L166 216M179 212L207 204M225 199L252 191M265 187L286 181" stroke="#d1b78d" stroke-width=".6" opacity=".8"/>
+    <path d="M156 217L180 211M192 207L211 201M237 193L258 187M266 184L284 179" stroke="#77664a" stroke-width=".65"/>
+    <path d="M141 218L152 215L155 253L144 256Z" fill="#ad9670" stroke="#6f6349" stroke-width="1"/>
+    <path d="M274 179L285 176L286 214L275 217Z" fill="#a18b67" stroke="#6f6349" stroke-width="1"/>
+    <path d="M145 224L150 250M279 184L281 211" stroke="#dbc096" stroke-width=".65"/>
+    <g fill="#777c65" stroke="#57614d" stroke-width=".8"><path d="M142 242L155 238L157 246L144 250Z"/><path d="M274 204L286 201L287 209L275 212Z"/></g>
+    <g fill="#52604b" stroke="#bbb596" stroke-width=".4"><ellipse cx="149" cy="243.7" rx="1.5" ry="1.4"/><ellipse cx="280.4" cy="206.7" rx="1.4" ry="1.4"/></g>
+
+    <!-- The far rack and rear end are open; all four corners lean slightly outwards. -->
+    <g fill="url(#prairial30-wood)" stroke="#7c6d52" stroke-width="1.05">
+      <path d="M48 94L55 92L68 163L61 165Z"/>
+      <path d="M109 77L116 75L126 147L119 149Z"/>
+      <path d="M171 59L178 57L182 131L175 133Z"/>
+      <path d="M230 42L237 43L234 118L227 119Z"/>
+      <path d="M49 98L234 45L235 52L50 105Z"/>
+      <path d="M56 125L233 74L233 81L57 132Z"/>
+      <path d="M61 150L232 101L232 108L62 157Z"/>
+    </g>
+    <g stroke="#e0c7a0" stroke-width=".6" opacity=".8"><path d="M53 100L230 49M60 127L229 78M65 152L228 105M51 96L61 149M112 80L120 137M174 64L178 121M233 47L230 109"/></g>
+    <g stroke="#8d7756" stroke-width=".6"><path d="M60 103L87 95M101 91L136 81M150 76L178 68M193 64L226 54M66 128L95 120M110 115L144 106M160 101L191 92M207 87L228 81M72 151L100 143M115 139L145 130M158 126L187 118M202 113L225 107M53 111L57 134M114 91L117 112M175 77L177 103M232 61L231 84"/></g>
+    <g fill="#8f7b58" stroke="#e1c59a" stroke-width=".45"><ellipse cx="53" cy="101" rx="1.4" ry="1.6"/><ellipse cx="114" cy="83.5" rx="1.4" ry="1.6"/><ellipse cx="175" cy="66" rx="1.4" ry="1.6"/><ellipse cx="232" cy="49.5" rx="1.4" ry="1.6"/><ellipse cx="62" cy="153" rx="1.4" ry="1.6"/><ellipse cx="123" cy="135.5" rx="1.4" ry="1.6"/><ellipse cx="179" cy="119" rx="1.4" ry="1.6"/><ellipse cx="231" cy="104.5" rx="1.4" ry="1.6"/></g>
+    <!-- Rear cross rails join the far and near rear stakes. -->
+    <path d="M232 47L315 91L315 99L232 55Z" fill="#b8a17a" stroke="#7b6b50" stroke-width="1.1"/>
+    <path d="M232 76L307 120L307 127L232 83Z" fill="#b5a079" stroke="#7b6b50" stroke-width="1.05"/>
+    <path d="M231 103L299 148L299 155L231 110Z" fill="#b39d77" stroke="#7b6b50" stroke-width="1"/>
+    <path d="M271 68L278 72L270 140L263 135Z" fill="#bca57c" stroke="#7b6b50" stroke-width="1"/>
+    <path d="M239 53L265 67M280 75L308 91M237 81L259 94M277 103L301 117M236 108L257 122M275 134L293 146M274 76L268 125" stroke="#ddc399" stroke-width=".6"/>
+    <path d="M241 57L259 67M284 80L306 92M240 85L256 94M279 109L300 121M237 112L253 123M280 141L293 149" stroke="#8d7756" stroke-width=".55"/>
+
+    <!-- Six individual oak floorboards expose their end grain along the front edge. -->
+    <path d="M64 161L130 208L130 215L64 168Z" fill="#a8916e" stroke="#7a684d" stroke-width="1.05"/>
+    <path d="M130 208L296 161L296 168L130 215Z" fill="#b19a74" stroke="#79674c" stroke-width="1.1"/>
+    <path d="M64 161L230 114L296 161L130 208Z" fill="url(#prairial30-deck)" stroke="#7d6e53" stroke-width="1.3"/>
+    <g clip-path="url(#prairial30-deckclip)">
+      <path d="M75 168.8L241 121.8L252 129.7L86 176.7ZM97 184.5L263 137.5L274 145.3L108 192.3Z" fill="#e4d4b3" fill-opacity=".37"/>
+      <path d="M75 168.8L241 121.8M86 176.7L252 129.7M97 184.5L263 137.5M108 192.3L274 145.3M119 200.2L285 153.2" stroke="#998261" stroke-width=".7"/>
+      <path d="M76 169.8L241 123M87 177.7L252 131M98 185.5L263 139M109 193.3L274 147M120 201.2L285 155" stroke="#eddfbd" stroke-width=".55" opacity=".8"/>
+      <g stroke="#a18a65" stroke-width=".55" opacity=".86">
+        <path d="M73 162L102 154M116 150L144 142M158 138L195 128M206 125L229 118M82 165L111 157M129 152L164 142M179 138L215 128M88 173L116 165M132 161L158 153M175 148L211 138M226 134L245 129M97 177L121 170M144 163L180 153M195 149L220 142M234 138L250 133"/>
+        <path d="M100 183L130 174M148 169L177 161M194 156L226 147M244 142L261 137M110 188L139 180M154 176L182 168M200 162L233 153M247 149L267 143M113 194L141 186M155 182L184 174M199 169L237 159M250 155L272 149M123 199L148 192M164 187L193 179M210 174L246 164M262 160L280 154"/>
+        <path d="M125 206L150 199M167 194L197 186M214 181L247 171M261 168L287 160M151 165C156 160 165 159 169 161C164 165 157 167 151 165ZM149 163C155 158 167 156 173 159M152 168C159 170 170 165 175 162M229 165C234 161 242 159 246 161C242 165 234 167 229 165Z"/>
+      </g>
+      <g stroke="#f0e1c0" stroke-width=".55" opacity=".8"><path d="M88 161L110 155M148 145L180 136M99 174L122 168M163 156L193 147M119 186L145 179M183 167L216 157M131 198L160 190M200 178L223 171M247 164L273 157"/></g>
+    </g>
+    <path d="M75 168.8L75 175.8M86 176.7L86 183.7M97 184.5L97 191.5M108 192.3L108 199.3M119 200.2L119 207.2" stroke="#877052" stroke-width=".65"/>
+    <g stroke="#847050" stroke-width=".45" opacity=".8"><path d="M67 166L71 168M78 174L82 176M89 182L93 184M101 190L105 192M111 198L115 200M123 207L127 209M147 210L151 212M193 196L197 198M241 183L245 185M282 172L286 174"/></g>
+    <g fill="#8b7b5c" stroke="#ebd4aa" stroke-width=".4"><ellipse cx="80" cy="160" rx="1.1" ry="1.25" transform="rotate(-32 80 160)"/><ellipse cx="102" cy="175.5" rx="1.1" ry="1.25" transform="rotate(-32 102 175.5)"/><ellipse cx="124" cy="191.3" rx="1.1" ry="1.25" transform="rotate(-32 124 191.3)"/><ellipse cx="223" cy="119.5" rx="1.1" ry="1.25" transform="rotate(-32 223 119.5)"/><ellipse cx="245" cy="135.3" rx="1.1" ry="1.25" transform="rotate(-32 245 135.3)"/><ellipse cx="267" cy="150.9" rx="1.1" ry="1.25" transform="rotate(-32 267 150.9)"/></g>
+
+    <!-- Front end rack: two broad cross rails leave the empty bed plainly visible. -->
+    <path d="M52 99L139 143L139 151L53 107Z" fill="#c8af85" stroke="#7b6a4e" stroke-width="1.15"/>
+    <path d="M57 126L136 170L136 178L58 134Z" fill="#c0a77e" stroke="#79684c" stroke-width="1.1"/>
+    <path d="M62 151L133 195L133 203L63 159Z" fill="#b7a078" stroke="#79684c" stroke-width="1.05"/>
+    <path d="M94 121L101 124L102 184L95 180Z" fill="#b59d74" stroke="#79684c" stroke-width="1.05"/>
+    <path d="M57 103L84 117M105 128L132 142M62 131L84 143M105 155L130 169M66 156L87 169M108 182L128 195M97 130L98 173" stroke="#e0c59b" stroke-width=".65"/>
+    <path d="M60 108L80 118M109 134L131 145M65 136L85 147M108 160L129 172M68 161L86 172M110 188L127 199M99 136L100 157" stroke="#8c7554" stroke-width=".55"/>
+    <path d="M81 114C86 114 93 118 96 121C90 121 85 119 81 114ZM79 112C86 111 95 117 99 121" stroke="#947a55" stroke-width=".5"/>
+
+    <!-- Four tall stakes, pegged to the side rails, rack outwards to carry loose hay. -->
+    <g fill="url(#prairial30-wood)" stroke="#79684d" stroke-width="1.1">
+      <path d="M134 137L142 135L134 212L126 214Z"/>
+      <path d="M191 120L199 118L190 196L182 198Z"/>
+      <path d="M250 103L258 101L247 179L239 181Z"/>
+      <path d="M310 85L318 86L300 166L292 168Z"/>
+    </g>
+    <g fill="#9b845f" stroke="#79684d" stroke-width=".7"><path d="M142 135L145 138L137 212L134 212Z"/><path d="M199 118L202 121L193 195L190 196Z"/><path d="M258 101L261 104L250 178L247 179Z"/><path d="M318 86L321 89L303 165L300 166Z"/></g>
+    <g stroke="#e4caa2" stroke-width=".65" opacity=".85"><path d="M137 141L131 203M194 125L187 188M253 108L244 171M313 92L297 159"/></g>
+    <g stroke="#8b7453" stroke-width=".6"><path d="M139 146L137 169M135 180L133 200M196 128L193 152M191 167L188 187M255 112L252 135M249 147L246 170M315 96L310 118M307 133L301 156"/></g>
+    <!-- The three near-side slats show upper arrises, grain and simple scarf repairs. -->
+    <path d="M130 197L299 149L302 151L133 200Z" fill="#d0b58b" stroke="#7e6b4e" stroke-width=".75"/>
+    <path d="M133 200L302 151L302 158L133 207Z" fill="url(#prairial30-wood)" stroke="#78674c" stroke-width="1.15"/>
+    <path d="M134 170L306 121L309 123L137 173Z" fill="#d6bd93" stroke="#806d50" stroke-width=".75"/>
+    <path d="M137 173L309 123L309 131L137 181Z" fill="url(#prairial30-wood)" stroke="#79684d" stroke-width="1.15"/>
+    <path d="M137 141L315 90L319 93L141 145Z" fill="#dac29b" stroke="#806d50" stroke-width=".8"/>
+    <path d="M141 145L319 93L319 102L141 154Z" fill="url(#prairial30-wood)" stroke="#79684d" stroke-width="1.3"/>
+    <g stroke="#e7cda5" stroke-width=".65" opacity=".85"><path d="M146 146L181 136M200 130L237 120M251 115L310 98M143 174L177 164M196 159L233 148M250 143L301 128M138 201L171 191M189 186L225 176M245 170L295 156"/></g>
+    <g stroke="#927956" stroke-width=".6">
+      <path d="M148 150L176 142M190 138L221 129M235 125L269 115M285 111L311 103M144 178L168 171M185 166L214 157M228 153L256 145M273 140L302 132M140 204L169 196M183 192L211 184M229 178L256 171M272 167L295 160"/>
+      <path d="M204 135C209 130 217 128 222 129C218 133 210 136 204 135ZM201 133C207 128 219 125 226 127M205 138C213 139 224 132 228 129M255 145L263 138L267 139L260 147"/>
+    </g>
+    <g stroke="#84704f" stroke-width=".45" opacity=".7"><path d="M151 152L158 150M174 145L180 143M233 127L241 125M284 112L292 110M147 180L154 178M214 160L221 158M281 140L289 138M148 205L155 203M205 188L212 186M263 171L270 169"/></g>
+    <g fill="#8b7654" stroke="#ebcfa2" stroke-width=".55">
+      <ellipse cx="137.5" cy="149" rx="1.8" ry="1.95"/><ellipse cx="194" cy="132.5" rx="1.8" ry="1.95"/><ellipse cx="253" cy="115.5" rx="1.8" ry="1.95"/><ellipse cx="313" cy="98.2" rx="1.8" ry="1.95"/>
+      <ellipse cx="134.5" cy="177.2" rx="1.65" ry="1.85"/><ellipse cx="190.5" cy="160.9" rx="1.65" ry="1.85"/><ellipse cx="248.4" cy="144.1" rx="1.65" ry="1.85"/><ellipse cx="306.5" cy="127.3" rx="1.65" ry="1.85"/>
+      <ellipse cx="131.5" cy="203.3" rx="1.7" ry="1.9"/><ellipse cx="187.3" cy="187.2" rx="1.7" ry="1.9"/><ellipse cx="244.5" cy="170.7" rx="1.7" ry="1.9"/><ellipse cx="299" cy="154.9" rx="1.7" ry="1.9"/>
+    </g>
+    <!-- Plain straps secure the corner stakes below the rail and through the sill. -->
+    <g fill="#858873" stroke="#5d6652" stroke-width=".85"><path d="M125 203L135 200L134 216L124 218Z"/><path d="M291 157L301 154L299 171L289 174Z"/></g>
+    <g stroke="#bcb99b" stroke-width=".55"><path d="M127 205L133 203M126 213L132 212M293 160L299 158M291 169L297 167"/></g>
+    <g fill="#58624e" stroke="#bbb495" stroke-width=".4"><ellipse cx="129.6" cy="208.9" rx="1.3" ry="1.5"/><ellipse cx="295" cy="163.8" rx="1.3" ry="1.5"/></g>
+
+    <!-- Near wheels sit outside the sills, their hubs covering the ends of both axles. -->
+    <use href="#prairial30-wheel" transform="matrix(.972 -.282 0 1.2 280 219)"/>
+    <use href="#prairial30-wheel" transform="matrix(.972 -.282 0 1.2 146 258)"/>
+  </g>
+</svg>

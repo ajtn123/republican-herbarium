@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="thermidor30-title thermidor30-desc">
+<title id="thermidor30-title">Moulin — a stone watermill with a wooden paddle wheel</title>
+<desc id="thermidor30-desc">A modest eighteenth-century mill-house of pale rubble stone and pegged timber, seen from its door and gabled water side. A vertical undershot waterwheel has two open wooden rims, eight mortised spokes, a thick hub and twelve broad paddles spanning the wheel's width. Its continuous oak axle enters a bearing in the mill wall and rests in an outer bearing supported on a stone pier. A narrow sage-grey millrace flows beneath the wheel. Fine engraving follows worn roof shingles, stone joints and the grain of oak.</desc>
+<defs>
+<linearGradient id="thermidor30-wall" x1="60" y1="158" x2="185" y2="278" gradientUnits="userSpaceOnUse"><stop stop-color="#ded7bf" stop-opacity=".8"/><stop offset=".55" stop-color="#cbc7b0" stop-opacity=".82"/><stop offset="1" stop-color="#b3b5a1" stop-opacity=".91"/></linearGradient>
+<linearGradient id="thermidor30-side" x1="190" y1="176" x2="249" y2="239" gradientUnits="userSpaceOnUse"><stop stop-color="#bdbfac" stop-opacity=".88"/><stop offset="1" stop-color="#949e8e" stop-opacity=".95"/></linearGradient>
+<linearGradient id="thermidor30-roof" x1="132" y1="88" x2="134" y2="161" gradientUnits="userSpaceOnUse"><stop stop-color="#b3a78a" stop-opacity=".86"/><stop offset=".5" stop-color="#9e947a" stop-opacity=".9"/><stop offset="1" stop-color="#817b63" stop-opacity=".96"/></linearGradient>
+<linearGradient id="thermidor30-oak" x1="210" y1="192" x2="288" y2="292" gradientUnits="userSpaceOnUse"><stop stop-color="#b6a17a"/><stop offset=".42" stop-color="#a08b64"/><stop offset="1" stop-color="#7f7355"/></linearGradient>
+<linearGradient id="thermidor30-door" x1="81" y1="210" x2="115" y2="214" gradientUnits="userSpaceOnUse"><stop stop-color="#877b5d"/><stop offset=".45" stop-color="#a3936e"/><stop offset="1" stop-color="#746d51"/></linearGradient>
+<linearGradient id="thermidor30-water" x1="250" y1="290" x2="250" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#9daea3" stop-opacity=".25"/><stop offset=".6" stop-color="#9dafa6" stop-opacity=".55"/><stop offset="1" stop-color="#bfc7b6" stop-opacity=".1"/></linearGradient>
+<clipPath id="thermidor30-roofclip"><path d="M49 145L91 77L220 104L179 173Z"/></clipPath>
+<clipPath id="thermidor30-frontclip"><path d="M60 155L181 181L181 280L60 254Z"/></clipPath>
+<clipPath id="thermidor30-sideclip"><path d="M181 180L245 147L245 248L181 280Z"/></clipPath>
+</defs>
+<!-- The race is a small strip directly beneath the wheel, without a landscape. -->
+<path d="M172 281C201 281 215 285 237 289C264 291 295 296 322 307C315 314 304 317 289 319C257 313 226 307 197 301L170 291Z" fill="url(#thermidor30-water)"/>
+<path d="M174 283L198 283L232 291M177 289L197 290L220 296M206 302C234 307 265 311 284 316M301 317L315 312" stroke="#8b9a8b" stroke-width=".8" opacity=".7"/>
+<path d="M211 291L232 295M233 300L252 303M258 298L278 302M270 309L291 313M296 305L315 309M246 306L262 309M286 304L298 307" stroke="#688980" stroke-width=".8" opacity=".65"/>
+<path d="M218 289L236 293M225 297L243 301M248 298L266 301M273 307L290 311M297 309L309 312" stroke="#e4e1ce" stroke-width="1" opacity=".8"/>
+<!-- A low stone footing carries both the house and the wall bearing. -->
+<path d="M51 254L168 279L184 276L195 284L184 293L53 265Z" fill="#bab8a0" fill-opacity=".8" stroke="#8b8b74" stroke-width="1.1"/>
+<path d="M55 260L181 287M63 258L63 265M91 265L91 272M125 273L125 279M154 280L154 286M178 283L182 289" stroke="#97967e" stroke-width=".7"/>
+<!-- Plain rubble walls and the darker water-side gable share the same eave. -->
+<path d="M60 155L181 181L181 280L60 254Z" fill="url(#thermidor30-wall)" stroke="#817e66" stroke-width="1.45"/>
+<path d="M181 180L245 147L245 248L181 280Z" fill="url(#thermidor30-side)" stroke="#767c65" stroke-width="1.4"/>
+<g clip-path="url(#thermidor30-frontclip)" stroke="#9c9a80" stroke-width=".67" opacity=".85">
+<path d="M59 173L181 200M60 191L181 217M60 210L181 236M60 230L181 256M59 249L181 276M78 177L78 194M109 184L109 202M145 192L145 209M169 197L169 214M66 193L66 211M96 198L96 216M131 206L131 225M157 211L157 230M79 215L79 234M116 222L116 241M146 229L146 248M172 234L172 253M65 232L65 250M97 238L97 257M130 245L130 265M156 250L156 270M74 252L74 261M111 260L111 270M170 272L170 285"/>
+<path d="M64 180L71 181M120 195L131 198M152 203L161 204M67 222L73 224M135 217L143 219M159 242L168 243M138 257L146 259M83 251L89 252M68 247L73 248M115 271L123 272" stroke-width=".48"/>
+</g>
+<g clip-path="url(#thermidor30-sideclip)" stroke="#7f8875" stroke-width=".65" opacity=".84"><path d="M181 199L246 166M181 218L246 185M181 238L246 205M181 259L246 226M181 278L246 246M199 189L199 208M226 175L226 194M190 214L190 234M215 201L215 221M238 190L238 210M201 228L201 249M227 215L227 235M192 254L192 274M215 242L215 263M237 232L237 251"/></g>
+<!-- Door opening, stone lintel, worn planks and two hand-forged straps. -->
+<path d="M78 192L118 200L118 267L78 258Z" fill="#77765e" stroke="#78745a" stroke-width="1"/>
+<path d="M82 200L113 207L113 264L82 257Z" fill="url(#thermidor30-door)" stroke="#68654d" stroke-width="1.15"/>
+<path d="M76 191L119 200L119 206L76 197Z" fill="#d0c7a9" stroke="#8c876e" stroke-width="1"/>
+<path d="M89 202L89 258M97 204L97 260M105 206L105 262" stroke="#6e674c" stroke-width=".75"/>
+<path d="M84 206L84 229M85 237L85 251M92 208L92 221M94 230L94 253M101 209L101 238M109 219L109 245M108 251L108 260" stroke="#c2af83" stroke-width=".55" opacity=".7"/>
+<path d="M84 217L108 222L108 225L84 220ZM84 245L108 250L108 253L84 248Z" fill="#69705a" stroke="#5c624b" stroke-width=".7"/>
+<g fill="#505b47"><circle cx="87" cy="219" r=".9"/><circle cx="104" cy="223" r=".9"/><circle cx="87" cy="247" r=".9"/><circle cx="104" cy="251" r=".9"/></g>
+<path d="M108 235Q112 233 111 239Q109 243 108 239Z" fill="none" stroke="#535b46" stroke-width="1.3"/>
+<path d="M79 258L115 266L119 270L78 261Z" fill="#c5bca0" stroke="#8e896f" stroke-width=".85"/>
+<!-- Small unglazed window with thick oak lintel and a single crossbar. -->
+<path d="M139 188L165 194L165 223L139 217Z" fill="#626b58" stroke="#7f785b" stroke-width="1.5"/>
+<path d="M142 192L162 197L162 219L142 215Z" fill="#737c66"/>
+<path d="M151 194L151 217M142 205L162 210" stroke="#a4936b" stroke-width="2.8"/>
+<path d="M137 186L167 192L167 197L137 191ZM137 216L167 222L168 226L137 220Z" fill="#b4a37e" stroke="#7b7255" stroke-width=".75"/>
+<!-- Timber gable, its sill tied to the continuous wall plate. -->
+<path d="M181 177L220 108L245 146Z" fill="#bdb397" stroke="#80795f" stroke-width="1.2"/>
+<path d="M194 158L218 118L233 143M207 162L207 140M218 155L218 123M229 149L229 139" stroke="#8d8264" stroke-width=".8"/>
+<path d="M181 177L245 144L245 151L181 184Z" fill="#8b7d5b" stroke="#6d684f" stroke-width="1"/>
+<path d="M217 126L227 132L227 145L217 150Z" fill="#69725e" stroke="#85795b" stroke-width="1"/>
+<!-- Irregular shingle courses run parallel to a simple, thick pitched roof. -->
+<path d="M49 145L91 77L220 104L179 173Z" fill="url(#thermidor30-roof)" stroke="#77725a" stroke-width="1.6"/>
+<g clip-path="url(#thermidor30-roofclip)" stroke="#766e55" stroke-width=".75" opacity=".84">
+<path d="M85 88L214 116M77 101L205 129M69 114L197 142M61 128L188 156M54 140L181 169M104 80L97 92M127 85L120 97M150 90L143 102M175 95L168 107M199 100L192 112M103 93L95 106M127 98L119 111M151 103L143 116M177 109L169 122M199 113L191 127M86 103L78 116M111 108L103 121M136 114L128 127M162 119L154 132M185 124L177 137M91 119L83 132M117 124L109 138M144 129L136 144M169 135L161 149M191 139L183 153M70 130L63 143M98 136L90 149M125 142L117 155M152 147L144 160M177 152L169 165"/>
+<path d="M91 83L110 87M132 92L147 95M167 99L187 103M82 97L100 101M121 105L135 109M160 114L180 118M74 110L91 114M110 118L127 122M148 126L165 130M65 124L82 128M100 132L117 136M136 140L154 144M57 138L75 142M94 146L109 149M130 154L146 157M158 160L175 163" stroke="#d0c1a0" stroke-width=".65" opacity=".8"/>
+</g>
+<path d="M49 145L179 173L178 179L49 151Z" fill="#7a7155" stroke="#69654d" stroke-width="1.1"/>
+<path d="M91 77L220 104L224 102L93 74Z" fill="#c1b28f" stroke="#7f775d" stroke-width=".95"/>
+<path d="M220 104L252 145L247 149L218 111L179 178L175 173Z" fill="#a08d68" stroke="#746a50" stroke-width="1.3"/>
+<path d="M221 107L247 144M215 115L181 172M53 147L113 160M132 164L173 173" stroke="#c9b58c" stroke-width=".65" opacity=".8"/>
+<!-- Wall bearing is a square oak block pinned into the stone. -->
+<path d="M211 213L228 205L234 209L234 231L218 239L211 234Z" fill="#a28f69" stroke="#6f6a50" stroke-width="1.15"/>
+<path d="M218 217L234 209L234 231L218 239Z" fill="#8a7d5d" stroke="#716b50" stroke-width=".75"/>
+<ellipse cx="225" cy="224" rx="7" ry="8.5" fill="#59624e" stroke="#b3a282" stroke-width=".8"/>
+<path d="M222 219L261 238L265 250L222 230Q217 225 222 219Z" fill="url(#thermidor30-oak)" stroke="#625f47" stroke-width="1.3"/>
+<path d="M224 222L260 240M224 229L250 242" stroke="#c2ae83" stroke-width=".7"/>
+
+<g transform="matrix(.8 -.35 0 1 244 235)" stroke="#69644a" stroke-width="1.05">
+<circle r="55" fill="none" stroke="#867654" stroke-width="7"/><circle r="58.5"/><circle r="51.5"/>
+<polygon points="8.00,2.00 51.00,3.00 51.00,-3.00 8.00,-2.00" fill="#8d7c58"/>
+<polygon points="4.24,7.07 33.94,38.18 38.18,33.94 7.07,4.24" fill="#8d7c58"/>
+<polygon points="-2.00,8.00 -3.00,51.00 3.00,51.00 2.00,8.00" fill="#8d7c58"/>
+<polygon points="-7.07,4.24 -38.18,33.94 -33.94,38.18 -4.24,7.07" fill="#8d7c58"/>
+<polygon points="-8.00,-2.00 -51.00,-3.00 -51.00,3.00 -8.00,2.00" fill="#8d7c58"/>
+<polygon points="-4.24,-7.07 -33.94,-38.18 -38.18,-33.94 -7.07,-4.24" fill="#8d7c58"/>
+<polygon points="2.00,-8.00 3.00,-51.00 -3.00,-51.00 -2.00,-8.00" fill="#8d7c58"/>
+<polygon points="7.07,-4.24 38.18,-33.94 33.94,-38.18 4.24,-7.07" fill="#8d7c58"/>
+<circle r="10" fill="#807354"/></g>
+<g stroke="#6b6248" stroke-width=".95">
+<polygon points="284.80,217.15 294.40,212.95 312.40,221.95 302.80,226.15" fill="#a18b62"/>
+<path d="M294.00 215.00L308.00 222.00" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="294.39,211.82 312.39,220.82 312.39,223.40 294.39,214.40" fill="#74694c" stroke-width=".55"/>
+<polygon points="279.33,245.04 287.65,247.40 305.65,256.40 297.33,254.04" fill="#b3a078"/>
+<path d="M287.57 247.81L301.57 254.81" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="288.09,246.22 306.09,255.22 305.06,257.91 287.06,248.91" fill="#74694c" stroke-width=".55"/>
+<polygon points="264.40,270.24 269.20,278.53 287.20,287.53 282.40,279.24" fill="#96835e"/>
+<path d="M270.00 277.46L284.00 284.46" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="269.98,277.62 287.98,286.62 286.19,288.69 268.19,279.69" fill="#74694c" stroke-width=".55"/>
+<polygon points="244.00,286.00 244.00,298.00 262.00,307.00 262.00,295.00" fill="#a18b62"/>
+<path d="M246.00 296.00L260.00 303.00" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="244.91,297.59 262.91,306.59 260.84,307.49 242.84,298.49" fill="#74694c" stroke-width=".55"/>
+<polygon points="223.60,288.09 218.80,300.58 236.80,309.58 241.60,297.09" fill="#b3a078"/>
+<path d="M222.00 298.46L236.00 305.46" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="219.59,300.80 237.59,309.80 235.80,309.28 217.80,300.28" fill="#74694c" stroke-width=".55"/>
+<polygon points="208.67,275.96 200.35,285.60 218.35,294.60 226.67,284.96" fill="#96835e"/>
+<path d="M204.43 284.19L218.43 291.19" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="200.81,286.37 218.81,295.37 217.78,293.58 199.78,284.58" fill="#74694c" stroke-width=".55"/>
+<polygon points="203.20,252.85 193.60,257.05 211.60,266.05 221.20,261.85" fill="#a18b62"/>
+<path d="M198.00 257.00L212.00 264.00" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="193.61,258.18 211.61,267.18 211.61,264.60 193.61,255.60" fill="#74694c" stroke-width=".55"/>
+<polygon points="208.67,224.96 200.35,222.60 218.35,231.60 226.67,233.96" fill="#b3a078"/>
+<path d="M204.43 224.19L218.43 231.19" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="199.91,223.78 217.91,232.78 218.94,230.09 200.94,221.09" fill="#74694c" stroke-width=".55"/>
+<polygon points="223.60,199.76 218.80,191.47 236.80,200.47 241.60,208.76" fill="#96835e"/>
+<path d="M222.00 194.54L236.00 201.54" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="218.02,192.38 236.02,201.38 237.81,199.31 219.81,190.31" fill="#74694c" stroke-width=".55"/>
+<polygon points="244.00,184.00 244.00,172.00 262.00,181.00 262.00,193.00" fill="#a18b62"/>
+<path d="M246.00 176.00L260.00 183.00" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="243.09,172.41 261.09,181.41 263.16,180.51 245.16,171.51" fill="#74694c" stroke-width=".55"/>
+<polygon points="264.40,181.91 269.20,169.42 287.20,178.42 282.40,190.91" fill="#b3a078"/>
+<path d="M270.00 173.54L284.00 180.54" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="268.41,169.20 286.41,178.20 288.20,178.72 270.20,169.72" fill="#74694c" stroke-width=".55"/>
+<polygon points="279.33,194.04 287.65,184.40 305.65,193.40 297.33,203.04" fill="#96835e"/>
+<path d="M287.57 187.81L301.57 194.81" stroke="#d0ba8c" stroke-width=".7" opacity=".75"/>
+<polygon points="287.19,183.63 305.19,192.63 306.22,194.42 288.22,185.42" fill="#74694c" stroke-width=".55"/>
+</g>
+<g transform="matrix(.8 -.35 0 1 262 244)">
+<polygon points="9.00,2.90 52.00,4.00 52.00,-4.00 9.00,-2.90" fill="#ad986f" stroke="#665f45" stroke-width="1.1"/>
+<path d="M12.00 0.00Q31.00 0.80 47.00 0.00" stroke="#78694a" stroke-width=".6"/>
+<polygon points="4.31,8.41 33.94,39.60 39.60,33.94 8.41,4.31" fill="#ad986f" stroke="#665f45" stroke-width="1.1"/>
+<path d="M8.49 8.49Q21.35 22.49 33.23 33.23" stroke="#78694a" stroke-width=".6"/>
+<polygon points="-2.90,9.00 -4.00,52.00 4.00,52.00 2.90,9.00" fill="#ad986f" stroke="#665f45" stroke-width="1.1"/>
+<path d="M0.00 12.00Q-0.80 31.00 0.00 47.00" stroke="#78694a" stroke-width=".6"/>
+<polygon points="-8.41,4.31 -39.60,33.94 -33.94,39.60 -4.31,8.41" fill="#ad986f" stroke="#665f45" stroke-width="1.1"/>
+<path d="M-8.49 8.49Q-22.49 21.35 -33.23 33.23" stroke="#78694a" stroke-width=".6"/>
+<polygon points="-9.00,-2.90 -52.00,-4.00 -52.00,4.00 -9.00,2.90" fill="#ad986f" stroke="#665f45" stroke-width="1.1"/>
+<path d="M-12.00 0.00Q-31.00 -0.80 -47.00 0.00" stroke="#78694a" stroke-width=".6"/>
+<polygon points="-4.31,-8.41 -33.94,-39.60 -39.60,-33.94 -8.41,-4.31" fill="#ad986f" stroke="#665f45" stroke-width="1.1"/>
+<path d="M-8.49 -8.49Q-21.35 -22.49 -33.23 -33.23" stroke="#78694a" stroke-width=".6"/>
+<polygon points="2.90,-9.00 4.00,-52.00 -4.00,-52.00 -2.90,-9.00" fill="#ad986f" stroke="#665f45" stroke-width="1.1"/>
+<path d="M-0.00 -12.00Q0.80 -31.00 -0.00 -47.00" stroke="#78694a" stroke-width=".6"/>
+<polygon points="8.41,-4.31 39.60,-33.94 33.94,-39.60 4.31,-8.41" fill="#ad986f" stroke="#665f45" stroke-width="1.1"/>
+<path d="M8.49 -8.49Q22.49 -21.35 33.23 -33.23" stroke="#78694a" stroke-width=".6"/>
+<path d="M58 0A58 58 0 1 1-58 0A58 58 0 1 1 58 0ZM50 0A50 50 0 1 0-50 0A50 50 0 1 0 50 0Z" fill="#a28c63" fill-rule="evenodd" stroke="#665e45" stroke-width="1.25"/>
+<circle r="54" fill="none" stroke="#d0b98c" stroke-width=".75" opacity=".75"/>
+<path d="M46.19 19.13L53.59 22.20" stroke="#6b6146" stroke-width=".8"/>
+<circle cx="53.00" cy="0.00" r="1.35" fill="#615e44" stroke="#c3ad80" stroke-width=".5"/>
+<path d="M54.82 4.40A55 55 0 0 1 52.86 15.20" stroke="#756748" stroke-width=".55"/>
+<path d="M19.13 46.19L22.20 53.59" stroke="#6b6146" stroke-width=".8"/>
+<circle cx="37.48" cy="37.48" r="1.35" fill="#615e44" stroke="#c3ad80" stroke-width=".5"/>
+<path d="M35.66 41.87A55 55 0 0 1 26.63 48.12" stroke="#756748" stroke-width=".55"/>
+<path d="M-19.13 46.19L-22.20 53.59" stroke="#6b6146" stroke-width=".8"/>
+<circle cx="0.00" cy="53.00" r="1.35" fill="#615e44" stroke="#c3ad80" stroke-width=".5"/>
+<path d="M-4.40 54.82A55 55 0 0 1 -15.20 52.86" stroke="#756748" stroke-width=".55"/>
+<path d="M-46.19 19.13L-53.59 22.20" stroke="#6b6146" stroke-width=".8"/>
+<circle cx="-37.48" cy="37.48" r="1.35" fill="#615e44" stroke="#c3ad80" stroke-width=".5"/>
+<path d="M-41.87 35.66A55 55 0 0 1 -48.12 26.63" stroke="#756748" stroke-width=".55"/>
+<path d="M-46.19 -19.13L-53.59 -22.20" stroke="#6b6146" stroke-width=".8"/>
+<circle cx="-53.00" cy="0.00" r="1.35" fill="#615e44" stroke="#c3ad80" stroke-width=".5"/>
+<path d="M-54.82 -4.40A55 55 0 0 1 -52.86 -15.20" stroke="#756748" stroke-width=".55"/>
+<path d="M-19.13 -46.19L-22.20 -53.59" stroke="#6b6146" stroke-width=".8"/>
+<circle cx="-37.48" cy="-37.48" r="1.35" fill="#615e44" stroke="#c3ad80" stroke-width=".5"/>
+<path d="M-35.66 -41.87A55 55 0 0 1 -26.63 -48.12" stroke="#756748" stroke-width=".55"/>
+<path d="M19.13 -46.19L22.20 -53.59" stroke="#6b6146" stroke-width=".8"/>
+<circle cx="-0.00" cy="-53.00" r="1.35" fill="#615e44" stroke="#c3ad80" stroke-width=".5"/>
+<path d="M4.40 -54.82A55 55 0 0 1 15.20 -52.86" stroke="#756748" stroke-width=".55"/>
+<path d="M46.19 -19.13L53.59 -22.20" stroke="#6b6146" stroke-width=".8"/>
+<circle cx="37.48" cy="-37.48" r="1.35" fill="#615e44" stroke="#c3ad80" stroke-width=".5"/>
+<path d="M41.87 -35.66A55 55 0 0 1 48.12 -26.63" stroke="#756748" stroke-width=".55"/>
+<circle r="12" fill="#98835b" stroke="#655e44" stroke-width="1.2"/><circle r="8.2" fill="#777257" stroke="#b6a37b" stroke-width="1"/><path d="M-3-8L-3 8M4-7L4 7" stroke="#4e5845" stroke-width="1.3"/><path d="M-7-4Q-10 0-6 5" stroke="#c8b187" stroke-width=".6"/></g>
+<!-- The near axle runs through its collar into a supported outer bearing. -->
+<path d="M261 239L290 253L290 263L260 249Q257 244 261 239Z" fill="#9c875f" stroke="#625f46" stroke-width="1.2"/>
+<path d="M263 241L287 254" stroke="#ccb48a" stroke-width=".75"/>
+<path d="M270 242L274 244Q278 250 274 256L270 254Q274 248 270 242Z" fill="#68705a" stroke="#535b46" stroke-width=".8"/>
+<!-- A compact masonry pier carries the outer end, independent of the moving wheel. -->
+<path d="M281 287L298 285L310 294L309 313L290 319L278 310Z" fill="#babaa3" stroke="#858a73" stroke-width="1.1"/>
+<path d="M278 290L291 298L310 294M291 298L290 319M279 301L290 308L309 302M298 296L298 305M286 294L286 303M300 307L300 316" stroke="#8b9079" stroke-width=".75"/>
+<path d="M284 258L293 261L294 294L286 298Z" fill="#92805b" stroke="#686249" stroke-width="1.1"/>
+<path d="M286 264L288 291M290 268L290 287" stroke="#c1aa7d" stroke-width=".6"/>
+<path d="M278 251L296 258L298 264L283 268L277 263Z" fill="#a28e66" stroke="#68634a" stroke-width="1.2"/>
+<path d="M280 252Q282 247 287 250L295 254L295 262L290 263L290 256Q286 251 283 257L283 263L278 261Z" fill="#6f775f" stroke="#515c47" stroke-width="1"/>
+<path d="M284 253L299 259L299 264L285 259Q283 257 284 253Z" fill="#8d7d5b" stroke="#605e45" stroke-width=".9"/>
+<path d="M298 259Q302 260 299 264" stroke="#5b5c43" stroke-width="1.2"/>
+<path d="M285 253L289 255M281 260L281 261M292 260L292 261" stroke="#c4baa0" stroke-width=".6"/>
+<!-- Sparse wear marks and a few ripples meet the wheel at the waterline. -->
+<path d="M207 285L217 290M212 291L224 294M242 309Q253 306 264 311M263 313L277 316M296 316L311 314" stroke="#7f9a8f" stroke-width=".75" opacity=".65"/>
+<path d="M230 298L240 301M250 309L260 311M305 309L318 311" stroke="#dadccb" stroke-width=".85" opacity=".8"/>
+<g stroke="#7c7d64" stroke-width=".55" opacity=".7"><path d="M62 240L67 242M120 250L126 251M127 186L132 187M68 174L73 175M172 260L176 261M183 269L188 266M195 252L200 249M236 162L239 160M238 179L242 177M94 79L102 81M108 82L116 84M124 86L132 88"/></g>
+</svg>

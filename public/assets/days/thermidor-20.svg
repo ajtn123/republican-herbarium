@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="thermidor-20-title thermidor-20-desc">
+  <title id="thermidor-20-title">Écluse — a rural lifting sluice</title>
+  <desc id="thermidor-20-desc">A small eighteenth-century sluice in three-quarter view. Two weathered masonry abutments flank a narrow watercourse. A shutter of horizontal oak planks slides in the grooves of two upright timbers. A hand bar turns a threaded lifting spindle through the heavy overhead crossbeam, its lower swivel attached to the shutter's top rail. A little blue-grey water escapes beneath the partly raised gate and over a stone sill. Fine wood grain, pegged joints, iron straps and irregular stone hatching describe its construction.</desc>
+  <defs>
+    <linearGradient id="thermidor-20-oak" x1="118" y1="155" x2="253" y2="183" gradientUnits="userSpaceOnUse"><stop stop-color="#ac9871" stop-opacity=".9"/><stop offset=".32" stop-color="#bdab84" stop-opacity=".84"/><stop offset=".72" stop-color="#a38e68" stop-opacity=".91"/><stop offset="1" stop-color="#827453" stop-opacity=".96"/></linearGradient>
+    <linearGradient id="thermidor-20-beam" x1="180" y1="103" x2="177" y2="135" gradientUnits="userSpaceOnUse"><stop stop-color="#b4a07a" stop-opacity=".88"/><stop offset=".52" stop-color="#a28b64" stop-opacity=".94"/><stop offset="1" stop-color="#827352"/></linearGradient>
+    <linearGradient id="thermidor-20-gate" x1="175" y1="178" x2="187" y2="266" gradientUnits="userSpaceOnUse"><stop stop-color="#b39d73" stop-opacity=".88"/><stop offset=".44" stop-color="#a18a61" stop-opacity=".92"/><stop offset="1" stop-color="#7a7356" stop-opacity=".96"/></linearGradient>
+    <linearGradient id="thermidor-20-stone" x1="145" y1="212" x2="123" y2="299" gradientUnits="userSpaceOnUse"><stop stop-color="#cbc4af" stop-opacity=".84"/><stop offset=".5" stop-color="#b7b39f" stop-opacity=".87"/><stop offset="1" stop-color="#9c9f8c" stop-opacity=".92"/></linearGradient>
+    <linearGradient id="thermidor-20-stoneside" x1="118" y1="238" x2="149" y2="245" gradientUnits="userSpaceOnUse"><stop stop-color="#8c9481" stop-opacity=".93"/><stop offset="1" stop-color="#b0b29d" stop-opacity=".87"/></linearGradient>
+    <linearGradient id="thermidor-20-iron" x1="177" y1="126" x2="189" y2="127" gradientUnits="userSpaceOnUse"><stop stop-color="#545e50"/><stop offset=".34" stop-color="#92947b"/><stop offset=".61" stop-color="#a0a18b"/><stop offset="1" stop-color="#5d6655"/></linearGradient>
+    <linearGradient id="thermidor-20-water" x1="180" y1="265" x2="174" y2="310" gradientUnits="userSpaceOnUse"><stop stop-color="#80988f" stop-opacity=".57"/><stop offset=".45" stop-color="#a8b8ac" stop-opacity=".43"/><stop offset="1" stop-color="#9daea6" stop-opacity=".16"/></linearGradient>
+    <clipPath id="thermidor-20-shutter"><path d="M130 171L241 188L241 270L130 253Z"/></clipPath>
+  </defs>
+  <!-- A small reach of water makes the open passage visible beneath the gate. -->
+  <path d="M141 266L245 282L251 289C237 296 222 308 205 313L108 296C115 284 130 276 141 266Z" fill="url(#thermidor-20-water)"/>
+  <path d="M126 279C150 279 162 288 183 287M197 289C211 289 226 290 237 286M120 292C138 292 148 298 163 298M177 301C191 305 206 304 217 300M141 286C153 286 162 291 173 291M191 295C202 297 214 295 222 293" stroke="#758e85" stroke-width=".8" opacity=".64"/>
+  <path d="M133 284C145 284 154 288 165 288M175 294C189 296 202 298 213 294M145 299L158 301M195 308L205 307" stroke="#d0d5c5" stroke-width=".9" opacity=".77"/>
+  <!-- The sill bridges the channel, below the shutter's raised lower edge. -->
+  <path d="M125 276L147 261L263 279L246 294Z" fill="#b5b29b" stroke="#777b66" stroke-width="1.1"/>
+  <path d="M125 276L246 294L246 302L125 284Z" fill="#919b86" stroke="#69755f" stroke-width="1.1"/>
+  <path d="M137 277L177 283M191 285L236 292M151 268L171 271M204 278L241 283" stroke="#d5d0b8" stroke-width=".65" opacity=".8"/>
+  <path d="M137 281L154 284M166 286L178 288M198 291L219 294M232 297L239 298" stroke="#73826e" stroke-width=".6"/>
+  <!-- The continuous uprights have deep inner rebates for the sliding shutter. -->
+  <path d="M116 108L131 110L131 281L116 279Z" fill="url(#thermidor-20-oak)" stroke="#655f47" stroke-width="1.5"/>
+  <path d="M131 110L140 103L140 273L131 281Z" fill="#847959" stroke="#605c45" stroke-width="1.1"/>
+  <path d="M134 135L139 131L139 269L134 274Z" fill="#585d47" stroke="#545840" stroke-width=".65"/>
+  <path d="M241 127L257 130L257 300L241 298Z" fill="url(#thermidor-20-oak)" stroke="#635e46" stroke-width="1.5"/>
+  <path d="M257 130L266 122L266 292L257 300Z" fill="#776f52" stroke="#5b5942" stroke-width="1.05"/>
+  <path d="M241 150L246 151L246 291L241 290Z" fill="#565c46" stroke="#52583f" stroke-width=".7"/>
+  <g stroke="#766548" stroke-width=".6" opacity=".84">
+    <path d="M120 133C122 151 119 173 121 191M120 199L121 221M123 229L122 260M126 135L126 158M126 175C124 192 127 205 126 219M127 238L126 271M249 150L249 171M251 177L250 199M248 219C250 234 247 252 249 266M251 272L251 291M261 146L262 170M261 188L261 214M260 236L260 260M137 146L137 170"/>
+    <path d="M123 174C120 170 120 165 123 162C126 166 126 171 123 174ZM120 158C116 166 118 176 122 180M126 160C130 168 127 178 125 181M251 224C247 222 247 215 250 212C253 214 254 221 251 224ZM247 208C243 217 246 226 249 230M254 210C258 218 254 228 253 232"/>
+  </g>
+  <g stroke="#d3be96" stroke-width=".7" opacity=".72"><path d="M118 137L118 165M123 186L123 208M123 241L123 267M244 151L244 177M247 189L247 207M245 238L245 263M253 240L253 267M259 142L259 168"/></g>
+  <!-- Horizontal planks are held by two battens and an oblique brace. -->
+  <path d="M130 171L241 188L241 270L130 253Z" fill="url(#thermidor-20-gate)" stroke="#625d44" stroke-width="1.4"/>
+  <g clip-path="url(#thermidor-20-shutter)">
+    <path d="M130 188L242 205M130 204L242 221M130 221L242 238M130 237L242 254" stroke="#605a40" stroke-width="1"/>
+    <path d="M134 190L237 206M135 206L236 222M134 223L237 239M135 239L236 255" stroke="#c3ad80" stroke-width=".65" opacity=".75"/>
+    <g stroke="#766448" stroke-width=".55" opacity=".8">
+      <path d="M136 179C154 179 170 187 188 186M201 190L234 195M135 183L153 186M167 189L193 192M136 196L158 199M174 202C185 201 196 207 206 206M216 210L236 213M135 212C147 213 158 217 169 216M181 219L200 223M216 226L236 229M135 228L159 232M172 234L194 237M208 240L236 245M138 247L160 249M176 253L194 255M211 259L235 262"/>
+      <path d="M199 216C205 213 211 216 211 218C207 220 200 219 199 216ZM196 213C204 209 214 212 218 217M196 219C205 224 215 222 219 219M157 243C162 240 167 242 168 244C163 247 158 246 157 243ZM153 239C161 236 170 239 174 243"/>
+    </g>
+    <path d="M133 240C168 246 201 252 242 255L242 274L127 258Z" fill="#596e55" opacity=".15"/>
+    <g stroke="#5c5d43" stroke-width=".5" opacity=".62"><path d="M135 247L139 252M142 249L146 254M151 250L155 255M174 253L178 258M181 255L185 260M217 261L221 266M227 263L231 268"/></g>
+  </g>
+  <path d="M143 177L153 179L153 251L143 249Z" fill="#a18a61" stroke="#625b40" stroke-width=".9"/>
+  <path d="M220 188L230 189L230 263L220 261Z" fill="#968159" stroke="#5e593e" stroke-width=".9"/>
+  <path d="M151 239L221 194L227 202L156 248Z" fill="#a79167" stroke="#665d41" stroke-width="1"/>
+  <path d="M157 240L217 202M146 183L146 215M146 226L146 244M223 210L223 232M224 243L224 257" stroke="#d0b58a" stroke-width=".6" opacity=".8"/>
+  <path d="M161 239L180 226M190 220L214 205M149 184L149 204M149 218L149 235M226 217L226 237M226 245L226 255" stroke="#756447" stroke-width=".55"/>
+  <g fill="#62614a" stroke="#bbaa80" stroke-width=".45"><ellipse cx="148" cy="186" rx="1.35" ry="1.6"/><ellipse cx="148" cy="242" rx="1.35" ry="1.6"/><ellipse cx="225" cy="197" rx="1.35" ry="1.6"/><ellipse cx="225" cy="256" rx="1.35" ry="1.6"/><ellipse cx="158" cy="240" rx="1.15" ry="1.4"/><ellipse cx="217" cy="204" rx="1.15" ry="1.4"/></g>
+  <!-- The lifting rail crosses every board and receives the spindle's swivel. -->
+  <path d="M129 168L139 162L248 179L239 185Z" fill="#b9a47b" stroke="#645b42" stroke-width="1"/>
+  <path d="M129 168L239 185L239 196L129 179Z" fill="url(#thermidor-20-beam)" stroke="#625a40" stroke-width="1.2"/>
+  <path d="M239 185L248 179L248 190L239 196Z" fill="#7d7252" stroke="#5f5b41" stroke-width=".8"/>
+  <path d="M135 172L165 177M200 183L234 188M139 166L168 170M202 175L236 181" stroke="#cfb990" stroke-width=".65"/>
+  <path d="M137 176L162 180M204 187L232 191" stroke="#776547" stroke-width=".6"/>
+  <!-- Pegged, mortised head beam; the iron nut is secured at its centre. -->
+  <path d="M97 97L111 85L279 110L266 122Z" fill="#beac85" stroke="#686047" stroke-width="1.3"/>
+  <path d="M97 97L266 122L266 143L97 118Z" fill="url(#thermidor-20-beam)" stroke="#615b43" stroke-width="1.5"/>
+  <path d="M266 122L279 110L279 132L266 143Z" fill="#7a7152" stroke="#5d5941" stroke-width="1.05"/>
+  <path d="M103 101L147 107M157 110L173 112M197 116L229 120M240 122L261 125M103 114L141 120M201 129L258 137M114 90L154 96M200 102L258 111" stroke="#d0bb92" stroke-width=".7" opacity=".79"/>
+  <g stroke="#766547" stroke-width=".6" opacity=".85"><path d="M104 107L128 111M140 113L169 118M198 121L220 124M239 127L259 130M105 111L119 113M148 121L170 124M202 125L227 129M242 132L259 135M118 94L144 98M206 107L235 111"/><path d="M223 119C226 116 235 118 238 121C234 124 226 122 223 119ZM220 115C230 113 240 116 244 121M219 121C229 127 240 126 245 124"/></g>
+  <g fill="#96815b" stroke="#605a41" stroke-width=".8"><path d="M117 103L130 105L130 120L117 118Z"/><path d="M242 122L255 124L255 138L242 137Z"/></g>
+  <g fill="#5c5c43" stroke="#c6b087" stroke-width=".6"><ellipse cx="123.5" cy="111.5" rx="2.2" ry="2.4"/><ellipse cx="248.5" cy="130" rx="2.2" ry="2.4"/></g>
+  <g stroke="#5f5940" stroke-width=".5" opacity=".72"><path d="M102 113L105 118M108 114L111 119M135 119L138 124M142 120L145 125M151 122L154 127M207 131L210 136M214 132L217 137M259 137L262 142M270 125L275 121M270 131L275 127M270 137L275 133"/></g>
+  <!-- A screw passes through the fixed nut and ends in a captive rotating foot. -->
+  <path d="M178 45Q183 41 188 46L188 108L178 107Z" fill="url(#thermidor-20-iron)" stroke="#58604d" stroke-width="1.05"/>
+  <path d="M178 49L188 46M178 55L188 52M178 61L188 58M178 67L188 64M178 73L188 70M178 79L188 76M178 85L188 82M178 91L188 88M178 97L188 94M178 103L188 100M178 108L188 106" stroke="#4f5947" stroke-width=".9"/>
+  <path d="M180 49L186 47M180 61L186 59M180 85L186 83M180 97L186 95" stroke="#c1b99a" stroke-width=".6"/>
+  <path d="M172 106L193 109L193 133L172 130Z" fill="#757c62" stroke="#515b46" stroke-width="1.1"/>
+  <path d="M175 110L190 112M175 126L190 129" stroke="#aaa78a" stroke-width=".65"/>
+  <g fill="#485540" stroke="#b1aa87" stroke-width=".4"><circle cx="175.5" cy="115" r="1.15"/><circle cx="189.5" cy="117" r="1.15"/><circle cx="175.5" cy="123" r="1.15"/><circle cx="189.5" cy="125" r="1.15"/></g>
+  <path d="M178 132L188 134L188 173L178 172Z" fill="url(#thermidor-20-iron)" stroke="#535d49" stroke-width="1.1"/>
+  <path d="M178 138L188 135M178 144L188 141M178 150L188 147M178 156L188 153M178 162L188 159M178 168L188 165" stroke="#4e5845" stroke-width=".9"/>
+  <path d="M180 138L186 136M180 150L186 148M180 162L186 160" stroke="#b5b293" stroke-width=".55"/>
+  <path d="M179 171L187 172L187 178Q182 182 178 177Z" fill="#737d62" stroke="#515c47" stroke-width="1"/>
+  <path d="M171 173L176 172L176 179L189 181L189 174L194 175L194 186L171 182Z" fill="#6b755a" stroke="#4e5a43" stroke-width="1"/>
+  <path d="M174 176L174 180M191 178L191 183M178 181L187 183" stroke="#a7a486" stroke-width=".6"/>
+  <g fill="#4e5a43" stroke="#b3ad89" stroke-width=".4"><ellipse cx="174" cy="181" rx="1" ry="1.2"/><ellipse cx="191" cy="183.5" rx="1" ry="1.2"/></g>
+  <!-- The transverse hand bar rotates the spindle above the fixed crossbeam. -->
+  <path d="M140 68L220 54Q224 54 225 57Q225 60 221 61L142 75Q138 75 137 72Q137 69 140 68Z" fill="#92805b" stroke="#625b43" stroke-width="1.15"/>
+  <path d="M142 70L174 64M193 61L220 56" stroke="#c4ae84" stroke-width=".7"/>
+  <path d="M144 73L162 70M199 62L215 59" stroke="#756448" stroke-width=".55"/>
+  <path d="M176 60L188 58L192 62L191 75L179 78L175 74Z" fill="#747b61" stroke="#515b46" stroke-width="1"/>
+  <path d="M176 60L180 64L192 62M180 64L179 78M182 67L188 66L188 72L182 73Z" stroke="#a4a085" stroke-width=".65"/>
+  <!-- Two squat masonry abutments flank the narrow opening. -->
+  <path d="M48 223L116 234L116 297L48 286Z" fill="url(#thermidor-20-stone)" stroke="#777b66" stroke-width="1.4"/>
+  <path d="M116 234L145 211L145 274L116 297Z" fill="url(#thermidor-20-stoneside)" stroke="#707963" stroke-width="1.25"/>
+  <path d="M48 223L77 200L145 211L116 234Z" fill="#c6c1ac" fill-opacity=".93" stroke="#7c7c66" stroke-width="1.3"/>
+  <path d="M251 254L305 262L305 321L251 313Z" fill="url(#thermidor-20-stone)" stroke="#747b64" stroke-width="1.4"/>
+  <path d="M305 262L329 241L329 301L305 321Z" fill="#9ea58f" fill-opacity=".93" stroke="#6e7861" stroke-width="1.25"/>
+  <path d="M251 254L275 233L329 241L305 262Z" fill="#c5c1aa" fill-opacity=".94" stroke="#7a7d65" stroke-width="1.3"/>
+  <!-- Unequal bed joints wrap around the piers and their pale coping stones. -->
+  <g stroke="#7f846e" stroke-width=".85">
+    <path d="M49 243L116 254L145 231M49 265L116 276L145 253M80 229L80 248M65 246L65 268M94 251L94 272M78 270L78 291M129 223L129 243M135 240L135 262M128 267L128 287M252 274L305 282L329 261M252 295L305 303L329 282M278 258L278 278M265 276L265 297M289 280L289 300M277 299L277 317M317 252L317 272M315 294L315 312"/>
+    <path d="M64 211L132 222M96 203L80 216M112 219L101 230M262 244L316 252M296 236L285 247M300 250L291 259"/>
+  </g>
+  <g stroke="#ded8bf" stroke-width=".65" opacity=".83"><path d="M53 225L76 229M85 230L111 234M51 245L62 247M69 249L91 253M98 254L112 257M51 267L72 271M84 273L111 278M119 256L130 247M132 245L141 238M119 277L133 266M255 257L274 260M283 261L301 264M254 277L262 279M269 280L284 282M292 283L301 285M254 298L272 301M284 302L301 305M308 283L323 270M309 305L324 292M81 204L99 207M113 209L135 213M278 236L291 238M303 240L320 243"/></g>
+  <g stroke="#727b64" stroke-width=".52" opacity=".73">
+    <path d="M54 233L58 237M60 234L65 239M99 239L104 244M105 240L110 245M52 254L57 259M58 255L63 260M86 259L90 264M92 260L96 265M101 281L105 286M106 282L111 287M51 277L55 282M57 278L61 283M119 244L123 240M120 266L124 262M137 261L141 257M120 288L124 284M254 264L258 269M260 265L264 270M290 269L294 274M296 270L300 275M272 286L276 291M278 287L282 292M254 304L258 309M260 305L264 310M292 309L296 314M298 310L302 315M309 271L314 266M310 292L314 288M321 279L326 275M310 313L314 309"/>
+    <path d="M70 236L74 235L77 237M88 242L92 243M69 256L74 255L77 257M101 259L105 262M60 276L65 275M84 282L90 281L93 284M126 252L130 249L133 250M136 226L139 223M264 265L268 264L272 266M282 270L286 271M256 287L260 285L262 287M293 289L297 288M281 309L285 307L289 309M318 286L321 283M324 295L326 293M88 211L93 210M119 216L124 216M278 242L282 241M312 247L315 247"/>
+  </g>
+  <g stroke="#939781" stroke-width=".48" opacity=".6"><path d="M55 230L65 232M88 235L96 236M69 252L77 253M84 257L89 258M56 271L65 272M86 276L95 277M103 290L110 291M127 235L132 231M134 272L140 267M255 262L262 263M284 266L291 267M271 284L277 285M291 286L298 287M256 301L263 302M281 304L289 305M310 276L315 272M317 298L322 294"/></g>
+  <!-- Dampness at the channel edges remains a restrained translucent wash. -->
+  <path d="M135 260L145 252L145 274L116 297L116 288C124 285 129 273 135 260ZM251 297C258 302 263 299 267 304L268 315L251 313Z" fill="#73846b" opacity=".18"/>
+  <path d="M146 274C154 276 163 278 171 277M190 283C200 282 215 287 226 286M149 283C158 282 168 286 177 286M207 291L223 292" stroke="#d0d6c5" stroke-width=".9" opacity=".85"/>
+</svg>

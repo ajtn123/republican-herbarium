@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="prairial20-title prairial20-desc">
+  <title id="prairial20-title">Fourche — three-tined hayfork</title>
+  <desc id="prairial20-desc">A light hayfork laid diagonally, with a long, slender, weathered ash handle and three widely spaced, round-forged iron tines. The narrow tines curve gently along their length and taper to fine points for passing through dry hay. Their small curved shoulders gather into a riveted conical socket. Fine grain, worn metal edges and sparse curved engraving strokes describe the old rural implement.</desc>
+  <defs>
+    <linearGradient id="prairial20-ash" x1="174" y1="220" x2="185" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b7859" stop-opacity=".91"/><stop offset=".3" stop-color="#baa780" stop-opacity=".82"/><stop offset=".57" stop-color="#cbbb99" stop-opacity=".83"/><stop offset="1" stop-color="#958262" stop-opacity=".93"/>
+    </linearGradient>
+    <linearGradient id="prairial20-iron" x1="140" y1="87" x2="224" y2="102" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#798075" stop-opacity=".95"/><stop offset=".3" stop-color="#a5a99b" stop-opacity=".83"/><stop offset=".64" stop-color="#757f73" stop-opacity=".94"/><stop offset="1" stop-color="#959c8e" stop-opacity=".86"/>
+    </linearGradient>
+    <linearGradient id="prairial20-socket" x1="172" y1="131" x2="187" y2="131" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#657064"/><stop offset=".3" stop-color="#9ba393"/><stop offset=".55" stop-color="#b0b4a1"/><stop offset="1" stop-color="#6c786b"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(31 180 180)">
+    <!-- The unhandled ash pole is slim, with a gently swollen, rounded butt. -->
+    <path d="M175.2 132C174.5 161 174.3 187 174.9 214C175.4 244 174.3 273 173.9 298L173.2 320C173.1 324.3 175.2 327.2 178.6 327.6C182.2 327.6 184.6 324.7 184.4 320.4L184 296C183.6 267 184.7 241 184.3 214C183.9 184 184.7 159 185.3 132Z" fill="url(#prairial20-ash)" stroke="#75684f" stroke-width="1.2"/>
+    <path d="M177.2 145C176.4 169 176.4 190 177.2 212C177.9 240 176.7 267 176.8 288L176 317C176 320.1 176.8 322.1 178.2 323.5" stroke="#d6c6a5" stroke-width=".76" opacity=".85"/>
+    <path d="M182.1 147C181.2 171 181.9 192 181.4 210C181 231 182 250 181.2 271M180.8 281L181.5 318" stroke="#857250" stroke-width=".6" opacity=".8"/>
+    <g stroke="#8c7956" stroke-width=".48" opacity=".76">
+      <path d="M178.8 155L178.2 181M178.9 193L179.4 213M177.9 233L177.5 251M179.1 262L178.6 280M177.6 295L177.3 314M183 160L182.6 179M183.1 224L183 244M182.7 292L183.1 307M175.4 271L175.2 284M175.1 302L174.8 314"/>
+      <path d="M179.4 220C177.9 216.9 178 211.9 179.2 209.5C180.8 212.1 180.9 217.6 179.4 220ZM177.4 207C175.7 212.5 176.5 218 178.3 223.3M181.1 207.2C182.7 213.7 182.6 219 180.4 224.6"/>
+    </g>
+    <path d="M174.4 320C175.1 323.4 181.9 325 183.4 321.2M176 325.6C178 326.8 180.2 326.7 181.8 325.5" stroke="#817154" stroke-width=".57"/>
+    <g stroke="#72664e" stroke-width=".45" opacity=".58">
+      <path d="M174.9 177L176.5 182M175 186L176.5 191M174.9 196L176.6 202M175.1 239L176.5 244M175.1 249L176.5 254M182.6 283L184 287M182.5 311L184 315M176.2 309L177.4 314"/>
+    </g>
+    <!-- Small forged shoulders join the three round tines into a single light head. -->
+    <path d="M176.4 125.7C176.7 120.7 171.6 117.3 164.7 115.8L153.1 113.3C145.8 111.4 142 108.4 141.8 101.9L147 100C147.3 105.1 149.8 107.2 155.5 108.5L177.7 112C188 109.9 198.5 106.1 206.6 102.1C210.1 100.1 211.5 96.4 211.6 91.5L216.5 91.3C216.1 100.8 212.9 106.4 205.7 110.1L192.3 116.4C187.6 118.6 185 121.4 185.5 125.7Z" fill="url(#prairial20-iron)" stroke="#5e6a5d" stroke-width="1.12"/>
+    <!-- Each tine has a narrow round body and a long, unbarbed, drawn-out point. -->
+    <path d="M142 103.5C139.5 88.5 141 72.1 143.4 58.9C145.2 48.3 149 37 153 30.5C151.3 38.1 149.5 48.9 148.4 60.5C146.5 76.4 146.1 91.4 148.3 104.9L146.3 108.1Z" fill="url(#prairial20-iron)" stroke="#606b5d" stroke-width="1.02"/>
+    <path d="M176.6 112.8C175.8 99.6 177.2 84.2 178.4 69.8C179.8 52.7 182.1 38.7 185.2 28.8C184.6 40.6 184.1 54.9 183.6 69.7C183.2 85.9 183.7 99.4 185.2 110.7L181.1 114.5Z" fill="url(#prairial20-iron)" stroke="#5e695c" stroke-width="1.02"/>
+    <path d="M211.5 101.1C210.9 87.4 212.8 73.9 215 62.3C217.7 48.7 221 38.9 225.1 32.7C222.4 43.8 220.9 55.2 219.6 67.2C218.2 80.1 217.7 91.8 217.1 99.4L215.2 103.5Z" fill="url(#prairial20-iron)" stroke="#5d695c" stroke-width="1.02"/>
+    <!-- The light edge runs along each curved tine, with a darker lower facet. -->
+    <g stroke="#d0d1bc" stroke-width=".66" opacity=".85">
+      <path d="M145.4 100.3C143.8 86.9 144.7 72.4 146.3 60.7C147.4 50.6 149.1 42.2 150.8 36.6M179.6 106.4C178.9 93.4 180.1 80.8 181 67.7C182 52.4 183.1 41.1 184 35.3M214.2 96.2C214.5 85 215.6 73.6 217.2 63C219 51.8 221 42.2 223 37.3M149.9 108.1C158.3 111 167.5 112 176.1 113.5M187.1 113.1C195.5 110.4 204 107.5 208.6 103.7"/>
+    </g>
+    <g stroke="#536253" stroke-width=".52" opacity=".76">
+      <path d="M141.9 85L144.1 88M142 93L144.5 96M142.7 101L145.2 104M149.6 109.7L152.9 112M158 111.8L160.7 114.1M166.8 113.4L169.7 116.5M176.9 95L179.1 98.2M177 103.4L179.4 106.8M178.6 119.4L181.2 121.6M187.9 116.2L190.3 118M196 112.6L198.5 114.5M205.1 108.7L207.5 109.4M212.1 82.6L214 85.5M211.6 91.2L214 94.4"/>
+    </g>
+    <path d="M143.4 73.3L143.3 79.3M179.8 77.7L179.4 85.1M216.5 77.4L215.7 84.4M155 110.6L160.9 111.9M198.6 109.3L203 107.6" stroke="#7e7560" stroke-width=".8" opacity=".6"/>
+    <!-- The ash is seated inside a rolled conical socket, secured by one old rivet. -->
+    <path d="M175.8 118.4C178.7 117.3 182.2 117 185 118.2L187 143C183.4 145.5 177.1 145.7 173.5 143.4Z" fill="url(#prairial20-socket)" stroke="#5e6a5c" stroke-width="1.12"/>
+    <path d="M174 142.4C178.2 144.6 183.2 144.3 186.7 142.2M177.5 120.1L175.9 140.8M181.4 120L182.1 141.1" stroke="#c6c9b3" stroke-width=".68" opacity=".84"/>
+    <path d="M184.4 121.1L185.6 140.9M173.7 139.4L176.1 141M174.2 133.3L176.2 135.1" stroke="#536352" stroke-width=".58"/>
+    <ellipse cx="180" cy="134.5" rx="1.85" ry="2.05" fill="#67735f" stroke="#51604e" stroke-width=".64"/>
+    <path d="M178.9 134.1C179.1 132.7 180.2 132.6 180.9 133.5" stroke="#c3c8ad" stroke-width=".6"/>
+  </g>
+</svg>

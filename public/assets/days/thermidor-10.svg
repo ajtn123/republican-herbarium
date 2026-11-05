@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="thermidor-10-title thermidor-10-desc">
+  <title id="thermidor-10-title">Arrosoir — sheet-metal watering can</title>
+  <desc id="thermidor-10-desc">A plain eighteenth-century watering can in three-quarter view, made from seamed tinned sheet metal with subdued sage-grey and umber patina. Its round vessel has a rolled foot, a small open filling neck, an arched carrying strap and a separate rear tipping handle riveted to the wall. A soldered socket feeds a long rising spout, ending in a broad conical rose whose oval face is pierced with fine sprinkler holes. Curved engraving strokes describe the worn metal without water or surrounding plants.</desc>
+  <defs>
+    <linearGradient id="thermidor-10-body" x1="78" y1="204" x2="224" y2="212" gradientUnits="userSpaceOnUse"><stop stop-color="#8b907c" stop-opacity=".94"/><stop offset=".19" stop-color="#b2b39b" stop-opacity=".86"/><stop offset=".44" stop-color="#c7c4a8" stop-opacity=".8"/><stop offset=".7" stop-color="#aaa992" stop-opacity=".9"/><stop offset="1" stop-color="#7c8573" stop-opacity=".98"/></linearGradient>
+    <linearGradient id="thermidor-10-top" x1="121" y1="139" x2="167" y2="186" gradientUnits="userSpaceOnUse"><stop stop-color="#c5c3aa" stop-opacity=".83"/><stop offset=".5" stop-color="#b1b29a" stop-opacity=".88"/><stop offset="1" stop-color="#8f9780"/></linearGradient>
+    <linearGradient id="thermidor-10-strap" x1="111" y1="79" x2="187" y2="153" gradientUnits="userSpaceOnUse"><stop stop-color="#a5a58e"/><stop offset=".45" stop-color="#c2bfa1"/><stop offset=".8" stop-color="#9b9d85"/><stop offset="1" stop-color="#727d69"/></linearGradient>
+    <linearGradient id="thermidor-10-spout" x1="245" y1="193" x2="258" y2="203" gradientUnits="userSpaceOnUse"><stop stop-color="#969e86"/><stop offset=".32" stop-color="#c1c0a4"/><stop offset=".62" stop-color="#b2b39b"/><stop offset="1" stop-color="#777f6d"/></linearGradient>
+    <linearGradient id="thermidor-10-rose" x1="285" y1="110" x2="317" y2="141" gradientUnits="userSpaceOnUse"><stop stop-color="#bab69a"/><stop offset=".47" stop-color="#9ba18a"/><stop offset="1" stop-color="#717c69"/></linearGradient>
+    <linearGradient id="thermidor-10-face" x1="0" y1="-14" x2="0" y2="14" gradientUnits="userSpaceOnUse"><stop stop-color="#c5c0a0"/><stop offset=".5" stop-color="#aaa98e"/><stop offset="1" stop-color="#959d83"/></linearGradient>
+    <clipPath id="thermidor-10-wall"><path d="M79 164C80 196 81 247 84 277C91 307 207 311 220 280L223 167C207 189 98 191 79 164Z"/></clipPath>
+  </defs>
+  <!-- The rear tipping loop is riveted at both ends, behind the vessel. -->
+  <path d="M88 177C70 164 52 172 45 190C35 216 42 241 59 254C67 260 75 263 87 260L87 251C77 253 70 250 64 245C51 233 47 213 53 195C58 180 70 176 86 185Z" fill="url(#thermidor-10-strap)" stroke="#5e6556" stroke-width="1.5"/>
+  <path d="M82 180C67 171 55 178 49 194C41 217 48 241 64 252C70 256 77 258 83 256" stroke="#c8c3a4" stroke-width=".8"/>
+  <path d="M45 201C42 215 45 231 53 241M61 177C65 175 71 175 76 177M59 248L67 253M48 191L52 194M43 207L47 209M44 223L48 224M49 238L53 236M61 251L64 248" stroke="#72705b" stroke-width=".58"/>
+  <!-- Rolled cylindrical wall and a shallow enclosed top. -->
+  <path d="M79 164C80 196 81 247 84 277C91 307 207 311 220 280L223 167C207 189 98 191 79 164Z" fill="url(#thermidor-10-body)" stroke="#626958" stroke-width="1.55"/>
+  <g clip-path="url(#thermidor-10-wall)">
+    <path d="M83 169C89 189 97 195 98 221L100 278C112 291 140 295 165 294L165 307L77 303Z" fill="#7e8b75" opacity=".12"/>
+    <path d="M109 189C119 202 114 219 116 241C117 264 126 276 124 290C134 297 159 296 168 296C169 278 165 259 171 240C174 219 171 201 177 189Z" fill="#d7cfac" opacity=".13"/>
+    <path d="M191 181C191 208 194 244 191 292L200 295C204 260 201 214 203 181Z" fill="#7e806b" opacity=".14"/>
+    <path d="M191 182C190 213 194 256 191 292M194 183C194 219 197 259 194 293" stroke="#747862" stroke-width=".7"/>
+    <path d="M196 185C197 215 199 256 196 292" stroke="#d2c7a4" stroke-width=".62" opacity=".8"/>
+    <path d="M86 186C89 191 91 202 91 211M87 215C89 239 87 252 93 268M93 277C100 286 116 290 129 291M205 187C209 198 209 212 208 222M210 260C210 274 206 283 200 288" stroke="#6d7662" stroke-width=".7"/>
+    <path d="M102 197C102 215 105 236 103 251M105 263C106 277 109 283 117 285M117 204L118 225M123 250C122 261 125 272 127 278M144 197L144 211M153 262L153 282M178 195C177 211 179 220 178 233M177 253L179 278" stroke="#ded5b4" stroke-width=".7" opacity=".65"/>
+    <g stroke="#6f7662" stroke-width=".5" opacity=".68">
+      <path d="M84 192Q89 196 94 197M84 201Q89 205 94 206M85 212Q89 216 95 218M85 224Q89 228 95 230M86 237Q90 241 95 242M87 250Q91 254 97 256M89 263Q93 268 100 269M92 276Q97 281 104 283M104 283L108 289M113 286L117 292M124 290L127 295M135 292L138 297M146 294L149 299M157 294L160 299M169 293L172 299M181 291L184 297M203 275L215 266M203 265L216 255M207 247L218 238M211 225L220 218M213 206L221 202M213 194L221 191"/>
+      <path d="M98 223L100 234M100 243L100 253M107 210L109 219M111 269L115 278M129 203L130 213M136 250L136 261M157 221L157 230M166 278L166 286M184 224L185 237M184 262L184 272M204 232L205 240"/>
+    </g>
+    <path d="M98 275C106 282 122 286 137 287M149 288L172 288M181 287L192 284" stroke="#8b8065" stroke-width=".55" opacity=".68"/>
+  </g>
+  <ellipse cx="151" cy="165" rx="72" ry="25" fill="url(#thermidor-10-top)" stroke="#656c59" stroke-width="1.45"/>
+  <path d="M80 164C83 190 208 199 223 168L223 173C209 198 96 198 81 173Z" fill="#969d83" stroke="#6b705c" stroke-width=".9"/>
+  <path d="M83 166C92 187 204 194 219 171M90 156C105 146 131 144 149 145M169 146C188 148 208 154 216 162" stroke="#d4cdb0" stroke-width=".75" opacity=".83"/>
+  <path d="M91 160C97 156 106 154 113 153M158 146C172 147 185 149 195 153M175 181C188 179 201 176 207 172M94 173L104 176M111 178L120 179M177 184L186 183M197 179L204 177" stroke="#7a7f68" stroke-width=".6"/>
+  <!-- The small open fill neck has a dark interior and a soldered flange. -->
+  <ellipse cx="135" cy="159" rx="24" ry="11" fill="#929880" stroke="#70725b" stroke-width=".9"/>
+  <path d="M115 154L116 163C119 171 151 173 155 163L155 154Z" fill="#a1a58a" stroke="#686e59" stroke-width="1.05"/>
+  <ellipse cx="135" cy="154" rx="20" ry="8.6" fill="#6d7966" stroke="#6a6e58" stroke-width="1.1"/>
+  <ellipse cx="135" cy="154.3" rx="16.7" ry="6.2" fill="#505f50" stroke="#b8b498" stroke-width=".65"/>
+  <path d="M120 153C126 149 143 149 150 153M120 163C127 167 143 167 151 163" stroke="#d2c7a6" stroke-width=".65"/>
+  <path d="M118 158L119 162M123 161L124 165M149 161L149 165" stroke="#737760" stroke-width=".55"/>
+  <!-- A carrying strap arches between two soldered, riveted ears. -->
+  <path d="M105 150L107 135L118 137L119 152C116 156 108 155 105 150Z" fill="#8b927b" stroke="#656d59" stroke-width="1"/>
+  <path d="M188 161L187 146L200 146L203 162C200 168 191 168 188 161Z" fill="#888f78" stroke="#626a57" stroke-width="1"/>
+  <path d="M108 144C104 111 108 88 129 77C149 66 171 72 186 91C199 109 200 131 197 156L189 156C192 134 191 112 180 97C168 81 151 76 135 85C119 94 116 113 118 144Z" fill="url(#thermidor-10-strap)" stroke="#636a57" stroke-width="1.5"/>
+  <path d="M112 139C109 113 113 91 132 80C150 70 171 77 184 95C195 112 196 133 193 152" stroke="#d8ceb0" stroke-width=".8"/>
+  <path d="M115 126C114 108 119 94 131 87M139 80C153 77 167 82 177 94M186 111C190 123 190 139 189 150M110 123L116 124M110 114L116 115M112 104L118 107M116 94L122 98M123 86L128 90M135 78L138 82M145 75L146 80M156 76L155 81M167 80L165 84M179 88L175 92M187 99L182 102M192 112L187 114M195 127L190 128M195 141L190 141" stroke="#77765e" stroke-width=".55"/>
+  <g fill="#5c6854" stroke="#cec3a0" stroke-width=".55"><ellipse cx="112.2" cy="148.5" rx="2" ry="1.8"/><ellipse cx="196" cy="161" rx="2.1" ry="1.9"/></g>
+  <!-- Upper and lower plates secure the rear loop to the body. -->
+  <path d="M82 176L91 180L92 194L83 190Z" fill="#8a9179" stroke="#626a57" stroke-width=".8"/>
+  <path d="M85 247L95 251L96 264L86 260Z" fill="#8a9078" stroke="#626a57" stroke-width=".8"/>
+  <g fill="#5d6955" stroke="#beb99a" stroke-width=".45"><ellipse cx="87.3" cy="184.8" rx="1.6" ry="1.9"/><ellipse cx="90.6" cy="256.7" rx="1.6" ry="1.9"/></g>
+  <!-- A broad soldered socket spreads the load where the rising spout meets the wall. -->
+  <path d="M201 226C209 224 222 231 228 241C232 251 227 260 219 261C210 260 201 249 200 239Z" fill="#8d967d" stroke="#616b57" stroke-width="1.15"/>
+  <path d="M203 229C211 229 223 238 225 246C227 253 223 257 218 257" stroke="#c5bea0" stroke-width=".65"/>
+  <path d="M206 236C228 217 243 191 257 170C267 155 277 142 285 132L296 141C285 155 276 168 267 183C253 208 241 238 220 254C215 254 208 245 206 236Z" fill="url(#thermidor-10-spout)" stroke="#626b57" stroke-width="1.5"/>
+  <path d="M210 236C231 215 247 186 261 167C270 154 279 142 287 135" stroke="#ded1ad" stroke-width=".8" opacity=".9"/>
+  <path d="M219 248C241 228 252 201 263 181C273 164 282 150 291 140M225 235L232 226M242 213L249 200M259 184L265 174M275 158L281 149" stroke="#7a8068" stroke-width=".65"/>
+  <path d="M215 244L220 246M223 235L228 238M231 224L236 228M240 211L245 215M248 198L253 202M256 185L261 189M264 173L269 176M272 160L277 163M280 149L285 152" stroke="#76806a" stroke-width=".48" opacity=".72"/>
+  <!-- A detachable, solder-seamed conical rose is set squarely on the tube. -->
+  <path d="M281 134L287 128L299 137L294 145C291 148 279 140 281 134Z" fill="#87927a" stroke="#65705b" stroke-width="1.05"/>
+  <path d="M285 133L295 141M284 137L291 143" stroke="#d2c5a1" stroke-width=".6"/>
+  <path d="M285 140C281 130 278 115 281 102C297 99 323 118 328 132C316 139 300 145 290 145Z" fill="url(#thermidor-10-rose)" stroke="#626b56" stroke-width="1.25"/>
+  <path d="M285 139C289 128 290 115 286 104M290 142C304 137 315 133 321 129M289 136L293 138M297 133L300 136M305 130L308 133M313 127L316 130" stroke="#6a745e" stroke-width=".6"/>
+  <path d="M283 113C284 121 286 129 288 134M294 140L303 137" stroke="#c8c0a0" stroke-width=".65"/>
+  <g transform="translate(304 117) rotate(35)">
+    <ellipse rx="29" ry="14.2" fill="url(#thermidor-10-face)" stroke="#626a54" stroke-width="1.2"/>
+    <ellipse rx="26.6" ry="11.8" stroke="#d1c6a3" stroke-width=".72"/>
+    <path d="M-27 2C-21 16 20 17 28 2M-24-6C-17-13 16-13 24-6" stroke="#777d62" stroke-width=".55" opacity=".85"/>
+    <g fill="#5d6a54" stroke="#c5bb97" stroke-width=".25">
+      <ellipse cx="-16" cy="-6.4" rx="1.12" ry=".74"/><ellipse cx="-8" cy="-8" rx="1.15" ry=".77"/><ellipse cx="0" cy="-8.6" rx="1.15" ry=".77"/><ellipse cx="8" cy="-7.9" rx="1.15" ry=".77"/><ellipse cx="16" cy="-6.3" rx="1.12" ry=".74"/>
+      <ellipse cx="-21" cy="-2.5" rx="1.13" ry=".8"/><ellipse cx="-13" cy="-3.1" rx="1.18" ry=".82"/><ellipse cx="-4.5" cy="-3.8" rx="1.18" ry=".82"/><ellipse cx="4" cy="-3.7" rx="1.18" ry=".82"/><ellipse cx="12.5" cy="-3.1" rx="1.18" ry=".82"/><ellipse cx="21" cy="-2" rx="1.13" ry=".8"/>
+      <ellipse cx="-23" cy="2.4" rx="1.1" ry=".8"/><ellipse cx="-16" cy="1.6" rx="1.18" ry=".83"/><ellipse cx="-8" cy="1" rx="1.2" ry=".85"/><ellipse cx="0" cy=".8" rx="1.2" ry=".85"/><ellipse cx="8" cy="1.1" rx="1.2" ry=".85"/><ellipse cx="16" cy="1.7" rx="1.18" ry=".83"/><ellipse cx="23" cy="2.7" rx="1.1" ry=".8"/>
+      <ellipse cx="-19" cy="6.3" rx="1.1" ry=".74"/><ellipse cx="-11" cy="5.8" rx="1.17" ry=".8"/><ellipse cx="-3" cy="5.5" rx="1.18" ry=".8"/><ellipse cx="5" cy="5.7" rx="1.18" ry=".8"/><ellipse cx="13" cy="6.1" rx="1.17" ry=".8"/><ellipse cx="20" cy="6.4" rx="1.1" ry=".74"/>
+      <ellipse cx="-11" cy="9.4" rx="1.05" ry=".65"/><ellipse cx="-3" cy="9.3" rx="1.08" ry=".67"/><ellipse cx="5" cy="9.4" rx="1.08" ry=".67"/><ellipse cx="12" cy="9.4" rx="1.05" ry=".65"/>
+    </g>
+  </g>
+  <!-- The folded base hoop closes and stiffens the thin sheet-metal vessel. -->
+  <path d="M84 274C89 299 204 305 220 277L220 285C209 312 95 310 85 283Z" fill="#8c947b" stroke="#626b56" stroke-width="1.05"/>
+  <path d="M87 280C103 302 202 305 217 283" stroke="#c8c2a3" stroke-width=".8"/>
+  <path d="M92 286C101 293 112 296 124 298M137 300L157 301M178 300L192 297M204 293L211 289" stroke="#72765e" stroke-width=".65"/>
+  <path d="M99 289L102 294M109 293L111 298M121 296L123 301M134 299L136 303M149 300L151 305M164 300L166 305M179 299L181 304M193 296L195 300M205 291L207 295" stroke="#69735c" stroke-width=".47" opacity=".7"/>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="ventose10-title ventose10-desc">
+  <title id="ventose10-title">Bêche — a square-bladed digging spade</title>
+  <desc id="ventose10-desc">A soil-cutting spade lies diagonally, with a long ash shaft and a small wooden D grip. Its forged socket flares into a flat, nearly rectangular iron blade. Two turned upper shoulders provide broad foot treads, while the straight lower edge carries a bright, worn bevel. Fine wood grain, hammer marks and sparse engraved strokes describe muted brown wood and weathered grey steel on a transparent ground.</desc>
+  <defs>
+    <linearGradient id="ventose10-ash" x1="173" y1="140" x2="188" y2="141" gradientUnits="userSpaceOnUse"><stop stop-color="#827154" stop-opacity=".92"/><stop offset=".28" stop-color="#b6a17b" stop-opacity=".87"/><stop offset=".57" stop-color="#c7b58e" stop-opacity=".83"/><stop offset="1" stop-color="#927e59" stop-opacity=".94"/></linearGradient>
+    <linearGradient id="ventose10-grip" x1="157" y1="37" x2="201" y2="88" gradientUnits="userSpaceOnUse"><stop stop-color="#c0ad86" stop-opacity=".88"/><stop offset=".44" stop-color="#b09a70" stop-opacity=".88"/><stop offset="1" stop-color="#897450" stop-opacity=".95"/></linearGradient>
+    <linearGradient id="ventose10-steel" x1="137" y1="266" x2="216" y2="277" gradientUnits="userSpaceOnUse"><stop stop-color="#717a71" stop-opacity=".85"/><stop offset=".21" stop-color="#a8ada0" stop-opacity=".8"/><stop offset=".57" stop-color="#b9bcad" stop-opacity=".72"/><stop offset=".83" stop-color="#939c90" stop-opacity=".84"/><stop offset="1" stop-color="#6c776c" stop-opacity=".94"/></linearGradient>
+    <linearGradient id="ventose10-socket" x1="168" y1="218" x2="191" y2="219" gradientUnits="userSpaceOnUse"><stop stop-color="#5f6b60"/><stop offset=".34" stop-color="#a7ae9d"/><stop offset=".55" stop-color="#b9bdab"/><stop offset="1" stop-color="#637165"/></linearGradient>
+    <linearGradient id="ventose10-tread" x1="175" y1="225" x2="175" y2="238" gradientUnits="userSpaceOnUse"><stop stop-color="#b8bbaa"/><stop offset=".54" stop-color="#8b9587"/><stop offset="1" stop-color="#606d61"/></linearGradient>
+    <linearGradient id="ventose10-bevel" x1="176" y1="307" x2="176" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#969f90" stop-opacity=".6"/><stop offset=".72" stop-color="#d0d1bc" stop-opacity=".92"/><stop offset="1" stop-color="#9ca592"/></linearGradient>
+  </defs>
+  <g transform="rotate(39 180 180)">
+    <!-- Split ash yoke and cross grip form a small open hand hold. -->
+    <path d="M156 39C158 34 168 32 180 32C192 32 202 34 205 39L201 68C200 78 193 86 185 93L184 106L175 106L174 94C164 86 158 78 158 68ZM165 45L167 66C168 73 172 79 179 84C186 79 192 73 193 66L196 45C187 42 173 42 165 45Z" fill="url(#ventose10-grip)" fill-rule="evenodd" stroke="#756348" stroke-width="1.35"/>
+    <path d="M156 39C167 36 194 36 205 39L204 48C193 46 167 45 157 48Z" fill="#b7a078" stroke="#776348" stroke-width=".9"/>
+    <path d="M159 40C171 38 190 38 201 40M160 44C173 42 188 43 201 44" stroke="#d5c299" stroke-width=".65" opacity=".85"/>
+    <path d="M161 49L163 65C164 73 169 80 175 85M198 49L196 66C195 73 191 78 185 83M177 91L178 101M182 91L181 101" stroke="#d0ba8e" stroke-width=".75"/>
+    <path d="M159 51L161 67C162 75 166 81 171 85M201 51L198 68C197 75 192 81 188 85M173 87L177 91M183 89L188 84" stroke="#806a49" stroke-width=".6"/>
+    <path d="M159 39C161 41 161 45 159 47M201 39C198 41 199 45 201 47M167 39L175 39M185 40L195 40M169 45L177 45M185 45L194 45" stroke="#8c7653" stroke-width=".55"/>
+    <ellipse cx="160.5" cy="43" rx="1.1" ry="1.35" fill="#7a684b" stroke="#645e46" stroke-width=".45"/>
+    <ellipse cx="199.4" cy="43" rx="1.1" ry="1.35" fill="#7a684b" stroke="#645e46" stroke-width=".45"/>
+    <!-- The long, slender shaft is seated deeply in the metal socket. -->
+    <path d="M175 99C175 125 176 149 175 172C174 193 173 215 174 238L186 238C184 213 184 193 185 172C186 149 185 124 184 99C181 101 178 101 175 99Z" fill="url(#ventose10-ash)" stroke="#736449" stroke-width="1.35"/>
+    <path d="M177 106C178 129 178 153 177 177C176 198 177 216 177 231M181 105C182 127 182 145 182 163M181 180L180 208M181 217L182 233" stroke="#d4c198" stroke-width=".75" opacity=".85"/>
+    <path d="M180 107C179 131 181 150 180 166M183 120C184 140 183 156 183 174M178 186C177 199 179 210 178 223M184 184L183 203M179 231L180 237" stroke="#8b7652" stroke-width=".57" opacity=".85"/>
+    <path d="M177 143C175 148 176 155 178 158C180 154 180 147 177 143ZM176 139C173 147 173 156 177 162M181 142C184 150 182 159 180 163" stroke="#8c7854" stroke-width=".55" opacity=".8"/>
+    <g stroke="#76674b" stroke-width=".48" opacity=".65"><path d="M175 111L177 115M175 119L177 123M175 167L177 172M175 178L177 183M174 206L176 211M175 218L177 224M182 108L184 112M182 132L184 136M182 167L184 171M182 223L184 228"/></g>
+    <path d="M178 115L178 129M182 192L181 201M177 172L176 181M181 209L181 216" stroke="#7c6b4d" stroke-width=".45" opacity=".6"/>
+    <!-- A flat sheet, nearly parallel-sided, rather than a hollow scoop. -->
+    <path d="M138 233L169 232L179 224L190 232L218 233L212 318L145 318Z" fill="url(#ventose10-steel)" stroke="#5d685d" stroke-width="1.5"/>
+    <path d="M138 235L141 237L148 316L145 318Z" fill="#6a786b" opacity=".5"/>
+    <path d="M215 237L211 311L208 315L213 237Z" fill="#536656" opacity=".22"/>
+    <path d="M146 242C148 265 150 287 152 306M208 241L204 307" stroke="#c5c8b5" stroke-width=".7" opacity=".78"/>
+    <!-- Folded-over shoulders give two clearly visible steps for the foot. -->
+    <path d="M137 226L168 226L172 232L138 234Z" fill="url(#ventose10-tread)" stroke="#5d695d" stroke-width="1.1"/>
+    <path d="M137 226L138 234L140 238L172 235L172 232L138 234Z" fill="#737f70" stroke="#5e6b5c" stroke-width=".85"/>
+    <path d="M189 226L218 227L219 234L187 232Z" fill="url(#ventose10-tread)" stroke="#5d695d" stroke-width="1.1"/>
+    <path d="M187 232L219 234L217 238L187 235Z" fill="#6a796a" stroke="#5e6b5c" stroke-width=".85"/>
+    <path d="M140 228L166 228M192 228L215 229M141 234L166 233M191 233L215 235" stroke="#c6c9b4" stroke-width=".72"/>
+    <g stroke="#58685a" stroke-width=".5" opacity=".75"><path d="M144 228L146 231M151 227L153 231M159 227L161 230M197 228L199 231M205 229L207 232M212 229L214 232M144 235L147 237M152 234L155 236M160 233L163 236M195 234L198 236M205 235L207 237"/></g>
+    <!-- Forged socket tapers around the ash and flares onto the blade heel. -->
+    <path d="M172 201C175 199 183 199 187 201L187 221C188 230 191 238 196 246C188 249 172 249 164 246C169 238 172 230 172 221Z" fill="url(#ventose10-socket)" stroke="#5b695b" stroke-width="1.2"/>
+    <path d="M172 201C176 204 183 204 187 201M174 201C177 199 183 200 185 201" stroke="#556554" stroke-width=".8"/>
+    <path d="M175 206L175 221C175 231 173 239 170 245M179 206L179 224C179 233 181 241 183 247" stroke="#c6cab5" stroke-width=".75" opacity=".85"/>
+    <path d="M184 206L184 224C185 233 187 239 190 245M168 241L172 245M187 238L191 242M186 242L190 246" stroke="#5b6b59" stroke-width=".65"/>
+    <path d="M178 204C177 214 179 223 177 233" stroke="#899680" stroke-width=".55"/>
+    <ellipse cx="179.6" cy="216" rx="2.1" ry="2.5" fill="#65735f" stroke="#4f614e" stroke-width=".7"/>
+    <path d="M178 215C179 213 181 213 181 215" stroke="#c7cab5" stroke-width=".7"/>
+    <path d="M167 247C175 250 187 250 194 247" stroke="#66755f" stroke-width=".65" opacity=".7"/>
+    <!-- Broad face bears sparse longitudinal polishing and small forging scars. -->
+    <g stroke="#6b796a" stroke-width=".57" opacity=".73">
+      <path d="M143 243L146 251M144 254L147 262M145 268L148 276M146 281L149 289M147 295L150 304M213 245L210 253M212 258L209 266M211 272L208 280M210 285L207 293M209 299L206 308"/>
+      <path d="M154 246C154 260 157 272 156 281M160 286L162 300M166 252L167 265M171 274L172 289M180 259L179 278M187 286L185 303M198 248L196 267M199 276L197 289M173 299L174 307"/>
+    </g>
+    <g stroke="#cbd0bc" stroke-width=".68" opacity=".85">
+      <path d="M151 248L153 264M158 271L159 281M164 286L165 300M175 253L175 266M181 282L181 297M192 251L190 269M201 289L199 302M167 270L168 278M191 276L190 284"/>
+    </g>
+    <g stroke="#6c7968" stroke-width=".48" opacity=".6"><path d="M159 259L163 257M174 286L179 284M186 266L190 264M193 295L197 293M154 297L158 298M169 305L174 303M204 257L208 255M165 245L168 248"/></g>
+    <path d="M146 277C149 278 148 284 151 286C149 288 147 283 146 277ZM201 240C204 243 202 249 200 251C198 248 199 244 201 240ZM181 300C185 299 189 300 191 302C187 304 183 302 181 300Z" fill="#a18a68" opacity=".2"/>
+    <!-- A long straight bevel and square corners are the spade's cutting edge. -->
+    <path d="M145 308C165 310 191 310 213 308L212 318L145 318Z" fill="url(#ventose10-bevel)" stroke="#74816d" stroke-width=".6"/>
+    <path d="M146 316L211 316M148 312L160 313M169 313L180 313M192 313L207 312" stroke="#d9dac2" stroke-width=".75" opacity=".9"/>
+    <path d="M145 318L163 318L165 317L167 318L192 318L193 317L195 318L212 318" stroke="#5c6b59" stroke-width="1.1"/>
+    <path d="M150 310L152 314M157 311L159 314M177 312L179 315M197 311L199 315M205 310L207 314" stroke="#73836c" stroke-width=".43" opacity=".72"/>
+  </g>
+</svg>

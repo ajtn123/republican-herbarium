@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="germinal-30-title germinal-30-desc">
+  <title id="germinal-30-title">Greffoir — hand grafting knife</title>
+  <desc id="germinal-30-desc">A precise eighteenth-century grafting knife lies diagonally, its short straight cutting blade ending in a fine, controlled point. A pale single bevel follows the nearly straight cutting edge below a subdued grey steel face and a thin forged spine. Two small peened iron pins secure a gently worn fruitwood handle around the full tang, with a modest plain ferrule at the blade heel. Fine engraved grain and hatching accompany translucent walnut, olive grey and cream washes.</desc>
+  <defs>
+    <linearGradient id="germinal-30-steel" x1="45" y1="-16" x2="49" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b9387" stop-opacity=".92"/><stop offset=".35" stop-color="#b5b8a6" stop-opacity=".84"/><stop offset=".73" stop-color="#a0a997" stop-opacity=".88"/><stop offset="1" stop-color="#7d8978" stop-opacity=".94"/>
+    </linearGradient>
+    <linearGradient id="germinal-30-bevel" x1="63" y1="6" x2="65" y2="16" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a7af9b"/><stop offset=".5" stop-color="#d4d4bc"/><stop offset="1" stop-color="#e3ddc6"/>
+    </linearGradient>
+    <linearGradient id="germinal-30-wood" x1="-77" y1="-15" x2="-77" y2="22" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c4aa7f" stop-opacity=".9"/><stop offset=".27" stop-color="#b99b70" stop-opacity=".89"/><stop offset=".65" stop-color="#a88b62" stop-opacity=".93"/><stop offset="1" stop-color="#897052" stop-opacity=".97"/>
+    </linearGradient>
+    <linearGradient id="germinal-30-ferrule" x1="-5" y1="-15" x2="-5" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#777e6c"/><stop offset=".29" stop-color="#b5b49a"/><stop offset=".55" stop-color="#9c9f88"/><stop offset="1" stop-color="#636d59"/>
+    </linearGradient>
+    <clipPath id="germinal-30-grip"><path d="M-14-13C-44-14-69-18-98-18C-118-18-136-15-144-8C-150-3-149 7-143 13C-133 22-113 24-95 22C-69 19-44 16-14 17Z"/></clipPath>
+  </defs>
+  <g transform="translate(187 178) rotate(-39) scale(1.1)">
+    <!-- The exposed tang lies between the two plain wooden handle scales. -->
+    <path d="M12-11L-15-14C-47-15-71-19-99-19C-120-19-137-16-145-9C-152-4-151 8-145 15C-134 25-114 26-95 24C-69 21-43 18-14 19L11 16Z" fill="#6d745f" stroke="#5b6252" stroke-width="1.2"/>
+    <path d="M-143 13C-130 22-112 24-95 22C-69 19-44 16-14 17L-14 19C-43 18-69 21-95 24C-114 26-134 25-145 15Z" fill="#596451" stroke="#626b57" stroke-width=".6"/>
+    <!-- A narrow top plane follows the gently dropped point of the short blade. -->
+    <path d="M3-14L62-14C80-14 94-8 111 5L108 5C91-5 78-10 61-10L3-10Z" fill="#68745f" stroke="#586452" stroke-width="1"/>
+    <path d="M9-14L60-14C78-14 94-8 107 2" stroke="#c4c5ab" stroke-width=".6" opacity=".82"/>
+    <!-- The cutting edge is almost straight; there is no hooked return at the tip. -->
+    <path d="M3-11L61-11C79-11 94-5 111 5L89 8L11 16L3 15Z" fill="url(#germinal-30-steel)" stroke="#5b6855" stroke-width="1.35"/>
+    <path d="M10-8L60-8C77-8 91-3 102 3C82-1 58 1 38 3L10 7Z" fill="#d1cdb7" opacity=".23"/>
+    <path d="M13 1C38-1 62-3 82 0L101 4L65 8L13 12Z" fill="#6f8067" opacity=".14"/>
+    <path d="M11 9L76 3C91 2 102 3 111 5L89 8L11 16Z" fill="url(#germinal-30-bevel)" stroke="#98a28c" stroke-width=".6"/>
+    <path d="M11 16L89 8L111 5" stroke="#e1ddc6" stroke-width=".85"/>
+    <path d="M12 9L75 3C88 2 101 3 108 4" stroke="#85957d" stroke-width=".56"/>
+    <!-- Slightly broken strokes show a hand finished steel face, leaving the edge clear. -->
+    <g stroke="#6b7b63" stroke-width=".53" opacity=".74">
+      <path d="M17-7L42-7M49-7L61-7M69-6C78-5 85-3 91-1M20-2L35-3M44-3L57-3M65-2L73-1M15 4L28 3M35 3L45 2M54 1L63 1"/>
+      <path d="M19-9L22-5M28-10L31-6M38-10L41-6M48-10L51-6M59-10L62-6M69-9L72-5M79-7L82-3M89-4L92 0M98 0L101 3"/>
+    </g>
+    <g stroke="#d8d5be" stroke-width=".57" opacity=".8">
+      <path d="M19-5L37-5M45-5L59-5M70-4L80-2M15 2L26 1M34 0L48-1M57-1L65-1M22 11L42 9M54 8L68 6M84 5L96 5"/>
+    </g>
+    <g stroke="#8b9780" stroke-width=".42" opacity=".64">
+      <path d="M22 9L24 13M32 8L34 12M43 7L45 11M54 6L56 10M66 5L68 9M78 4L80 8M90 4L92 7"/>
+      <path d="M38-1L41-1M57-4L60-4M73-1L76 0M31 4L34 4M83 1L86 2"/>
+    </g>
+    <!-- Rounded fruitwood scales, modestly asymmetric from use. -->
+    <path d="M-14-13C-44-14-69-18-98-18C-118-18-136-15-144-8C-150-3-149 7-143 13C-133 22-113 24-95 22C-69 19-44 16-14 17Z" fill="url(#germinal-30-wood)" stroke="#725e45" stroke-width="1.4"/>
+    <path d="M-144-7C-134-14-115-16-97-15C-68-15-42-11-15-10L-15-13C-44-14-69-18-98-18C-118-18-136-15-144-8Z" fill="#dac099" opacity=".36"/>
+    <path d="M-145 8C-133 17-113 19-96 18C-70 15-43 12-14 13L-14 17C-44 16-69 19-95 22C-113 24-133 22-143 13Z" fill="#776247" opacity=".2"/>
+    <g clip-path="url(#germinal-30-grip)">
+      <g stroke="#826849" stroke-width=".61" opacity=".8">
+        <path d="M-137-6C-120-12-101-12-84-10C-63-8-39-5-20-6M-139 0C-120-6-102-5-85-4C-68-3-52 0-35 0M-141 7C-127 12-110 12-96 10C-76 7-63 6-45 6L-22 6M-134 14C-120 18-104 18-91 15C-74 12-56 10-37 11M-82-14C-63-13-45-9-26-10M-91 20C-68 16-44 13-21 15"/>
+        <path d="M-76 1C-81-3-91-4-96-1C-94 4-82 5-76 1ZM-101-3C-94-8-80-5-72 0M-101 4C-91 9-77 7-69 2M-130 4C-124 1-118 1-112 2M-62 2C-52 3-43 3-35 3"/>
+      </g>
+      <g stroke="#ddc39b" stroke-width=".69" opacity=".77">
+        <path d="M-135-7C-122-11-109-11-100-10M-91-12L-78-11M-68-9L-47-6M-39-5L-22-5M-138 5C-128 8-119 9-109 8M-104 15L-92 13M-83 11L-62 8M-54 8L-36 8M-28 9L-19 9M-89 1L-82 1"/>
+      </g>
+      <g stroke="#715b41" stroke-width=".43" opacity=".67">
+        <path d="M-145-4L-140-1M-147 2L-141 5M-144 9L-138 11M-136 17L-130 18M-122-16L-118-12M-111-17L-107-13M-68-16L-64-12M-57-15L-53-11M-38-13L-34-9M-25-13L-21-9M-124 20L-119 16M-113 22L-108 18M-71 18L-67 14M-59 17L-55 13M-39 16L-35 12"/>
+        <path d="M-125-3L-113-3M-108-7L-98-7M-117 5L-109 5M-61-3L-49-2M-47 5L-36 5M-58 12L-48 11M-135 1L-130 0M-78 13L-72 12"/>
+      </g>
+    </g>
+    <path d="M-145-5C-149 0-147 6-143 10M-140 12C-132 18-119 20-109 19" stroke="#d2b68b" stroke-width=".66" opacity=".78"/>
+    <!-- Two irregular iron peens are sunk flush in the wood, not screw heads. -->
+    <g fill="#82856c" stroke="#5f654f" stroke-width=".82">
+      <path d="M-121-3C-118-5-114-4-113-1C-111 2-113 5-116 5C-119 6-122 3-122 1Z"/>
+      <path d="M-41-2C-38-4-34-3-33 0C-32 3-34 5-37 5C-40 5-42 2-41-2Z"/>
+    </g>
+    <g stroke="#d0c9a9" stroke-width=".65">
+      <path d="M-119-2Q-117-3-115-1M-39-1Q-37-2-35 0"/>
+    </g>
+    <g stroke="#59634f" stroke-width=".5">
+      <path d="M-118 2L-115 2M-37 2L-35 1"/>
+    </g>
+    <!-- A short folded iron collar protects the end grain at the heel. -->
+    <path d="M-14-14L-1-13L2-10L3 15L0 18L-14 18Z" fill="url(#germinal-30-ferrule)" stroke="#606952" stroke-width="1.15"/>
+    <path d="M-13-10L-3-9L0-7M-13 13L0 13M-11-8L-11 10" stroke="#d0c9a8" stroke-width=".62" opacity=".82"/>
+    <path d="M-2-10L-1 14M-13 16L-5 16M-7-12L-6-8M-7 8L-6 13" stroke="#606c55" stroke-width=".58" opacity=".8"/>
+    <path d="M3-10L7-10L8 14L3 15" fill="#7d8971" stroke="#5d6953" stroke-width=".75"/>
+    <path d="M4-8L6-8" stroke="#b5b69b" stroke-width=".55"/>
+  </g>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose30-title nivose30-desc">
+  <title id="nivose30-title">Crible — a bentwood grain sieve</title>
+  <desc id="nivose30-desc">An oblique view into an empty circular grain sieve. A broad low hoop of steam-bent beech has a thin rounded upper edge and an overlapped, pinned scarf joint on the near right. A taut fine grey woven screen rests in a narrow retaining band at the bottom of the hoop, with small binding stitches visible along the rear interior. Its small regular apertures and three stray grains show the sieve's separating function. Warm translucent wood washes, curved grain and sparse engraving strokes describe its construction.</desc>
+  <defs>
+    <linearGradient id="nivose30-wood" x1="49" y1="184" x2="310" y2="227" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#97805e" stop-opacity=".88"/><stop offset=".25" stop-color="#baa17b" stop-opacity=".86"/><stop offset=".57" stop-color="#c1aa83" stop-opacity=".87"/><stop offset=".82" stop-color="#a38b65" stop-opacity=".94"/><stop offset="1" stop-color="#806e51" stop-opacity=".96"/>
+    </linearGradient>
+    <linearGradient id="nivose30-inner" x1="180" y1="93" x2="180" y2="199" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a28e6b" stop-opacity=".79"/><stop offset=".28" stop-color="#c3b18c" stop-opacity=".7"/><stop offset=".63" stop-color="#82785d" stop-opacity=".6"/><stop offset="1" stop-color="#b8aa89" stop-opacity=".36"/>
+    </linearGradient>
+    <linearGradient id="nivose30-edge" x1="180" y1="86" x2="180" y2="223" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#cbb792" stop-opacity=".93"/><stop offset=".4" stop-color="#b29b74" stop-opacity=".9"/><stop offset="1" stop-color="#d1ba92" stop-opacity=".94"/>
+    </linearGradient>
+    <linearGradient id="nivose30-screen" x1="130" y1="128" x2="221" y2="222" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b1b3a5" stop-opacity=".24"/><stop offset=".55" stop-color="#cccbb8" stop-opacity=".16"/><stop offset="1" stop-color="#a2a99a" stop-opacity=".27"/>
+    </linearGradient>
+    <pattern id="nivose30-weave" width="7.4" height="7.4" patternUnits="userSpaceOnUse" patternTransform="matrix(1 .12 -.62 .61 2 83)">
+      <path d="M0 .7H7.4M.7 0V7.4" stroke="#747d72" stroke-width=".55" opacity=".72"/>
+      <path d="M0 1.4H7.4M1.4 0V7.4" stroke="#b7baa9" stroke-width=".35" opacity=".65"/>
+      <path d="M.6 .6L1.45 1.45" stroke="#697369" stroke-width=".58" opacity=".62"/>
+    </pattern>
+    <clipPath id="nivose30-opening"><ellipse cx="180" cy="154" rx="123" ry="61"/></clipPath>
+    <clipPath id="nivose30-floor"><ellipse cx="180" cy="181" rx="121" ry="59"/></clipPath>
+  </defs>
+  <g transform="rotate(-12 180 180)">
+    <!-- The full front wall has constant depth; its circular rear half is seen from inside. -->
+    <path d="M48 154C48 116 107 86 180 86C253 86 312 116 312 154L312 190C312 228 253 258 180 258C107 258 48 228 48 190Z" fill="none" stroke="#706249" stroke-width="1.5"/>
+    <path clip-path="url(#nivose30-opening)" fill-rule="evenodd" d="M303 154A123 61 0 1 1 57 154A123 61 0 1 1 303 154ZM301 181A121 59 0 1 1 59 181A121 59 0 1 1 301 181Z" fill="url(#nivose30-inner)"/>
+    <ellipse cx="180" cy="154" rx="123" ry="61" stroke="#817251" stroke-width="1.1"/>
+    <!-- Short vertical fibres follow the rear inner wall down to the seated screen. -->
+    <g stroke="#847456" stroke-width=".58" opacity=".65">
+      <path d="M70 129L70 148M77 121L77 141M89 112L89 133M103 105L103 125M120 100L120 119M140 96L140 114M158 94L158 111M178 94L178 111M197 95L197 112M217 97L217 114M236 102L236 119M253 109L253 129M267 118L267 138M280 130L280 150M289 141L289 162"/>
+    </g>
+    <g stroke="#d9c69e" stroke-width=".65" opacity=".73"><path d="M94 111L94 125M124 100L124 113M151 96L151 108M188 95L188 108M224 100L224 113M260 115L260 129M283 135L283 148"/></g>
+    <!-- A real lower screen plane is clipped by the upper mouth of the cylinder. -->
+    <g clip-path="url(#nivose30-opening)">
+      <ellipse cx="180" cy="181" rx="121" ry="59" fill="url(#nivose30-screen)"/>
+      <g clip-path="url(#nivose30-floor)">
+        <path d="M52 118H308V246H52Z" fill="url(#nivose30-weave)"/>
+        <path d="M67 167C104 128 197 112 256 139M84 197C135 220 218 215 275 184" stroke="#c3c4b1" stroke-width="1.15" opacity=".35"/>
+      </g>
+      <!-- The binding is tucked against the bottom of the hoop, not hung from its upper lip. -->
+      <ellipse cx="180" cy="181" rx="121" ry="59" stroke="#777866" stroke-width="3.6" opacity=".8"/>
+      <ellipse cx="180" cy="181" rx="119.3" ry="57.5" stroke="#c2c0a5" stroke-width=".8" opacity=".82"/>
+      <ellipse cx="180" cy="181" rx="122" ry="60" stroke="#665f4a" stroke-width=".65" opacity=".9"/>
+      <g stroke="#c7c2a3" stroke-width=".9">
+        <path d="M64 161Q61 157 64 153M72 150Q69 145 73 142M85 141Q82 136 86 133M101 133Q99 127 103 126M121 127Q120 121 124 121M143 123Q143 118 147 119M167 122Q168 117 172 119M193 122Q195 117 198 120M217 125Q220 120 223 124M239 131Q243 126 245 131M258 140Q262 135 264 140M274 151Q279 147 280 152M286 166Q291 163 291 168"/>
+      </g>
+      <g stroke="#716e59" stroke-width=".55" opacity=".85"><path d="M65 155L64 160M74 144L73 149M87 135L86 140M104 127L103 132M125 122L124 127M148 120L147 124M173 120L172 123M199 121L198 124M224 125L222 129M246 132L243 136M265 142L261 145M280 154L276 157M291 169L287 172"/></g>
+      <!-- A few loose kernels leave most of the fine mesh unobstructed. -->
+      <g fill="#c0a16b" fill-opacity=".83" stroke="#89734f" stroke-width=".62">
+        <path d="M143 167C146 163 151 162 153 164C151 168 146 170 143 167Z"/>
+        <path d="M159 177C160 173 165 171 168 172C168 176 163 179 159 177Z"/>
+        <path d="M217 162C220 161 224 163 224 166C221 168 217 166 217 162Z"/>
+      </g>
+      <g stroke="#e1cb98" stroke-width=".5"><path d="M145 166L151 164M161 176L166 173M219 163L222 165"/></g>
+    </g>
+    <!-- The near side conceals the forward edge of the bottom, as on a low wooden drum. -->
+    <path d="M48 154C48 191 107 222 180 222C253 222 312 191 312 154L312 190C312 228 253 258 180 258C107 258 48 228 48 190Z" fill="url(#nivose30-wood)" stroke="#706249" stroke-width="1.45"/>
+    <!-- Long, slightly uneven wood fibres curve around the bent strip. -->
+    <g stroke="#89734f" stroke-width=".65" opacity=".8">
+      <path d="M53 172C65 207 117 235 178 235C209 235 238 229 260 218M284 201C294 192 302 182 306 171"/>
+      <path d="M54 184C70 215 117 243 179 244C207 245 234 239 254 231M285 215C296 205 303 194 307 184"/>
+      <path d="M67 204C86 225 111 237 139 242M150 247C181 251 216 248 242 239M261 230L276 221"/>
+      <path d="M80 205C111 225 141 230 170 231M184 230C210 230 231 225 249 219M292 193L304 177M65 183L77 201"/>
+    </g>
+    <g stroke="#dfc79d" stroke-width=".75" opacity=".82">
+      <path d="M54 168C67 201 116 227 176 228M186 228C214 228 239 222 261 212M285 197C294 188 301 179 306 166"/>
+      <path d="M66 201C82 222 107 236 132 241M146 244C177 249 210 245 231 240M289 213C298 203 303 193 306 185"/>
+      <path d="M92 229L112 237M161 253L184 254M210 250L231 245"/>
+    </g>
+    <g stroke="#716246" stroke-width=".48" opacity=".64">
+      <path d="M55 187L60 194M59 193L64 200M63 201L68 207M72 211L78 218M79 216L85 223M91 226L97 231M98 230L104 235M114 238L119 242M123 242L129 246M138 248L144 252M152 251L157 255M171 253L177 257M194 253L199 256M217 249L222 252M236 243L242 246M249 238L255 241M287 219L292 220M295 211L300 210M301 201L306 200M305 190L310 187"/>
+      <path d="M80 216L88 221M105 228L114 232M120 233L129 236M143 239L155 241M175 240L189 240M211 236L224 233M239 230L249 226M289 207L294 201M298 189L302 183"/>
+    </g>
+    <!-- A long overlapping scarf and peened pins close the bentwood ring. -->
+    <path d="M269 205C272 203 275 201 278 198L280 233C276 236 273 239 269 241C271 228 270 217 269 205Z" fill="#a18a63" fill-opacity=".8" stroke="#736448" stroke-width=".85"/>
+    <path d="M271 206C273 215 273 229 272 237M278 202L279 229" stroke="#cfb78d" stroke-width=".6" opacity=".8"/>
+    <g fill="#716d59" stroke="#595d4c" stroke-width=".55"><ellipse cx="274" cy="211.5" rx="1.7" ry="2.2"/><ellipse cx="275" cy="229" rx="1.7" ry="2.2"/></g>
+    <g stroke="#c3b994" stroke-width=".5"><path d="M273 211L274 210M274 228L275 227"/></g>
+    <!-- A narrow, worn top face gives the low hoop its visible thickness. -->
+    <path fill-rule="evenodd" d="M312 154A132 68 0 1 1 48 154A132 68 0 1 1 312 154ZM303 154A123 61 0 1 0 57 154A123 61 0 1 0 303 154Z" fill="url(#nivose30-edge)" stroke="#7c6b4d" stroke-width="1.05"/>
+    <path d="M52 151C55 117 112 90 179 90C246 90 302 117 308 150M56 171C72 199 121 219 181 219C238 219 289 199 304 172" stroke="#e1cda5" stroke-width=".8" opacity=".85"/>
+    <path d="M64 134C80 111 126 97 166 96M190 96C232 97 271 112 288 131M77 185C96 199 127 209 156 211M171 213L192 212M213 210C238 206 260 198 275 188" stroke="#9c855f" stroke-width=".5" opacity=".7"/>
+    <path d="M278 198L285 194M61 141L65 135M109 104L116 102M248 108L254 111M147 217L153 216M222 215L228 213" stroke="#776749" stroke-width=".65"/>
+    <path d="M52 190C57 220 111 254 180 254C241 254 293 227 307 199" stroke="#897751" stroke-width=".8" opacity=".8"/>
+  </g>
+</svg>

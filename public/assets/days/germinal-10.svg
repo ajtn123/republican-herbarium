@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="germinal10-title germinal10-desc">
+  <title id="germinal10-title">Couvoir — sheltered rural hatching chest</title>
+  <desc id="germinal10-desc">A low oak hatching chest on short runners, shown with its broad wooden lid lifted on two simple hinges and held by a timber stay. A shallow wicker tray lined with curling straw shelters seven pale bird eggs. Small ventilation slots, pegged corner joints, board seams and sparse engraved grain describe a modest eighteenth-century managed nesting space.</desc>
+  <defs>
+    <linearGradient id="germinal10-lid" x1="119" y1="68" x2="265" y2="164" gradientUnits="userSpaceOnUse"><stop stop-color="#d5c39d" stop-opacity=".8"/><stop offset=".52" stop-color="#beaa83" stop-opacity=".85"/><stop offset="1" stop-color="#968362" stop-opacity=".92"/></linearGradient>
+    <linearGradient id="germinal10-front" x1="79" y1="216" x2="215" y2="290" gradientUnits="userSpaceOnUse"><stop stop-color="#c1ac84" stop-opacity=".88"/><stop offset=".58" stop-color="#b39b70" stop-opacity=".88"/><stop offset="1" stop-color="#97805d" stop-opacity=".94"/></linearGradient>
+    <linearGradient id="germinal10-side" x1="249" y1="219" x2="299" y2="249" gradientUnits="userSpaceOnUse"><stop stop-color="#ac9670" stop-opacity=".9"/><stop offset="1" stop-color="#867653" stop-opacity=".95"/></linearGradient>
+    <linearGradient id="germinal10-nest" x1="173" y1="174" x2="187" y2="226" gradientUnits="userSpaceOnUse"><stop stop-color="#8a7953" stop-opacity=".85"/><stop offset=".42" stop-color="#c4ad73" stop-opacity=".78"/><stop offset="1" stop-color="#a18c5c" stop-opacity=".88"/></linearGradient>
+    <radialGradient id="germinal10-egg" cx=".32" cy=".3" r=".8"><stop stop-color="#f7f1db" stop-opacity=".96"/><stop offset=".6" stop-color="#e8dfc4" stop-opacity=".95"/><stop offset="1" stop-color="#bdb394"/></radialGradient>
+  </defs>
+  <!-- Short oak runners and the far foot are joined beneath the chest. -->
+  <g stroke="#675c46" stroke-width="1.1">
+    <path d="M275 246L299 238L308 246L308 268L294 275L279 269Z" fill="#8f7e5b"/>
+    <path d="M65 254L82 257L82 284L69 292L59 287L59 269Z" fill="#aa946e"/>
+    <path d="M59 281L69 284L124 247L134 252L71 296L53 291L53 283Z" fill="#a68e66"/>
+    <path d="M218 282L237 279L245 288L245 310L231 317L215 311Z" fill="#9e8963"/>
+    <path d="M226 305L239 308L308 261L316 267L241 320L222 316L216 310Z" fill="#a18b64"/>
+  </g>
+  <g stroke="#d2bd95" stroke-width=".65" opacity=".75"><path d="M58 286L69 289L119 256M225 311L239 314L307 269M294 253L295 268M66 264L66 280M230 291L230 304"/></g>
+  <g stroke="#6f6046" stroke-width=".6" opacity=".8"><path d="M61 290L70 293L89 280M99 273L115 262M240 317L261 302M271 295L300 275M224 292L223 305M238 292L238 303M302 251L302 262"/></g>
+  <!-- Raised lid; its rear edge remains attached to the chest. -->
+  <path d="M94 55L101 49L270 73L277 80L304 177L298 183L129 160Z" fill="#a28d68" stroke="#6d6049" stroke-width="1.3"/>
+  <path d="M94 55L264 79L298 183L129 160Z" fill="url(#germinal10-lid)" stroke="#6c6049" stroke-width="1.45"/>
+  <path d="M264 79L270 73L304 177L298 183Z" fill="#8d7a58" stroke="#685d46" stroke-width="1"/>
+  <path d="M94 55L101 49L270 73L264 79Z" fill="#d1bc95" stroke="#78694e" stroke-width=".9"/>
+  <!-- Four broad boards, the two underside battens and their pegs. -->
+  <g stroke="#857151" stroke-width=".8"><path d="M135 61L171 166M179 67L214 172M222 73L256 177"/></g>
+  <g stroke="#e2d0ac" stroke-width=".7" opacity=".7"><path d="M98 57L130 156M138 63L174 165M182 69L216 170M226 75L259 175M100 52L150 59M201 67L261 76"/></g>
+  <g stroke="#8c7958" stroke-width=".6" opacity=".85">
+    <path d="M104 68C110 84 111 98 117 113M123 131L130 153M112 69C116 83 121 96 123 109M129 128L136 151M124 72L135 101M137 111L145 139M145 73C149 88 155 103 158 115M162 129L171 158M155 75L163 101M171 127L179 158M170 78C174 91 179 101 181 113M188 132L197 162M188 80L198 109M205 132L215 165M202 83L211 105M219 128L232 169M214 84C217 96 224 107 226 116M232 135L242 166M232 87L240 111M245 128L258 167M247 89C251 103 257 116 259 127M265 144L274 173M260 88L270 116M277 139L286 173"/>
+    <path d="M155 115C150 108 150 102 153 100C158 105 159 111 155 115ZM152 96C145 100 149 117 156 122M158 97C165 109 164 118 161 123M232 122C227 117 227 111 230 110C235 114 236 120 232 122ZM227 108C222 115 225 124 231 130M234 108C241 115 241 125 237 131"/>
+  </g>
+  <g stroke="#6f6149" stroke-width=".45" opacity=".67"><path d="M107 100L111 111M111 112L115 123M118 139L122 150M146 83L149 93M150 94L154 105M178 143L182 153M181 152L185 163M198 85L201 96M202 97L206 109M245 141L249 152M250 153L254 164M277 148L281 159M281 160L286 173"/></g>
+  <path d="M103 86L273 110L277 122L107 98Z" fill="#b09a74" stroke="#75654a" stroke-width="1"/>
+  <path d="M120 139L290 163L294 175L124 151Z" fill="#ad956c" stroke="#75654b" stroke-width="1"/>
+  <path d="M108 89L270 113M125 142L287 165" stroke="#dbc6a0" stroke-width=".75"/>
+  <path d="M112 95L142 99M155 101L182 105M200 107L231 112M249 114L270 117M129 148L156 151M174 153L208 158M227 160L257 164M274 167L288 169" stroke="#877051" stroke-width=".6"/>
+  <g fill="#7e7053" stroke="#e0cba4" stroke-width=".5"><ellipse cx="121" cy="94" rx="1.7" ry="1.5"/><ellipse cx="164" cy="100" rx="1.6" ry="1.5"/><ellipse cx="208" cy="106" rx="1.6" ry="1.5"/><ellipse cx="251" cy="112" rx="1.6" ry="1.5"/><ellipse cx="138" cy="147" rx="1.7" ry="1.5"/><ellipse cx="182" cy="153" rx="1.6" ry="1.5"/><ellipse cx="225" cy="159" rx="1.6" ry="1.5"/><ellipse cx="270" cy="165" rx="1.6" ry="1.5"/></g>
+  <!-- Back and side walls enclose a dark, sheltered recess. -->
+  <path d="M62 204L131 157L302 180L234 231Z" fill="#8f8060" stroke="#70634b" stroke-width="1.25"/>
+  <path d="M131 157L302 180L291 196L136 175Z" fill="#a7946f" stroke="#71644b" stroke-width="1.1"/>
+  <path d="M71 207L136 175L291 196L231 223Z" fill="#706b50" fill-opacity=".75" stroke="#77684c" stroke-width=".8"/>
+  <path d="M132 161L294 183M142 169L189 175M207 178L285 189" stroke="#c8b38a" stroke-width=".65" opacity=".75"/>
+  <path d="M234 231L302 180L302 246L234 293Z" fill="url(#germinal10-side)" stroke="#685d45" stroke-width="1.4"/>
+  <path d="M250 221L250 280M289 191L289 254M238 253L300 208M239 274L300 230" stroke="#7a694c" stroke-width=".75"/>
+  <path d="M254 226L284 204M256 234L277 219M257 257L283 238M258 269L281 253M293 206L298 202M293 218L298 215M293 237L298 234" stroke="#bda67d" stroke-width=".65" opacity=".8"/>
+  <!-- Small open slots pierce the right-hand wall. -->
+  <g fill="#5e614a" stroke="#70644a" stroke-width=".75"><path d="M260 235L274 225L274 230L260 240Z"/><path d="M280 220L289 213L289 218L280 225Z"/><path d="M260 253L274 243L274 248L260 258Z"/></g>
+  <path d="M261 240L274 231M281 225L289 219M261 258L274 249" stroke="#d0b88a" stroke-width=".6"/>
+  <!-- The prop is pinned to the right side and bears beneath the raised lid. -->
+  <path d="M280 121L286 122L297 202L291 207Z" fill="#b7a17a" stroke="#6c6047" stroke-width="1.1"/>
+  <path d="M283 126L293 200" stroke="#ddc69a" stroke-width=".7"/>
+  <path d="M287 160L290 182M289 188L291 197" stroke="#857151" stroke-width=".6"/>
+  <ellipse cx="294" cy="201" rx="2" ry="2.2" fill="#6f6951" stroke="#b6a37c" stroke-width=".6"/>
+  <!-- Wicker tray: an irregular oval bowl with a bound willow rim. -->
+  <path d="M91 196C104 175 157 166 213 176C252 182 275 197 266 210C252 229 198 234 147 224C116 219 94 210 91 196Z" fill="url(#germinal10-nest)" stroke="#7c6e4c" stroke-width="1.2"/>
+  <path d="M94 196C104 178 157 173 208 181C246 187 267 197 260 207C247 222 198 226 150 218C119 213 100 205 94 196Z" fill="#9f8a57" fill-opacity=".55" stroke="#b9a36f" stroke-width="1.3"/>
+  <path d="M91 196C108 213 151 222 198 222C229 222 254 218 266 210" stroke="#d2bc83" stroke-width="2.1"/>
+  <g stroke="#89754e" stroke-width=".65" opacity=".9"><path d="M99 201L99 207M107 205L107 212M116 208L116 215M126 212L127 218M138 215L139 221M152 218L153 224M167 220L168 226M183 222L184 228M199 222L201 228M215 221L217 227M231 220L234 225M246 217L250 221M257 214L261 216"/><path d="M102 206C128 221 177 229 215 225M111 212C140 226 183 232 226 226M133 220C164 230 204 234 243 221"/></g>
+  <g stroke="#dbc78f" stroke-width=".72" opacity=".87">
+    <path d="M105 193C119 184 138 182 154 185M112 190L132 192L147 179M121 201L141 186L162 185M126 207L146 198M104 198L124 200M113 206L135 207M140 177L152 182L174 176M159 178L170 186L190 179M186 180L202 177L212 185M211 181L224 190L242 190M227 185L240 185L248 194M240 198L259 201M247 207L259 205M227 213L245 216M205 217L224 212M190 221L200 213M173 216L185 222M151 215L165 208M137 211L153 213M159 200L176 205M193 200L211 204"/>
+  </g>
+  <g stroke="#786a48" stroke-width=".6" opacity=".85"><path d="M101 193L118 195L129 183M117 201L133 199M135 186L150 180M143 205L159 209M168 181L185 184M191 182L207 188M215 189L228 187M239 193L251 196M247 210L257 207M226 217L240 211M202 219L214 215M178 216L189 219M149 218L159 214M129 209L139 212"/></g>
+  <!-- Seven ordinary eggs rest in the straw, with quiet contour shading. -->
+  <g fill="url(#germinal10-egg)" stroke="#958a6c" stroke-width=".95">
+    <path d="M-1-14C5-14 11-5 11 3C11 10 6 14 0 14C-7 14-11 9-11 3C-11-4-7-13-1-14Z" transform="translate(154 190) rotate(-34)"/>
+    <path d="M-1-14C5-14 11-5 11 3C11 10 6 14 0 14C-7 14-11 9-11 3C-11-4-7-13-1-14Z" transform="translate(181 187) rotate(17)"/>
+    <path d="M-1-14C5-14 11-5 11 3C11 10 6 14 0 14C-7 14-11 9-11 3C-11-4-7-13-1-14Z" transform="translate(209 193) rotate(44)"/>
+    <path d="M-1-13C5-13 10-5 10 3C10 9 6 13 0 13C-7 13-10 9-10 3C-10-4-7-12-1-13Z" transform="translate(129 198) rotate(-54)"/>
+    <path d="M-1-14C5-14 11-5 11 3C11 10 6 14 0 14C-7 14-11 9-11 3C-11-4-7-13-1-14Z" transform="translate(163 209) rotate(-66)"/>
+    <path d="M-1-13C5-13 10-5 10 3C10 9 6 13 0 13C-7 13-10 9-10 3C-10-4-7-12-1-13Z" transform="translate(194 210) rotate(62)"/>
+    <path d="M-1-13C5-13 10-5 10 3C10 9 6 13 0 13C-7 13-10 9-10 3C-10-4-7-12-1-13Z" transform="translate(234 202) rotate(39)"/>
+  </g>
+  <g stroke="#ac9f7c" stroke-width=".55" opacity=".7"><path d="M148 196C152 201 158 201 161 197M147 197L150 199M181 198C186 197 190 192 189 187M185 197L188 193M202 200C207 205 215 204 219 198M207 203L211 203M126 208C132 210 140 204 140 200M131 207L135 205M157 219C163 221 171 217 174 212M160 219L164 219M187 216C191 221 200 220 204 215M192 219L197 219M229 210C233 214 240 209 242 205M233 211L237 210"/></g>
+  <g stroke="#d5c08a" stroke-width=".8"><path d="M112 207L128 212L142 211M141 214L153 219M175 221L185 216M210 216L225 211L235 216M248 199L257 195M105 193L120 189M170 176L179 174M221 181L233 180"/></g>
+  <!-- Low front wall and its thick rim protect the nesting tray. -->
+  <path d="M62 204L234 231L234 293L62 265Z" fill="url(#germinal10-front)" stroke="#6b5e46" stroke-width="1.5"/>
+  <path d="M62 204L69 201L241 228L234 234L62 208Z" fill="#d1bb90" stroke="#75664b" stroke-width="1"/>
+  <path d="M65 208L233 234M64 229L233 256M64 249L233 276" stroke="#87714e" stroke-width=".8"/>
+  <path d="M69 210L69 260L79 262L79 213Z" fill="#b39a70" stroke="#79674a" stroke-width=".8"/>
+  <path d="M218 230L218 286L230 288L230 232Z" fill="#aa9166" stroke="#79674a" stroke-width=".85"/>
+  <g stroke="#d8c298" stroke-width=".65" opacity=".75"><path d="M83 217L120 222M138 225L179 232M192 233L214 237M83 239L110 243M126 246L158 251M173 253L210 259M82 257L116 263M132 265L168 271M183 273L213 278M72 217L72 255M221 237L221 279"/></g>
+  <g stroke="#87704e" stroke-width=".6" opacity=".8"><path d="M84 223L110 227M127 230L162 235M180 239L212 244M84 235L100 238M110 239L127 242M153 245L178 249M187 250L213 254M83 253L101 256M115 258L142 262M157 265L175 268M188 270L213 274M83 261L106 265M113 267L129 270M155 273L180 277M194 280L213 283"/><path d="M171 260C177 258 187 260 190 263C185 266 176 265 171 260ZM168 257C177 254 188 256 195 262M168 264C176 269 188 270 196 265"/></g>
+  <!-- Narrow vents leave no mechanical fittings on the cabinet. -->
+  <g fill="#68664d" stroke="#82724f" stroke-width=".7"><path d="M92 227L114 231L114 235L92 232Z"/><path d="M136 234L158 238L158 242L136 238Z"/><path d="M179 241L201 244L201 248L179 245Z"/></g>
+  <path d="M93 232L114 235M137 238L158 242M180 245L201 248" stroke="#d6bf92" stroke-width=".6"/>
+  <!-- Corner tenons and wooden pegs remain visible above the runners. -->
+  <g fill="#877352" stroke="#705f43" stroke-width=".8"><path d="M64 219L74 220L74 228L64 226Z"/><path d="M64 249L74 251L74 259L64 257Z"/><path d="M221 244L233 246L233 254L221 252Z"/><path d="M221 274L233 276L233 284L221 282Z"/></g>
+  <g fill="#6b6249" stroke="#d1ba8e" stroke-width=".5"><ellipse cx="72" cy="223" rx="1.6" ry="1.7"/><ellipse cx="72" cy="254" rx="1.6" ry="1.7"/><ellipse cx="224" cy="248" rx="1.6" ry="1.7"/><ellipse cx="224" cy="279" rx="1.6" ry="1.7"/></g>
+  <g stroke="#6f6147" stroke-width=".48" opacity=".7"><path d="M64 236L68 241M64 242L68 247M64 260L68 265M82 264L86 269M88 265L92 270M145 276L149 280M151 277L155 281M200 283L204 288M207 284L211 289M236 280L240 276M237 285L241 281M296 232L300 228M296 239L300 235"/></g>
+  <!-- Two modest iron hinge straps join the lid to its rear rail. -->
+  <g fill="#777766" stroke="#5e614f" stroke-width=".85"><path d="M151 153L162 155L167 174L156 172Z"/><path d="M258 168L269 170L274 188L263 186Z"/></g>
+  <path d="M155 166L166 168M261 181L273 183" stroke="#555d4d" stroke-width="2.4"/>
+  <path d="M155 165L165 167M262 180L272 182" stroke="#b4b09a" stroke-width=".6"/>
+  <g fill="#515b4b"><circle cx="156" cy="158" r="1"/><circle cx="161" cy="170" r="1"/><circle cx="263" cy="173" r="1"/><circle cx="269" cy="185" r="1"/></g>
+</svg>

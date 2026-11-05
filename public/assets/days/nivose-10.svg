@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-10-title nivose-10-desc">
+  <title id="nivose-10-title">Fléau — wooden grain-threshing flail</title>
+  <desc id="nivose-10-desc">A European threshing flail opened into a bent diagonal. A long slender ash handle and a much shorter, heavier wooden striking baton are joined by a supple brown leather loop. Rawhide collars sit below the rounded shoulders of both timbers, with folded leather eyes and a visibly slack hinge. Fine engraved grain, worn end grain and spare hatching give volume to the pale handle and the darker beater.</desc>
+  <defs>
+    <linearGradient id="nivose-10-ash" x1="-7" y1="100" x2="7" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="#96805b" stop-opacity=".92"/><stop offset=".26" stop-color="#bfab81" stop-opacity=".88"/><stop offset=".55" stop-color="#d0bb93" stop-opacity=".82"/><stop offset=".8" stop-color="#b49e73" stop-opacity=".88"/><stop offset="1" stop-color="#8a7855" stop-opacity=".95"/></linearGradient>
+    <linearGradient id="nivose-10-beater" x1="-11" y1="65" x2="11" y2="65" gradientUnits="userSpaceOnUse"><stop stop-color="#8c7753" stop-opacity=".93"/><stop offset=".25" stop-color="#b39a70" stop-opacity=".87"/><stop offset=".53" stop-color="#bda67d" stop-opacity=".88"/><stop offset=".83" stop-color="#9a825c" stop-opacity=".95"/><stop offset="1" stop-color="#77684b"/></linearGradient>
+    <linearGradient id="nivose-10-leather" x1="209" y1="47" x2="236" y2="83" gradientUnits="userSpaceOnUse"><stop stop-color="#a28a6c"/><stop offset=".35" stop-color="#8c7257"/><stop offset=".72" stop-color="#775e49"/><stop offset="1" stop-color="#65543f"/></linearGradient>
+    <linearGradient id="nivose-10-hide" x1="-10" y1="0" x2="11" y2="7" gradientUnits="userSpaceOnUse"><stop stop-color="#776148"/><stop offset=".45" stop-color="#a28a67"/><stop offset="1" stop-color="#746048"/></linearGradient>
+    <clipPath id="nivose-10-handle-clip"><path d="M-5-10Q0-13 5-10L5 4C5 44 4 75 4 109C4 151 5 196 6 239L6 267Q5 275-1 276Q-7 275-7 268C-7 247-7 224-8 204C-9 170-8 138-8 109C-8 69-7 36-6 4Z"/></clipPath>
+    <clipPath id="nivose-10-baton-clip"><path d="M-6-10Q0-14 6-10L7 4C11 9 11 20 11 34L10 100C10 122 11 139 9 151Q8 157 0 158Q-8 158-10 152C-12 134-12 116-11 98L-12 35C-12 20-12 10-8 4Z"/></clipPath>
+  </defs>
+  <!-- A continuous long ash handle, with the collar retained below its swollen end. -->
+  <g transform="translate(209 78) rotate(30)">
+    <path d="M-5-10Q0-13 5-10L5 4C5 44 4 75 4 109C4 151 5 196 6 239L6 267Q5 275-1 276Q-7 275-7 268C-7 247-7 224-8 204C-9 170-8 138-8 109C-8 69-7 36-6 4Z" fill="url(#nivose-10-ash)" stroke="#6a5f48" stroke-width="1.35"/>
+    <g clip-path="url(#nivose-10-handle-clip)">
+      <path d="M-3 16C-3 46-4 68-4 95C-5 122-5 145-5 165M-4 180C-3 204-3 230-2 249L-1 271M2 19C2 48 0 70 0 92M0 106C0 130 0 151 1 173M1 189L3 222M3 236L4 261" stroke="#e3ceaa" stroke-width=".8" opacity=".8"/>
+      <g stroke="#89734f" stroke-width=".64" opacity=".81">
+        <path d="M-1 17C-2 40-1 59-2 75M-2 89L-3 116M1 35C3 47 2 60 2 70M-5 118C-6 139-4 153-5 174M-2 160C0 180-1 195 0 213M-4 219C-5 234-3 246-3 261M3 226L3 247M-6 185L-5 210M-1 239L0 264"/>
+        <path d="M-1 143C-4 140-4 133-2 128C1 132 2 140-1 143ZM-4 125C-7 133-6 145-2 150M1 126C5 135 4 146 0 153"/>
+        <path d="M-2 55C-4 52-3 48-1 46C1 49 0 54-2 55M-4 43C-6 48-5 55-3 58"/>
+      </g>
+      <g stroke="#6e6148" stroke-width=".46" opacity=".65"><path d="M-6 22L-6 33M4 26L4 36M-6 72L-6 84M-7 94L-7 104M2 84L2 97M-6 150L-6 161M2 154L3 168M3 176L3 187M-5 204L-5 218M-5 242L-5 253M3 250L4 261"/></g>
+      <path d="M-8 256C-4 259 3 259 7 255L8 277L-8 279Z" fill="#8e7958" opacity=".17"/>
+      <path d="M-5 263L-4 270M-1 266L0 274M3 264L4 269" stroke="#e0c7a0" stroke-width=".6" opacity=".7"/>
+    </g>
+    <path d="M-6 268Q-1 272 5 268M-4 272Q0 274 3 272" stroke="#806d4c" stroke-width=".55"/>
+    <ellipse cx="0" cy="-10.2" rx="5" ry="2.1" fill="#c8b38c" stroke="#78684b" stroke-width=".7"/>
+    <path d="M-3-10Q0-12 3-10M-3-9Q0-8 3-9" stroke="#95805a" stroke-width=".5"/>
+    <!-- Rawhide collar occupies a shallow carved neck beneath the head. -->
+    <path d="M-6-4Q0-1 6-4L6 5Q0 9-7 5Z" fill="url(#nivose-10-hide)" stroke="#64563f" stroke-width="1"/>
+    <path d="M-6-2Q0 1 6-2M-6 3Q0 6 6 3" stroke="#c0a681" stroke-width=".65" opacity=".8"/>
+    <path d="M-5 0L-3 3M-1 1L1 4M3 0L5 3" stroke="#6c573f" stroke-width=".48"/>
+    <path d="M2-3L3-15Q4-20 0-21Q-4-21-5-17L-7-2L-3 0L-2-15Q-1-18 0-17L-1-2Z" fill="#92795b" stroke="#67553f" stroke-width=".85"/>
+    <path d="M-4-2L-2-14Q-1-18 1-18" stroke="#c6ac87" stroke-width=".55"/>
+    <path d="M-6 4L-8 13L-5 16L-3 5" fill="#9f8866" stroke="#6f5b42" stroke-width=".75"/>
+    <path d="M-6 8L-6 12" stroke="#c7ac83" stroke-width=".5"/>
+  </g>
+  <!-- The heavier, short hardwood swipple opens away from the handle. -->
+  <g transform="translate(235 84) rotate(-29)">
+    <path d="M-6-10Q0-14 6-10L7 4C11 9 11 20 11 34L10 100C10 122 11 139 9 151Q8 157 0 158Q-8 158-10 152C-12 134-12 116-11 98L-12 35C-12 20-12 10-8 4Z" fill="url(#nivose-10-beater)" stroke="#685b42" stroke-width="1.45"/>
+    <g clip-path="url(#nivose-10-baton-clip)">
+      <path d="M-7 16C-8 35-7 53-7 71M-7 83C-9 110-7 130-7 149M-1 18C0 38-3 56-1 74M0 93C1 112-1 133 1 153M5 17C7 41 6 61 6 79M5 96C7 115 5 135 6 149" stroke="#d4bd94" stroke-width=".8" opacity=".75"/>
+      <g stroke="#7c6648" stroke-width=".68" opacity=".85"><path d="M-4 17C-5 33-3 46-4 57M-4 67L-5 91M-3 107C-4 121-2 138-3 151M2 22C3 36 1 50 2 63M3 77L3 92M7 30L8 54M8 65L8 83M8 104L8 120M8 129L7 144M-9 38L-9 57M-9 98L-9 117"/>
+        <path d="M1 105C-4 101-3 90 1 84C5 88 5 101 1 105ZM-1 81C-8 90-7 104-2 111M4 82C10 94 7 107 3 113"/>
+        <path d="M0 49C-3 46-2 41 0 38C3 41 3 46 0 49M-2 35C-6 41-5 49-1 53"/>
+      </g>
+      <g stroke="#6d5b42" stroke-width=".49" opacity=".68"><path d="M-10 20L-8 27M-10 29L-8 36M-10 68L-8 75M-10 80L-8 87M-10 124L-8 131M-10 135L-8 142M-8 146L-5 153M-3 150L-1 157M3 151L5 156M8 145L10 148M8 22L10 29M8 57L10 64M8 86L10 92M6 120L8 127"/></g>
+      <path d="M-12 140Q0 145 11 138L11 162L-11 162Z" fill="#78684b" opacity=".14"/>
+      <path d="M-7 145L-6 151M-2 147L-1 153M4 145L5 150" stroke="#d7bd91" stroke-width=".7" opacity=".8"/>
+    </g>
+    <path d="M-8 152Q0 156 8 152M-5 156Q0 158 4 156" stroke="#766244" stroke-width=".6"/>
+    <ellipse cx="0" cy="-10" rx="6" ry="2.5" fill="#c4ac83" stroke="#7b6748" stroke-width=".75"/>
+    <path d="M-4-10Q0-12 4-10M-3-9Q0-7 3-9" stroke="#927952" stroke-width=".55"/>
+    <path d="M-7-4Q0-1 7-4L8 6Q0 11-8 6Z" fill="url(#nivose-10-hide)" stroke="#66543d" stroke-width="1.05"/>
+    <path d="M-7-2Q0 1 7-2M-7 4Q0 8 7 4" stroke="#c1a781" stroke-width=".65" opacity=".8"/>
+    <path d="M-5 0L-3 3M-1 1L1 4M3 0L5 3" stroke="#6a553c" stroke-width=".5"/>
+    <path d="M-7-2L-8-14Q-8-19-3-20Q2-21 3-16L4-3L0-1L-1-14Q-2-17-3-16Q-4-16-4-14L-3 0Z" fill="#91785a" stroke="#65533d" stroke-width=".9"/>
+    <path d="M-6-3L-6-13Q-6-18-3-18" stroke="#c1a781" stroke-width=".6"/>
+    <path d="M5 5L7 15L3 18L1 7" fill="#9c8361" stroke="#6c583f" stroke-width=".8"/>
+    <path d="M4 9L5 13" stroke="#c7aa80" stroke-width=".5"/>
+  </g>
+  <!-- A bent leather link passes through both folded eyes, with daylight in its loop. -->
+  <path d="M215 61C211 55 213 47 220 45C227 43 235 49 238 57C241 64 240 70 236 72L232 69C235 66 235 61 233 57C231 51 225 48 221 50C217 51 217 56 220 59Z" fill="url(#nivose-10-leather)" stroke="#66523e" stroke-width="1.1"/>
+  <path d="M216 59C213 53 216 47 221 47C228 46 233 51 236 58C239 64 237 68 235 70" stroke="#c0a485" stroke-width=".7" opacity=".8"/>
+  <path d="M219 58L222 63L218 66L214 62Z" fill="#8a6e51" stroke="#66513a" stroke-width=".8"/>
+  <path d="M232 68L236 71L234 76L229 73Z" fill="#8a7054" stroke="#66513e" stroke-width=".85"/>
+  <path d="M217 62L219 64M232 72L234 73" stroke="#c3a783" stroke-width=".55"/>
+  <path d="M220 46L221 49M226 46L226 49M231 49L229 51M235 54L233 56M238 61L235 62" stroke="#70583f" stroke-width=".46" opacity=".7"/>
+</svg>

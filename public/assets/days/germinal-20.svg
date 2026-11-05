@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="germinal-20-title germinal-20-desc">
+<title id="germinal-20-title">Ruche — a stitched straw skep</title>
+<desc id="germinal-20-desc">A traditional European bell-shaped beehive made from thick, closely coiled straw bundles sewn with split bramble bindings. The closed rounded crown and solid straw walls widen towards a low arched bee entrance. Uneven honey-coloured fibres, small binding stitches and umber creases describe its handworked surface. It stands upon a worn wooden hive board, with a short landing ledge.</desc>
+<defs>
+ <style>.germinal-20-tie{stroke:#786749;stroke-width:1.65;opacity:.9}.germinal-20-tie-light{stroke:#d9c49b;stroke-width:.55;opacity:.86}.germinal-20-fibre{stroke:#9e865a;stroke-width:.44;opacity:.66}.germinal-20-fibre-light{stroke:#ead5a9;stroke-width:.58;opacity:.66}.germinal-20-fibre-dark{stroke:#a38b60;stroke-width:.43;opacity:.66}</style>
+ <linearGradient id="germinal-20-straw" x1="104" y1="123" x2="272" y2="207" gradientUnits="userSpaceOnUse"><stop stop-color="#d7c69b" stop-opacity=".9"/><stop offset=".34" stop-color="#d1bb87" stop-opacity=".91"/><stop offset=".68" stop-color="#bba06c" stop-opacity=".93"/><stop offset="1" stop-color="#96815c" stop-opacity=".95"/></linearGradient>
+ <linearGradient id="germinal-20-board" x1="107" y1="277" x2="229" y2="312" gradientUnits="userSpaceOnUse"><stop stop-color="#b1a080" stop-opacity=".92"/><stop offset=".54" stop-color="#9d8b6b" stop-opacity=".94"/><stop offset="1" stop-color="#7e7055" stop-opacity=".98"/></linearGradient>
+ <linearGradient id="germinal-20-entry" x1="150" y1="253" x2="162" y2="283" gradientUnits="userSpaceOnUse"><stop stop-color="#514c39"/><stop offset="1" stop-color="#72664b"/></linearGradient>
+ <clipPath id="germinal-20-body"><path d="M88 266C88 245 91 222 95 201C101 166 110 134 125 108C138 85 153 68 174 65C197 60 218 78 232 100C251 130 263 168 270 204C274 224 279 251 277 270C267 289 227 295 181 294C135 294 100 287 88 276Z"/></clipPath>
+</defs>
+<!-- A single weathered board, with a visibly thick front edge. -->
+<path d="M64 278L256 266L302 287L297 299L102 313L61 294Z" fill="#9b8b6d" stroke="#6d634e" stroke-width="1.3"/>
+<path d="M64 278L256 266L302 287L103 303Z" fill="url(#germinal-20-board)" stroke="#70634c" stroke-width="1.2"/>
+<path d="M103 303L302 287L297 299L102 313Z" fill="#877657" fill-opacity=".94" stroke="#6f624b" stroke-width="1.1"/>
+<path d="M64 278L103 303L102 313L61 294Z" fill="#9c8968" stroke="#70634e" stroke-width="1.05"/>
+<g stroke="#6f624b" stroke-width=".65" opacity=".78"><path d="M81 280L116 300M118 279L143 295M154 276L179 293M193 274L220 290M233 271L260 286M70 286L99 304M109 307L155 303M169 302L215 298M232 296L287 292M113 311L133 309M255 300L287 297"/>
+<path d="M110 280C139 277 174 279 199 275M202 280L255 275M121 292L164 289M229 284L272 280M142 297L174 295M180 291L206 288"/></g>
+<g stroke="#d1c2a0" stroke-width=".6" opacity=".7"><path d="M108 282L157 279M172 280L217 276M242 282L281 278M134 296L162 294M177 296L229 292M110 305L169 301M242 295L289 291M69 283L95 299"/></g>
+<path d="M241 281C248 278 257 278 262 280C258 283 248 284 241 281ZM238 279C247 275 261 275 267 280M238 284C246 287 260 285 268 282" stroke="#74664d" stroke-width=".6" opacity=".8"/>
+<!-- The skep is closed at the crown; its continuous wall is made of sewn coils. -->
+<path d="M88 266C88 245 91 222 95 201C101 166 110 134 125 108C138 85 153 68 174 65C197 60 218 78 232 100C251 130 263 168 270 204C274 224 279 251 277 270C267 289 227 295 181 294C135 294 100 287 88 276Z" fill="url(#germinal-20-straw)" stroke="#807052" stroke-width="1.35"/>
+<g clip-path="url(#germinal-20-body)">
+<path d="M103 241C96 207 115 135 141 102C156 82 168 74 184 71C161 94 156 117 150 144C139 188 139 240 149 286L111 279Z" fill="#ead9af" opacity=".17"/>
+<path d="M226 99C248 138 252 199 251 237C251 261 239 280 220 292L279 283L285 210L256 130Z" fill="#7f6f4d" opacity=".15"/>
+
+<path d="M151.0 71.4C161.8 78.4 190.4 80.4 205.0 72.4" stroke="#d5c195" stroke-width="12.4" opacity=".6"/>
+<path d="M151.0 77.0C161.8 84.0 190.4 86.0 205.0 78.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M151.6 66.7C162.1 73.7 190.1 75.7 204.3 67.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M152.4 69.2C162.6 76.2 189.8 78.2 203.6 70.2" class="germinal-20-fibre"/>
+<path d="M152.4 71.9C162.6 78.9 189.8 80.9 203.6 72.9" class="germinal-20-fibre-light"/>
+<path d="M152.4 74.6C162.6 81.6 189.8 83.6 203.6 75.6" class="germinal-20-fibre-dark"/>
+<path d="M155.3 68.7Q155.4 75.5 158.4 81.9" class="germinal-20-tie"/>
+<path d="M155.9 69.0Q156.4 75.8 158.8 81.6" class="germinal-20-tie-light"/>
+<path d="M174.8 71.8Q174.2 78.6 177.2 85.0" class="germinal-20-tie"/>
+<path d="M175.4 72.1Q175.2 78.9 177.6 84.7" class="germinal-20-tie-light"/>
+<path d="M194.9 70.0Q194.3 76.8 197.3 83.2" class="germinal-20-tie"/>
+<path d="M195.5 70.3Q195.3 77.1 197.7 82.9" class="germinal-20-tie-light"/>
+<path d="M137.0 83.4C153.4 93.4 196.9 95.4 219.0 84.4" stroke="#cbb481" stroke-width="12.4" opacity=".6"/>
+<path d="M137.0 89.0C153.4 99.0 196.9 101.0 219.0 90.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M137.6 78.7C153.7 88.7 196.5 90.7 218.3 79.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M138.4 81.2C154.2 91.2 196.2 93.2 217.6 82.2" class="germinal-20-fibre"/>
+<path d="M138.4 83.9C154.2 93.9 196.2 95.9 217.6 84.9" class="germinal-20-fibre-light"/>
+<path d="M138.4 86.6C154.2 96.6 196.2 98.6 217.6 87.6" class="germinal-20-fibre-dark"/>
+<path d="M148.6 83.0Q148.7 89.8 151.7 96.2" class="germinal-20-tie"/>
+<path d="M149.2 83.3Q149.7 90.1 152.1 95.9" class="germinal-20-tie-light"/>
+<path d="M178.9 86.1Q178.3 92.9 181.3 99.3" class="germinal-20-tie"/>
+<path d="M179.5 86.4Q179.3 93.2 181.7 99.0" class="germinal-20-tie-light"/>
+<path d="M208.8 82.1Q208.2 88.9 211.2 95.3" class="germinal-20-tie"/>
+<path d="M209.4 82.4Q209.2 89.2 211.6 95.0" class="germinal-20-tie-light"/>
+<path d="M125.0 96.4C146.2 108.4 202.4 110.4 231.0 97.4" stroke="#ccb784" stroke-width="12.4" opacity=".6"/>
+<path d="M125.0 102.0C146.2 114.0 202.4 116.0 231.0 103.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M125.6 91.7C146.5 103.7 202.0 105.7 230.3 92.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M126.4 94.2C147.0 106.2 201.7 108.2 229.6 95.2" class="germinal-20-fibre"/>
+<path d="M126.4 96.9C147.0 108.9 201.7 110.9 229.6 97.9" class="germinal-20-fibre-light"/>
+<path d="M126.4 99.6C147.0 111.6 201.7 113.6 229.6 100.6" class="germinal-20-fibre-dark"/>
+<path d="M129.9 93.9Q130.0 100.7 133.0 107.1" class="germinal-20-tie"/>
+<path d="M130.5 94.2Q131.0 101.0 133.4 106.8" class="germinal-20-tie-light"/>
+<path d="M150.0 98.6Q149.4 105.4 152.4 111.8" class="germinal-20-tie"/>
+<path d="M150.6 98.9Q150.4 105.7 152.8 111.5" class="germinal-20-tie-light"/>
+<path d="M173.3 100.6Q172.7 107.4 175.7 113.8" class="germinal-20-tie"/>
+<path d="M173.9 100.9Q173.7 107.7 176.1 113.5" class="germinal-20-tie-light"/>
+<path d="M196.9 99.5Q197.0 106.3 200.0 112.7" class="germinal-20-tie"/>
+<path d="M197.5 99.8Q198.0 106.6 200.4 112.4" class="germinal-20-tie-light"/>
+<path d="M219.8 95.3Q219.2 102.1 222.2 108.5" class="germinal-20-tie"/>
+<path d="M220.4 95.6Q220.2 102.4 222.6 108.2" class="germinal-20-tie-light"/>
+<path d="M117.0 111.4C141.4 125.4 206.1 127.4 239.0 112.4" stroke="#c7ae7d" stroke-width="12.4" opacity=".6"/>
+<path d="M117.0 117.0C141.4 131.0 206.1 133.0 239.0 118.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M117.6 106.7C141.7 120.7 205.7 122.7 238.3 107.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M118.4 109.2C142.2 123.2 205.4 125.2 237.6 110.2" class="germinal-20-fibre"/>
+<path d="M118.4 111.9C142.2 125.9 205.4 127.9 237.6 112.9" class="germinal-20-fibre-light"/>
+<path d="M118.4 114.6C142.2 128.6 205.4 130.6 237.6 115.6" class="germinal-20-fibre-dark"/>
+<path d="M126.1 110.5Q126.2 117.3 129.2 123.7" class="germinal-20-tie"/>
+<path d="M126.7 110.8Q127.2 117.6 129.6 123.4" class="germinal-20-tie-light"/>
+<path d="M150.1 115.4Q149.5 122.2 152.5 128.6" class="germinal-20-tie"/>
+<path d="M150.7 115.7Q150.5 122.5 152.9 128.3" class="germinal-20-tie-light"/>
+<path d="M177.3 117.1Q176.7 123.9 179.7 130.3" class="germinal-20-tie"/>
+<path d="M177.9 117.4Q177.7 124.2 180.1 130.0" class="germinal-20-tie-light"/>
+<path d="M204.4 115.3Q204.5 122.1 207.5 128.5" class="germinal-20-tie"/>
+<path d="M205.0 115.6Q205.5 122.4 207.9 128.2" class="germinal-20-tie-light"/>
+<path d="M230.0 109.7Q229.4 116.5 232.4 122.9" class="germinal-20-tie"/>
+<path d="M230.6 110.0Q230.4 116.8 232.8 122.6" class="germinal-20-tie-light"/>
+<path d="M110.0 127.4C137.4 142.4 210.0 144.4 247.0 128.4" stroke="#bca372" stroke-width="12.4" opacity=".6"/>
+<path d="M110.0 133.0C137.4 148.0 210.0 150.0 247.0 134.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M110.6 122.7C137.7 137.7 209.7 139.7 246.3 123.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M111.4 125.2C138.2 140.2 209.4 142.2 245.6 126.2" class="germinal-20-fibre"/>
+<path d="M111.4 127.9C138.2 142.9 209.4 144.9 245.6 128.9" class="germinal-20-fibre-light"/>
+<path d="M111.4 130.6C138.2 145.6 209.4 147.6 245.6 131.6" class="germinal-20-fibre-dark"/>
+<path d="M115.3 125.0Q115.4 131.8 118.4 138.2" class="germinal-20-tie"/>
+<path d="M115.9 125.3Q116.4 132.1 118.8 137.9" class="germinal-20-tie-light"/>
+<path d="M135.9 130.4Q135.3 137.2 138.3 143.6" class="germinal-20-tie"/>
+<path d="M136.5 130.7Q136.3 137.5 138.7 143.3" class="germinal-20-tie-light"/>
+<path d="M160.0 133.3Q159.4 140.1 162.4 146.5" class="germinal-20-tie"/>
+<path d="M160.6 133.6Q160.4 140.4 162.8 146.2" class="germinal-20-tie-light"/>
+<path d="M185.4 133.7Q185.5 140.5 188.5 146.9" class="germinal-20-tie"/>
+<path d="M186.0 134.0Q186.5 140.8 188.9 146.6" class="germinal-20-tie-light"/>
+<path d="M211.9 131.5Q211.3 138.3 214.3 144.7" class="germinal-20-tie"/>
+<path d="M212.5 131.8Q212.3 138.6 214.7 144.4" class="germinal-20-tie-light"/>
+<path d="M235.2 126.5Q234.6 133.3 237.6 139.7" class="germinal-20-tie"/>
+<path d="M235.8 126.8Q235.6 133.6 238.0 139.4" class="germinal-20-tie-light"/>
+<path d="M104.0 144.4C134.0 160.4 213.5 162.4 254.0 145.4" stroke="#d5c195" stroke-width="12.4" opacity=".6"/>
+<path d="M104.0 150.0C134.0 166.0 213.5 168.0 254.0 151.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M104.6 139.7C134.3 155.7 213.2 157.7 253.3 140.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M105.4 142.2C134.8 158.2 212.9 160.2 252.6 143.2" class="germinal-20-fibre"/>
+<path d="M105.4 144.9C134.8 160.9 212.9 162.9 252.6 145.9" class="germinal-20-fibre-light"/>
+<path d="M105.4 147.6C134.8 163.6 212.9 165.6 252.6 148.6" class="germinal-20-fibre-dark"/>
+<path d="M111.3 142.7Q111.4 149.5 114.4 155.9" class="germinal-20-tie"/>
+<path d="M111.9 143.0Q112.4 149.8 114.8 155.6" class="germinal-20-tie-light"/>
+<path d="M130.7 147.6Q130.1 154.4 133.1 160.8" class="germinal-20-tie"/>
+<path d="M131.3 147.9Q131.1 154.7 133.5 160.5" class="germinal-20-tie-light"/>
+<path d="M152.9 150.6Q152.3 157.4 155.3 163.8" class="germinal-20-tie"/>
+<path d="M153.5 150.9Q153.3 157.7 155.7 163.5" class="germinal-20-tie-light"/>
+<path d="M176.4 151.6Q176.5 158.4 179.5 164.8" class="germinal-20-tie"/>
+<path d="M177.0 151.9Q177.5 158.7 179.9 164.5" class="germinal-20-tie-light"/>
+<path d="M201.7 150.6Q201.1 157.4 204.1 163.8" class="germinal-20-tie"/>
+<path d="M202.3 150.9Q202.1 157.7 204.5 163.5" class="germinal-20-tie-light"/>
+<path d="M225.2 147.5Q224.6 154.3 227.6 160.7" class="germinal-20-tie"/>
+<path d="M225.8 147.8Q225.6 154.6 228.0 160.4" class="germinal-20-tie-light"/>
+<path d="M245.4 142.2Q245.5 149.0 248.5 155.4" class="germinal-20-tie"/>
+<path d="M246.0 142.5Q246.5 149.3 248.9 155.1" class="germinal-20-tie-light"/>
+<path d="M100.0 161.4C132.0 178.4 216.8 180.4 260.0 162.4" stroke="#cbb481" stroke-width="12.4" opacity=".6"/>
+<path d="M100.0 167.0C132.0 184.0 216.8 186.0 260.0 168.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M100.6 156.7C132.3 173.7 216.5 175.7 259.3 157.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M101.4 159.2C132.8 176.2 216.2 178.2 258.6 160.2" class="germinal-20-fibre"/>
+<path d="M101.4 161.9C132.8 178.9 216.2 180.9 258.6 162.9" class="germinal-20-fibre-light"/>
+<path d="M101.4 164.6C132.8 181.6 216.2 183.6 258.6 165.6" class="germinal-20-fibre-dark"/>
+<path d="M105.2 159.0Q105.3 165.8 108.3 172.2" class="germinal-20-tie"/>
+<path d="M105.8 159.3Q106.3 166.1 108.7 171.9" class="germinal-20-tie-light"/>
+<path d="M125.1 164.4Q124.5 171.2 127.5 177.6" class="germinal-20-tie"/>
+<path d="M125.7 164.7Q125.5 171.5 127.9 177.3" class="germinal-20-tie-light"/>
+<path d="M148.3 167.9Q147.7 174.7 150.7 181.1" class="germinal-20-tie"/>
+<path d="M148.9 168.2Q148.7 175.0 151.1 180.8" class="germinal-20-tie-light"/>
+<path d="M173.2 169.3Q173.3 176.1 176.3 182.5" class="germinal-20-tie"/>
+<path d="M173.8 169.6Q174.3 176.4 176.7 182.2" class="germinal-20-tie-light"/>
+<path d="M200.2 168.6Q199.6 175.4 202.6 181.8" class="germinal-20-tie"/>
+<path d="M200.8 168.9Q200.6 175.7 203.0 181.5" class="germinal-20-tie-light"/>
+<path d="M225.5 165.6Q224.9 172.4 227.9 178.8" class="germinal-20-tie"/>
+<path d="M226.1 165.9Q225.9 172.7 228.3 178.5" class="germinal-20-tie-light"/>
+<path d="M247.6 160.4Q247.7 167.2 250.7 173.6" class="germinal-20-tie"/>
+<path d="M248.2 160.7Q248.7 167.5 251.1 173.3" class="germinal-20-tie-light"/>
+<path d="M96.0 178.4C129.8 196.4 219.4 198.4 265.0 179.4" stroke="#ccb784" stroke-width="12.4" opacity=".6"/>
+<path d="M96.0 184.0C129.8 202.0 219.4 204.0 265.0 185.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M96.6 173.7C130.1 191.7 219.0 193.7 264.3 174.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M97.4 176.2C130.6 194.2 218.7 196.2 263.6 177.2" class="germinal-20-fibre"/>
+<path d="M97.4 178.9C130.6 196.9 218.7 198.9 263.6 179.9" class="germinal-20-fibre-light"/>
+<path d="M97.4 181.6C130.6 199.6 218.7 201.6 263.6 182.6" class="germinal-20-fibre-dark"/>
+<path d="M103.0 176.7Q103.1 183.5 106.1 189.9" class="germinal-20-tie"/>
+<path d="M103.6 177.0Q104.1 183.8 106.5 189.6" class="germinal-20-tie-light"/>
+<path d="M121.6 181.7Q121.0 188.5 124.0 194.9" class="germinal-20-tie"/>
+<path d="M122.2 182.0Q122.0 188.8 124.4 194.6" class="germinal-20-tie-light"/>
+<path d="M142.7 185.1Q142.1 191.9 145.1 198.3" class="germinal-20-tie"/>
+<path d="M143.3 185.4Q143.1 192.2 145.5 198.0" class="germinal-20-tie-light"/>
+<path d="M165.3 186.9Q165.4 193.7 168.4 200.1" class="germinal-20-tie"/>
+<path d="M165.9 187.2Q166.4 194.0 168.8 199.8" class="germinal-20-tie-light"/>
+<path d="M190.2 186.9Q189.6 193.7 192.6 200.1" class="germinal-20-tie"/>
+<path d="M190.8 187.2Q190.6 194.0 193.0 199.8" class="germinal-20-tie-light"/>
+<path d="M214.3 185.2Q213.7 192.0 216.7 198.4" class="germinal-20-tie"/>
+<path d="M214.9 185.5Q214.7 192.3 217.1 198.1" class="germinal-20-tie-light"/>
+<path d="M236.3 181.6Q236.4 188.4 239.4 194.8" class="germinal-20-tie"/>
+<path d="M236.9 181.9Q237.4 188.7 239.8 194.5" class="germinal-20-tie-light"/>
+<path d="M257.2 176.1Q256.6 182.9 259.6 189.3" class="germinal-20-tie"/>
+<path d="M257.8 176.4Q257.6 183.2 260.0 189.0" class="germinal-20-tie-light"/>
+<path d="M93.0 195.4C128.2 214.4 221.5 216.4 269.0 196.4" stroke="#c7ae7d" stroke-width="12.4" opacity=".6"/>
+<path d="M93.0 201.0C128.2 220.0 221.5 222.0 269.0 202.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M93.6 190.7C128.5 209.7 221.1 211.7 268.3 191.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M94.4 193.2C129.0 212.2 220.8 214.2 267.6 194.2" class="germinal-20-fibre"/>
+<path d="M94.4 195.9C129.0 214.9 220.8 216.9 267.6 196.9" class="germinal-20-fibre-light"/>
+<path d="M94.4 198.6C129.0 217.6 220.8 219.6 267.6 199.6" class="germinal-20-fibre-dark"/>
+<path d="M97.8 192.9Q97.9 199.7 100.9 206.1" class="germinal-20-tie"/>
+<path d="M98.4 193.2Q98.9 200.0 101.3 205.8" class="germinal-20-tie-light"/>
+<path d="M116.4 198.5Q115.8 205.3 118.8 211.7" class="germinal-20-tie"/>
+<path d="M117.0 198.8Q116.8 205.6 119.2 211.4" class="germinal-20-tie-light"/>
+<path d="M138.0 202.3Q137.4 209.1 140.4 215.5" class="germinal-20-tie"/>
+<path d="M138.6 202.6Q138.4 209.4 140.8 215.2" class="germinal-20-tie-light"/>
+<path d="M161.3 204.4Q161.4 211.2 164.4 217.6" class="germinal-20-tie"/>
+<path d="M161.9 204.7Q162.4 211.5 164.8 217.3" class="germinal-20-tie-light"/>
+<path d="M187.1 204.7Q186.5 211.5 189.5 217.9" class="germinal-20-tie"/>
+<path d="M187.7 205.0Q187.5 211.8 189.9 217.6" class="germinal-20-tie-light"/>
+<path d="M212.3 203.2Q211.7 210.0 214.7 216.4" class="germinal-20-tie"/>
+<path d="M212.9 203.5Q212.7 210.3 215.1 216.1" class="germinal-20-tie-light"/>
+<path d="M235.6 199.8Q235.7 206.6 238.7 213.0" class="germinal-20-tie"/>
+<path d="M236.2 200.1Q236.7 206.9 239.1 212.7" class="germinal-20-tie-light"/>
+<path d="M257.8 194.3Q257.2 201.1 260.2 207.5" class="germinal-20-tie"/>
+<path d="M258.4 194.6Q258.2 201.4 260.6 207.2" class="germinal-20-tie-light"/>
+<path d="M90.0 213.4C126.6 232.4 223.6 234.4 273.0 214.4" stroke="#bca372" stroke-width="12.4" opacity=".6"/>
+<path d="M90.0 219.0C126.6 238.0 223.6 240.0 273.0 220.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M90.6 208.7C126.9 227.7 223.2 229.7 272.3 209.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M91.4 211.2C127.4 230.2 222.9 232.2 271.6 212.2" class="germinal-20-fibre"/>
+<path d="M91.4 213.9C127.4 232.9 222.9 234.9 271.6 214.9" class="germinal-20-fibre-light"/>
+<path d="M91.4 216.6C127.4 235.6 222.9 237.6 271.6 217.6" class="germinal-20-fibre-dark"/>
+<path d="M97.8 211.9Q97.9 218.7 100.9 225.1" class="germinal-20-tie"/>
+<path d="M98.4 212.2Q98.9 219.0 101.3 224.8" class="germinal-20-tie-light"/>
+<path d="M117.8 217.2Q117.2 224.0 120.2 230.4" class="germinal-20-tie"/>
+<path d="M118.4 217.5Q118.2 224.3 120.6 230.1" class="germinal-20-tie-light"/>
+<path d="M140.7 220.8Q140.1 227.6 143.1 234.0" class="germinal-20-tie"/>
+<path d="M141.3 221.1Q141.1 227.9 143.5 233.7" class="germinal-20-tie-light"/>
+<path d="M165.2 222.6Q165.3 229.4 168.3 235.8" class="germinal-20-tie"/>
+<path d="M165.8 222.9Q166.3 229.7 168.7 235.5" class="germinal-20-tie-light"/>
+<path d="M192.2 222.6Q191.6 229.4 194.6 235.8" class="germinal-20-tie"/>
+<path d="M192.8 222.9Q192.6 229.7 195.0 235.5" class="germinal-20-tie-light"/>
+<path d="M218.2 220.8Q217.6 227.6 220.6 234.0" class="germinal-20-tie"/>
+<path d="M218.8 221.1Q218.6 227.9 221.0 233.7" class="germinal-20-tie-light"/>
+<path d="M242.1 217.0Q242.2 223.8 245.2 230.2" class="germinal-20-tie"/>
+<path d="M242.7 217.3Q243.2 224.1 245.6 229.9" class="germinal-20-tie-light"/>
+<path d="M264.7 211.3Q264.1 218.1 267.1 224.5" class="germinal-20-tie"/>
+<path d="M265.3 211.6Q265.1 218.4 267.5 224.2" class="germinal-20-tie-light"/>
+<path d="M89.0 231.4C126.4 251.4 225.5 253.4 276.0 232.4" stroke="#d5c195" stroke-width="12.4" opacity=".6"/>
+<path d="M89.0 237.0C126.4 257.0 225.5 259.0 276.0 238.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M89.6 226.7C126.7 246.7 225.2 248.7 275.3 227.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M90.4 229.2C127.2 249.2 224.9 251.2 274.6 230.2" class="germinal-20-fibre"/>
+<path d="M90.4 231.9C127.2 251.9 224.9 253.9 274.6 232.9" class="germinal-20-fibre-light"/>
+<path d="M90.4 234.6C127.2 254.6 224.9 256.6 274.6 235.6" class="germinal-20-fibre-dark"/>
+<path d="M94.3 229.1Q94.4 235.9 97.4 242.3" class="germinal-20-tie"/>
+<path d="M94.9 229.4Q95.4 236.2 97.8 242.0" class="germinal-20-tie-light"/>
+<path d="M114.0 234.9Q113.4 241.7 116.4 248.1" class="germinal-20-tie"/>
+<path d="M114.6 235.2Q114.4 242.0 116.8 247.8" class="germinal-20-tie-light"/>
+<path d="M136.9 239.0Q136.3 245.8 139.3 252.2" class="germinal-20-tie"/>
+<path d="M137.5 239.3Q137.3 246.1 139.7 251.9" class="germinal-20-tie-light"/>
+<path d="M161.7 241.2Q161.8 248.0 164.8 254.4" class="germinal-20-tie"/>
+<path d="M162.3 241.5Q162.8 248.3 165.2 254.1" class="germinal-20-tie-light"/>
+<path d="M189.1 241.5Q188.5 248.3 191.5 254.7" class="germinal-20-tie"/>
+<path d="M189.7 241.8Q189.5 248.6 191.9 254.4" class="germinal-20-tie-light"/>
+<path d="M215.9 239.9Q215.3 246.7 218.3 253.1" class="germinal-20-tie"/>
+<path d="M216.5 240.2Q216.3 247.0 218.7 252.8" class="germinal-20-tie-light"/>
+<path d="M240.6 236.2Q240.7 243.0 243.7 249.4" class="germinal-20-tie"/>
+<path d="M241.2 236.5Q241.7 243.3 244.1 249.1" class="germinal-20-tie-light"/>
+<path d="M264.2 230.5Q263.6 237.3 266.6 243.7" class="germinal-20-tie"/>
+<path d="M264.8 230.8Q264.6 237.6 267.0 243.4" class="germinal-20-tie-light"/>
+<path d="M88.0 249.4C126.0 270.4 226.7 272.4 278.0 250.4" stroke="#cbb481" stroke-width="12.4" opacity=".6"/>
+<path d="M88.0 255.0C126.0 276.0 226.7 278.0 278.0 256.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M88.6 244.7C126.3 265.7 226.4 267.7 277.3 245.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M89.4 247.2C126.8 268.2 226.1 270.2 276.6 248.2" class="germinal-20-fibre"/>
+<path d="M89.4 249.9C126.8 270.9 226.1 272.9 276.6 250.9" class="germinal-20-fibre-light"/>
+<path d="M89.4 252.6C126.8 273.6 226.1 275.6 276.6 253.6" class="germinal-20-fibre-dark"/>
+<path d="M94.9 247.9Q95.0 254.7 98.0 261.1" class="germinal-20-tie"/>
+<path d="M95.5 248.2Q96.0 255.0 98.4 260.8" class="germinal-20-tie-light"/>
+<path d="M112.9 253.3Q112.3 260.1 115.3 266.5" class="germinal-20-tie"/>
+<path d="M113.5 253.6Q113.3 260.4 115.7 266.2" class="germinal-20-tie-light"/>
+<path d="M133.4 257.1Q132.8 263.9 135.8 270.3" class="germinal-20-tie"/>
+<path d="M134.0 257.4Q133.8 264.2 136.2 270.0" class="germinal-20-tie-light"/>
+<path d="M155.4 259.5Q155.5 266.3 158.5 272.7" class="germinal-20-tie"/>
+<path d="M156.0 259.8Q156.5 266.6 158.9 272.4" class="germinal-20-tie-light"/>
+<path d="M180.0 260.3Q179.4 267.1 182.4 273.5" class="germinal-20-tie"/>
+<path d="M180.6 260.6Q180.4 267.4 182.8 273.2" class="germinal-20-tie-light"/>
+<path d="M204.3 259.6Q203.7 266.4 206.7 272.8" class="germinal-20-tie"/>
+<path d="M204.9 259.9Q204.7 266.7 207.1 272.5" class="germinal-20-tie-light"/>
+<path d="M227.4 257.1Q227.5 263.9 230.5 270.3" class="germinal-20-tie"/>
+<path d="M228.0 257.4Q228.5 264.2 230.9 270.0" class="germinal-20-tie-light"/>
+<path d="M250.3 253.0Q249.7 259.8 252.7 266.2" class="germinal-20-tie"/>
+<path d="M250.9 253.3Q250.7 260.1 253.1 265.9" class="germinal-20-tie-light"/>
+<path d="M270.2 247.2Q269.6 254.0 272.6 260.4" class="germinal-20-tie"/>
+<path d="M270.8 247.5Q270.6 254.3 273.0 260.1" class="germinal-20-tie-light"/>
+<path d="M89.0 267.4C126.6 286.4 226.2 288.4 277.0 268.4" stroke="#ccb784" stroke-width="12.4" opacity=".6"/>
+<path d="M89.0 273.0C126.6 292.0 226.2 294.0 277.0 274.0" stroke="#88714d" stroke-width="1.05" opacity=".88"/>
+<path d="M89.6 262.7C126.9 281.7 225.9 283.7 276.3 263.7" stroke="#ecdbb5" stroke-width=".8" opacity=".68"/>
+<path d="M90.4 265.2C127.4 284.2 225.6 286.2 275.6 266.2" class="germinal-20-fibre"/>
+<path d="M90.4 267.9C127.4 286.9 225.6 288.9 275.6 268.9" class="germinal-20-fibre-light"/>
+<path d="M90.4 270.6C127.4 289.6 225.6 291.6 275.6 271.6" class="germinal-20-fibre-dark"/>
+<path d="M94.3 264.9Q94.4 271.7 97.4 278.1" class="germinal-20-tie"/>
+<path d="M94.9 265.2Q95.4 272.0 97.8 277.8" class="germinal-20-tie-light"/>
+<path d="M114.1 270.5Q113.5 277.3 116.5 283.7" class="germinal-20-tie"/>
+<path d="M114.7 270.8Q114.5 277.6 116.9 283.4" class="germinal-20-tie-light"/>
+<path d="M137.1 274.3Q136.5 281.1 139.5 287.5" class="germinal-20-tie"/>
+<path d="M137.7 274.6Q137.5 281.4 139.9 287.2" class="germinal-20-tie-light"/>
+<path d="M162.1 276.4Q162.2 283.2 165.2 289.6" class="germinal-20-tie"/>
+<path d="M162.7 276.7Q163.2 283.5 165.6 289.3" class="germinal-20-tie-light"/>
+<path d="M189.7 276.7Q189.1 283.5 192.1 289.9" class="germinal-20-tie"/>
+<path d="M190.3 277.0Q190.1 283.8 192.5 289.6" class="germinal-20-tie-light"/>
+<path d="M216.5 275.2Q215.9 282.0 218.9 288.4" class="germinal-20-tie"/>
+<path d="M217.1 275.5Q216.9 282.3 219.3 288.1" class="germinal-20-tie-light"/>
+<path d="M241.4 271.8Q241.5 278.6 244.5 285.0" class="germinal-20-tie"/>
+<path d="M242.0 272.1Q242.5 278.9 244.9 284.7" class="germinal-20-tie-light"/>
+<path d="M265.1 266.3Q264.5 273.1 267.5 279.5" class="germinal-20-tie"/>
+<path d="M265.7 266.6Q265.5 273.4 267.9 279.2" class="germinal-20-tie-light"/>
+<g stroke="#89724d" stroke-width=".48" opacity=".72"><path d="M122 123l8 3M137 130l12 2M175 141l14 1M202 139l11-1M234 128l6-2M110 158l10 4M144 170l12 1M187 176l9 0M229 169l12-3M262 190l-9 3M99 207l9 4M132 226l12 2M183 235l12 0M239 227l12-3M265 223l-10 4M101 245l11 4M122 256l14 3M198 271l13-1M239 263l11-3M258 253l10-4M110 274l10 4M218 285l10-1"/></g>
+<g stroke="#f0dfb7" stroke-width=".53" opacity=".75"><path d="M139 107l12 3M157 116l10 1M126 141l15 3M159 150l17 1M119 180l12 3M150 190l16 1M110 216l12 4M141 236l16 2M118 252l10 2M179 262l15 0M199 280l16-1"/></g>
+</g>
+<!-- The top is a tightly closed coil, with a few straw ends tucked under its bindings. -->
+<path d="M160 73C166 68 177 67 185 70C190 73 190 77 182 79C175 81 162 79 159 76C156 73 162 70 166 69" stroke="#8b7552" stroke-width=".95"/>
+<path d="M168 73C172 70 180 71 181 74C181 77 172 77 170 75M166 68l2 8M178 66l2 11M188 69l-1 8" stroke="#816e4f" stroke-width=".85"/>
+<path d="M168 71C173 70 178 70 182 72M174 67l4-3M183 67l4-1M162 72l-4-2" stroke="#ddc79d" stroke-width=".7"/>
+<!-- Small rough straw ends are kept close to the hive silhouette. -->
+<g stroke="#96815a" stroke-width=".65"><path d="M125 109l-4-1M113 135l-5-1M104 166l-5 1M94 209l-4 2M89 245l-4 2M91 274l-4 4M220 88l3-1M242 123l5 0M258 166l4 1M269 213l5 1M276 247l5 0M272 278l3 3"/></g>
+<!-- The entrance is a shallow arch cut through the bottom two coils. -->
+<path d="M141 287L142 265C143 254 149 249 157 250C168 251 172 258 172 268L172 291Z" fill="#a88e60" stroke="#7c6949" stroke-width="1.05"/>
+<path d="M147 287L147 267C147 260 151 255 157 256C163 256 167 261 167 269L167 290Z" fill="url(#germinal-20-entry)" stroke="#6c6048" stroke-width="1"/>
+<path d="M145 271C144 261 148 253 155 253M158 253C165 254 170 260 170 270M144 277l2 7M169 278l1 10" stroke="#e0c89c" stroke-width=".8"/>
+<g stroke="#8d7650" stroke-width=".55"><path d="M143 260l5 2M143 266l4 1M143 274l4 1M143 282l4 1M164 255l-2 4M170 261l-4 2M171 270l-4 1M171 279l-4 1"/></g>
+<!-- Short landing tongue overlaps the hive board at the opening. -->
+<path d="M145 286L169 288L178 300L148 303L137 294Z" fill="#a4916d" stroke="#71634a" stroke-width="1.05"/>
+<path d="M137 294L148 303L178 300L177 304L148 307L136 297Z" fill="#877452" stroke="#71634a" stroke-width=".8"/>
+<path d="M146 289L156 300M154 290L162 299M163 291L170 299M141 294l6 5" stroke="#d4bf93" stroke-width=".6"/>
+<path d="M150 291l6 7M162 295l3 3M151 304l20-2" stroke="#78674a" stroke-width=".55"/>
+</svg>
