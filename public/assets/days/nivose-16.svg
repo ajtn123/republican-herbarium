@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-16-title nivose-16-desc">
+  <title id="nivose-16-title">Silex — 燧石</title>
+  <desc id="nivose-16-desc">An irregular flint nodule retains its pale chalky cortex along the upper and left sides. The exposed dark grey and umber interior is dense and smooth, with a bulb of percussion, curved conchoidal ripples, overlapping shallow fracture scars and sharp chipped margins. A single thin detached flake lies beside it.</desc>
+  <defs>
+    <linearGradient id="nivose-16-cortex" x1="108" y1="88" x2="175" y2="259" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e2dac6" stop-opacity=".7"/><stop offset=".48" stop-color="#cfc6b1" stop-opacity=".8"/><stop offset="1" stop-color="#aaa08a" stop-opacity=".84"/>
+    </linearGradient>
+    <linearGradient id="nivose-16-rind" x1="83" y1="144" x2="122" y2="241" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eee5d1" stop-opacity=".79"/><stop offset="1" stop-color="#bdb29b" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="nivose-16-face" x1="149" y1="119" x2="223" y2="263" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72736b" stop-opacity=".91"/><stop offset=".37" stop-color="#565953" stop-opacity=".95"/><stop offset=".73" stop-color="#4d4e46" stop-opacity=".97"/><stop offset="1" stop-color="#51483c" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="nivose-16-scar" x1="228" y1="129" x2="175" y2="207" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#97968a" stop-opacity=".51"/><stop offset=".54" stop-color="#77796e" stop-opacity=".1"/><stop offset="1" stop-color="#b0aa96" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="nivose-16-edge" x1="251" y1="184" x2="240" y2="261" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#424840" stop-opacity=".86"/><stop offset="1" stop-color="#343b34" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="nivose-16-flake" x1="246" y1="279" x2="276" y2="311" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8c8a7c" stop-opacity=".89"/><stop offset=".42" stop-color="#66695e" stop-opacity=".95"/><stop offset="1" stop-color="#454c41" stop-opacity=".97"/>
+    </linearGradient>
+  </defs>
+
+  <!-- The weathered nodule is rounded and knobbly, rather than a faceted crystal. -->
+  <path d="M66 177C61 161 66 146 73 134C68 119 79 105 95 98C99 84 117 77 132 80C147 70 166 75 180 81C196 76 210 85 218 94C238 94 252 108 259 123C274 134 279 151 277 166C290 180 286 197 280 209C284 227 271 242 254 247C242 264 224 273 204 270C188 280 170 273 153 275C136 275 124 266 114 259C96 259 84 247 81 234C66 224 63 207 67 194C62 187 64 182 66 177Z" fill="url(#nivose-16-cortex)" stroke="#82796a" stroke-width="1.5"/>
+  <path d="M76 134C84 119 99 116 106 104C116 92 133 96 143 88C158 84 168 92 179 91C194 87 202 95 213 102C181 103 162 111 145 124C128 133 118 148 108 165C97 179 99 202 107 220L117 241L132 257L153 275C136 275 124 266 114 259C96 259 84 247 81 234C66 224 63 207 67 194C62 187 64 182 66 177C61 161 66 146 73 134Z" fill="url(#nivose-16-rind)"/>
+  <path d="M80 137C75 126 85 113 97 108C105 95 119 89 131 91M141 84C153 80 167 86 177 88M190 87C199 89 207 97 210 101M69 163C67 175 73 182 71 194M72 206C73 217 82 222 87 230M90 242C99 251 111 249 119 256" stroke="#f1e8d4" stroke-width="1" opacity=".78"/>
+
+  <!-- The broken surface cuts across the pale rind with a ragged, sharp lip. -->
+  <path d="M108 153L117 143L121 133L133 128L143 116L157 116L167 109L184 108L197 102L215 103L230 110L245 113L252 126L265 136L268 148L277 161L273 176L280 190L274 204L278 214L269 229L254 237L245 251L228 257L214 266L196 264L182 270L166 265L150 267L137 256L124 252L116 240L105 233L102 220L93 211L96 196L91 183L99 170L99 160Z" fill="url(#nivose-16-face)" stroke="#484d43" stroke-width="1.3"/>
+  <path d="M111 155L121 146L125 138L136 133L146 122L159 121L170 115L184 114L199 108L214 110L229 116L241 118" stroke="#c7c0a9" stroke-width=".85" opacity=".78"/>
+  <path d="M97 184L102 192L100 204L107 213L109 226L120 235L127 246L141 251L152 261L167 260L183 266L197 260L214 262L227 253L241 247" stroke="#a6a48f" stroke-width=".68" opacity=".66"/>
+
+  <!-- A broad shell fracture sweeps out from the small raised bulb at upper right. -->
+  <path d="M240 126C214 116 186 124 173 144C158 165 166 190 187 204C209 219 243 219 266 201C253 210 229 207 215 201C192 192 180 176 185 157C191 139 212 132 231 137C240 139 248 145 250 152C254 140 250 131 240 126Z" fill="url(#nivose-16-scar)"/>
+  <path d="M233 131C222 126 208 130 201 138C195 146 199 155 207 159C217 164 231 162 239 155C246 149 245 139 239 135" stroke="#40483e" stroke-width=".9" opacity=".82"/>
+  <path d="M231 135C222 132 212 135 208 141C204 147 208 153 215 155C223 158 233 155 237 150" stroke="#b1ad98" stroke-width=".72" opacity=".72"/>
+  <path d="M207 126C186 130 172 143 169 158C165 177 175 194 191 205C210 218 241 220 262 207" stroke="#3e463c" stroke-width=".95" opacity=".82"/>
+  <path d="M204 131C186 137 177 147 176 160C174 177 183 191 197 200C212 210 234 213 251 207" stroke="#a7a591" stroke-width=".63" opacity=".61"/>
+  <path d="M182 118C157 129 143 150 146 174C149 199 168 220 193 229C216 238 243 237 264 225" stroke="#394238" stroke-width=".9" opacity=".84"/>
+  <path d="M177 125C157 138 150 153 153 174C157 196 173 214 194 223C214 231 238 232 256 225" stroke="#b0ab95" stroke-width=".65" opacity=".57"/>
+  <path d="M156 125C135 142 126 163 130 185C133 207 147 228 167 242C187 255 213 258 238 248" stroke="#394238" stroke-width=".86" opacity=".85"/>
+  <path d="M151 133C137 149 132 166 136 185C140 206 153 225 172 237C190 249 212 251 229 247" stroke="#aaa792" stroke-width=".6" opacity=".56"/>
+  <path d="M129 142C113 162 110 182 118 204C126 227 140 243 159 253" stroke="#42493f" stroke-width=".8" opacity=".85"/>
+  <path d="M127 151C117 168 119 188 126 204C133 220 145 235 159 244" stroke="#b4ad95" stroke-width=".57" opacity=".5"/>
+  <path d="M192 117C184 119 177 123 171 128M158 139C149 151 147 160 148 171M150 188C155 201 164 211 173 218M187 227C199 232 209 234 219 234M229 234C241 233 250 231 257 227M138 197C141 207 148 216 154 223M166 236C173 241 181 245 189 247M205 251L217 251M117 182C117 191 120 197 123 203" stroke="#d1c7aa" stroke-width=".5" opacity=".38"/>
+
+  <!-- Shallow overlapping scars interrupt the principal ripples at the broken margin. -->
+  <path d="M249 119C247 129 252 140 263 146L268 148L265 136L252 126Z" fill="#979586" fill-opacity=".25"/>
+  <path d="M274 178C257 178 246 188 247 199C248 210 258 217 272 217L278 214L274 204L280 190Z" fill="url(#nivose-16-edge)"/>
+  <path d="M270 183C258 185 252 192 254 200C256 207 263 211 272 210M266 189C261 192 259 197 262 201" stroke="#8a8e7a" stroke-width=".65" opacity=".63"/>
+  <path d="M254 237C244 229 232 230 226 238C220 246 220 254 224 260L228 257L245 251Z" fill="#343d34" fill-opacity=".5"/>
+  <path d="M249 239C240 235 233 239 230 245C228 249 228 253 230 255M243 242C238 241 234 245 234 249" stroke="#a3a38c" stroke-width=".56" opacity=".61"/>
+  <path d="M105 233L111 219C116 220 120 226 120 231C120 236 118 239 116 240ZM137 256C140 246 149 246 157 251C164 256 170 260 166 265L150 267Z" fill="#343e33" fill-opacity=".37"/>
+  <path d="M109 230C113 225 116 229 116 233M145 253C151 251 157 255 161 260" stroke="#b8b19b" stroke-width=".53" opacity=".6"/>
+
+  <!-- A thin pale bevel and little unequal bites make the fracture edge keen. -->
+  <path d="M245 113L252 126L247 127L243 120L236 116ZM265 136L268 148L263 145L261 139ZM277 161L273 176L270 169L273 161ZM280 190L274 204L272 200L277 190ZM269 229L254 237L257 232L266 226ZM214 266L196 264L202 260L214 262ZM137 256L124 252L127 249L138 253ZM99 160L99 170L96 175L97 165Z" fill="#bab8a4" fill-opacity=".48"/>
+  <path d="M245 115L250 124M267 141L268 146M276 163L273 171M277 192L274 199M266 229L258 233M212 263L204 263M128 251L136 253M98 168L96 174" stroke="#d2c9ae" stroke-width=".55" opacity=".63"/>
+
+  <!-- Fine, curved burin lines model smooth compact flint without grain or pores. -->
+  <g stroke="#2f3b30" stroke-width=".48" opacity=".67">
+    <path d="M249 153Q251 158 249 163M252 155Q255 161 253 166M256 158Q259 165 257 170M258 172Q256 177 251 181M262 173Q260 178 257 180M265 173Q264 176 262 178M234 170Q241 168 245 164M235 173Q242 171 247 167M222 177Q228 178 234 176M224 181Q230 181 235 179M199 167Q201 172 206 176M196 169Q198 175 202 179M193 172Q195 180 200 184"/>
+    <path d="M181 137Q177 142 175 148M177 135Q173 140 171 145M167 148Q165 154 165 160M165 179Q167 185 171 190M162 182Q165 190 169 194M160 188Q163 194 167 198M185 212Q191 216 198 218M182 215Q187 219 194 221M202 225Q210 227 217 226M204 229Q211 231 216 230M242 219Q249 218 253 215"/>
+    <path d="M139 155Q136 162 137 168M142 156Q140 162 141 166M125 174Q123 181 125 188M128 175Q127 180 128 186M130 212Q134 220 139 225M128 216Q131 223 136 228M145 231Q151 239 159 243M142 235Q147 242 153 246M179 250Q186 254 193 255M179 254Q184 257 190 258M206 258Q212 259 217 256M207 261L212 260"/>
+  </g>
+
+  <!-- Chalk cortex has a worn, powdery texture and a few shallow irregular folds. -->
+  <g stroke="#918671" stroke-width=".65" opacity=".7">
+    <path d="M84 130C88 124 94 125 99 121M97 111C103 111 108 106 110 101M115 95C121 95 125 99 130 96M143 91C150 89 154 95 161 94M174 96L180 100L187 99M81 147C77 152 78 159 82 164M74 176C79 174 82 181 80 185M77 197C80 195 85 200 84 205M84 215C87 218 93 216 96 220M94 235L99 237L103 235M107 248L113 246L119 250M122 257L130 260L133 265"/>
+    <path d="M108 129C106 133 100 134 98 140M91 151C86 155 88 161 91 163M88 177C84 181 85 187 87 190M91 201C90 206 94 209 97 211M149 105C145 104 142 107 139 110M165 98C167 101 171 102 175 101M199 99L204 101"/>
+  </g>
+  <g stroke="#998c75" stroke-width=".48" opacity=".59">
+    <path d="M87 117L91 114M90 120L94 117M96 103L99 100M111 88L115 87M115 91L118 89M126 85L129 86M133 94L135 96M139 84L143 82M157 81L161 83M164 86L168 88M182 86L185 89M190 94L193 95M101 120L104 118M106 118L109 116M115 113L119 112M120 106L122 108M127 106L130 103M135 101L138 101M150 98L153 100M153 102L156 103M169 107L172 108M76 137L78 141M81 140L83 143M71 153L73 156M72 164L74 167M82 169L84 172M78 187L80 190M71 199L73 202M78 208L80 212M87 224L90 227M97 243L100 245M109 253L111 255M117 257L121 259M131 265L135 267M139 270L143 272M102 145L104 142M97 156L95 159M90 170L91 173M94 193L95 195"/>
+  </g>
+  <path d="M92 132L95 131M112 98L115 98M135 88L138 89M150 92L153 91M177 86L179 87M83 155L85 156M76 180L78 181M89 216L91 216M103 240L106 241M128 263L130 264" stroke="#f1e6cd" stroke-width=".8" opacity=".8"/>
+
+  <!-- A single very thin, asymmetric flake exposes a second shell-shaped break. -->
+  <path d="M229 292L238 278L248 280L262 287L274 288L288 297L308 304L292 311L276 308L260 310L244 304L234 302Z" fill="url(#nivose-16-flake)" stroke="#4c5145" stroke-width="1.2"/>
+  <path d="M238 278L248 280L262 287L274 288L288 297L308 304L287 301L274 299L260 302L244 297L229 292Z" fill="#9c9d8a" fill-opacity=".24"/>
+  <path d="M229 292L244 297L260 302L274 299L287 301L308 304L292 311L276 308L260 310L244 304L234 302Z" fill="#374333" fill-opacity=".42"/>
+  <path d="M238 283C237 291 246 296 254 294C261 293 261 289 258 286M244 284C241 288 246 292 250 292M237 294C243 301 256 304 267 300M258 287C266 294 278 298 291 300" stroke="#384532" stroke-width=".7" opacity=".8"/>
+  <path d="M239 281L245 283M242 288C243 293 249 294 253 292M247 299C252 301 258 302 264 301M268 292C274 296 279 297 283 297M274 305L284 306L291 308M298 305L304 305" stroke="#c6c2a7" stroke-width=".56" opacity=".75"/>
+  <path d="M235 299L240 300M245 302L250 304M254 304L258 306M262 305L268 304M281 301L286 303M287 303L292 305M273 292L277 294" stroke="#2e3c2c" stroke-width=".5" opacity=".7"/>
+</svg>

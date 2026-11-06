@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-19-title nivose-19-desc">
+  <title id="nivose-19-title">Marbre — marbre veiné</title>
+  <desc id="nivose-19-desc">A thick irregular piece of pale recrystallized marble. One broad sawn and smoothed face exposes branching grey and soft umber mineral veins, drawn out into flowing lenses through warm cream stone. The rough right and lower margins reveal small interlocking calcite grains and chipped crystalline fractures.</desc>
+  <defs>
+    <linearGradient id="nivose-19-face" x1="107" y1="94" x2="232" y2="263" gradientUnits="userSpaceOnUse"><stop stop-color="#f2edde" stop-opacity=".74"/><stop offset=".48" stop-color="#e6e0d0" stop-opacity=".85"/><stop offset="1" stop-color="#d7d0be" stop-opacity=".88"/></linearGradient>
+    <linearGradient id="nivose-19-rough" x1="198" y1="220" x2="223" y2="288" gradientUnits="userSpaceOnUse"><stop stop-color="#d6cebb" stop-opacity=".85"/><stop offset="1" stop-color="#afa592" stop-opacity=".88"/></linearGradient>
+    <linearGradient id="nivose-19-side" x1="274" y1="151" x2="300" y2="215" gradientUnits="userSpaceOnUse"><stop stop-color="#c9c1af" stop-opacity=".88"/><stop offset="1" stop-color="#a89e8c" stop-opacity=".85"/></linearGradient>
+    <clipPath id="nivose-19-face-clip"><path d="M73 106Q98 90 119 89C158 87 205 94 243 102Q259 105 269 121L279 209Q280 234 260 247L123 269Q105 271 88 257L57 230Q49 223 51 204L55 141Q57 119 73 106Z"/></clipPath>
+  </defs>
+  <!-- The coarse back and broken lower edge establish the thickness of the slice. -->
+  <path d="M74 105L89 88L104 84L120 80L137 83L148 79L172 86L184 83L205 91L217 89L244 98L259 100L270 111L282 116L285 130L297 139L294 155L302 169L300 183L309 199L303 213L307 230L299 242L298 255L286 265L278 281L260 282L245 289L225 286L209 293L190 289L171 295L155 290L140 294L125 288L111 285L102 275L89 269L79 254L67 248L58 232L52 213L59 151Z" fill="url(#nivose-19-rough)" stroke="#8c8272" stroke-width="1.25"/>
+  <path d="M269 121L282 116L285 130L297 139L294 155L302 169L300 183L309 199L303 213L307 230L299 242L298 255L286 265L278 281L260 282L245 289L260 247Q280 234 279 209Z" fill="url(#nivose-19-side)"/>
+  <path d="M74 105L89 88L104 84L120 80L137 83L148 79L172 86L184 83L205 91L217 89L244 98L259 100L270 111L282 116L269 121Q259 105 243 102C205 94 158 87 119 89Q98 90 74 105Z" fill="#e8e1d0" fill-opacity=".7"/>
+  <!-- A planar polished section, bounded by the specimen's natural outline. -->
+  <path d="M73 106Q98 90 119 89C158 87 205 94 243 102Q259 105 269 121L279 209Q280 234 260 247L123 269Q105 271 88 257L57 230Q49 223 51 204L55 141Q57 119 73 106Z" fill="url(#nivose-19-face)" stroke="#928878" stroke-width="1.15"/>
+  <g clip-path="url(#nivose-19-face-clip)">
+    <!-- Pale clouds and irregular mineral lenses occur within the stone, not on its surface. -->
+    <path d="M49 180C81 170 97 184 119 172C142 159 146 140 173 135C204 129 227 150 249 132C262 121 270 109 287 110L287 126C268 126 265 143 249 148C219 158 203 137 177 146C151 154 146 174 125 183C96 195 76 178 49 194Z" fill="#a7a69c" fill-opacity=".35"/>
+    <path d="M44 191C80 179 105 200 132 180C158 161 160 149 182 147C210 144 229 162 251 147C266 137 270 127 284 126L286 133C271 133 265 146 253 153C228 170 210 151 186 154C163 157 153 178 133 189C104 205 78 187 47 200Z" fill="#8e9188" fill-opacity=".23"/>
+    <path d="M114 84C111 110 127 124 147 137C161 146 166 147 174 149C154 145 144 139 133 134C116 126 105 108 103 89Z" fill="#b1aa99" fill-opacity=".24"/>
+    <path d="M135 181C157 184 169 208 192 209C220 210 241 192 282 189L287 195C246 194 223 217 193 216C165 215 157 192 132 188Z" fill="#b4a28c" fill-opacity=".25"/>
+    <path d="M82 252C104 236 111 220 133 219C154 218 166 237 187 237C223 238 235 224 278 222L284 228C245 227 225 247 189 243C168 241 153 227 135 226C113 225 106 245 92 262Z" fill="#a0a296" fill-opacity=".3"/>
+    <path d="M191 209C201 194 206 181 224 178C246 173 253 161 258 146C255 168 245 177 226 183C209 188 205 204 198 213Z" fill="#a49f90" fill-opacity=".25"/>
+    <path d="M62 129C80 123 92 130 101 139C108 147 117 150 130 148C120 157 108 153 99 145C90 137 79 132 60 137Z" fill="#c5b9a3" fill-opacity=".27"/>
+    <!-- Fine discontinuous outlines describe the feathered edges of the flowing veins. -->
+    <g stroke="#8b8d83" stroke-width=".75" opacity=".69">
+      <path d="M49 180C70 174 87 180 101 178C127 175 137 148 159 139C178 132 188 134 202 138M215 143C229 148 240 143 248 136C262 123 270 112 282 113"/>
+      <path d="M54 193C72 188 91 195 106 191C126 186 134 176 148 162M161 153C173 143 191 144 205 149C221 153 234 161 251 149C263 140 271 128 282 130"/>
+      <path d="M89 256C105 244 115 224 131 223C147 222 159 233 173 238M189 241C210 245 233 233 251 228C262 225 270 225 282 225"/>
+      <path d="M144 184C158 187 167 203 179 209M194 213C210 213 223 207 235 202M246 198C260 193 273 191 283 192"/>
+    </g>
+    <g stroke="#a19480" stroke-width=".62" opacity=".68">
+      <path d="M108 90C110 108 118 121 134 131C146 138 154 143 165 146M118 106C124 119 129 122 139 126M132 123C145 123 151 116 158 111"/>
+      <path d="M196 209C205 190 210 183 224 180C242 176 252 164 255 154M224 180C222 169 226 164 232 158"/>
+      <path d="M61 132C79 127 93 134 104 145C111 151 120 154 129 151"/>
+      <path d="M117 230C115 242 119 254 125 266M120 248C129 251 137 254 146 254"/>
+    </g>
+    <g stroke="#c5c2b5" stroke-width=".5" opacity=".83">
+      <path d="M62 184C82 180 92 188 108 183M126 174C141 164 144 155 155 147M173 141C183 137 195 140 205 143M221 150C230 153 240 150 248 144M262 134L274 120"/>
+      <path d="M102 248C111 235 117 228 130 227M140 228C152 229 161 237 172 241M193 246C210 247 221 241 234 237M160 197C168 205 173 211 185 214"/>
+    </g>
+    <!-- A restrained broad light wash distinguishes the sawn face from the granular margin. -->
+    <path d="M75 113C121 95 168 100 208 108C171 103 130 109 101 118C85 122 70 126 60 140C61 125 67 118 75 113Z" fill="#fffbed" fill-opacity=".3"/>
+    <path d="M72 213C83 204 98 204 109 207M182 116C194 116 205 119 212 122M222 256L242 252" stroke="#e7e1d2" stroke-width="1.1" opacity=".7"/>
+  </g>
+  <!-- Calcite grains and small uneven fractures on the unpolished rind. -->
+  <g fill="#e0d8c5" fill-opacity=".7" stroke="#9e9482" stroke-width=".6">
+    <path d="M280 144L287 139L291 145L286 151L281 150Z"/><path d="M285 159L292 156L295 164L290 168L284 166Z"/>
+    <path d="M287 180L296 177L299 184L294 190L288 187Z"/><path d="M291 199L299 194L303 202L298 209L291 207Z"/>
+    <path d="M286 220L293 214L298 221L296 228L289 227Z"/><path d="M278 238L287 233L291 240L284 248L278 245Z"/>
+    <path d="M266 260L275 255L280 263L273 270L267 268Z"/><path d="M241 268L251 264L258 270L253 278L244 278Z"/>
+    <path d="M219 272L226 268L234 276L229 282L220 280Z"/><path d="M196 277L206 272L211 280L204 286L197 284Z"/>
+    <path d="M175 280L184 276L190 281L184 289L177 288Z"/><path d="M149 279L158 277L165 284L159 290L151 287Z"/>
+    <path d="M126 273L135 271L141 280L133 284L126 280Z"/><path d="M107 266L115 269L119 276L112 278L106 273Z"/>
+    <path d="M106 86L114 83L122 86L119 89L110 90Z"/><path d="M146 83L152 83L159 87L150 88L143 86Z"/>
+  </g>
+  <g stroke="#8f8574" stroke-width=".73" opacity=".8">
+    <path d="M278 132L282 135L280 142M294 155L289 153L286 157M301 172L296 170L290 173M302 212L297 212L292 216M300 233L295 232L291 236M290 254L285 251L279 253M276 278L269 274L264 279M254 283L250 279L243 282M228 287L222 284L214 287M203 290L199 287L191 288M171 291L168 286L163 284M141 289L137 284L130 286M98 269L101 265M88 259L91 264"/>
+    <path d="M285 145L286 150M289 160L290 165M293 181L294 187M296 200L298 205M291 221L293 225M282 239L284 244M270 261L273 265M247 269L250 275M223 273L227 279M200 277L204 282M180 280L183 285M154 281L157 286M130 275L133 280"/>
+  </g>
+  <!-- Short curved hatching is confined to the turned, broken edges. -->
+  <g stroke="#847b6b" stroke-width=".5" opacity=".54">
+    <path d="M280 170Q282 174 286 175M279 174Q282 178 286 179M282 191L287 195M282 195L287 199M282 199L287 204M284 231L287 233M281 234L284 236M274 249L278 251M271 251L275 254M259 262L263 267M256 265L260 270M238 271L241 277M235 272L239 279M214 278L217 283M211 280L214 285M191 282L194 287M188 283L191 288M166 280L171 285M163 281L168 287M142 276L147 281M139 278L145 284M121 273L124 278M118 274L122 280M97 259L101 264M94 262L98 267"/>
+  </g>
+  <path d="M79 108Q100 95 118 94M62 142L58 180M65 231L91 253M127 267L181 259M226 252L258 246" stroke="#f4eedf" stroke-width="1.1" opacity=".74"/>
+  <!-- Two small rough chips preserve the sugary pale material of the broken edge. -->
+  <g stroke="#9a907e" stroke-width=".8">
+    <path d="M68 285L78 279L90 284L94 294L84 301L72 298L64 292Z" fill="#ded6c3" fill-opacity=".82"/>
+    <path d="M68 285L78 289L90 284M78 289L84 301M78 289L72 298M78 289L86 294L94 294" stroke-width=".6"/>
+    <path d="M281 300L291 289L302 294L306 302L296 309L284 307Z" fill="#e5ddc9" fill-opacity=".83"/>
+    <path d="M291 289L293 300L281 300M293 300L302 294M293 300L296 309" stroke-width=".65"/>
+  </g>
+  <path d="M71 289L75 292M83 286L87 288M289 302L292 305M297 296L300 300" stroke="#b1a58f" stroke-width=".5"/>
+</svg>

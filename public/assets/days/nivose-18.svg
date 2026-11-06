@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-18-title nivose-18-desc">
+  <title id="nivose-18-title">Pierre à chaux — Limestone</title>
+  <desc id="nivose-18-desc">A compact broken block of pale cream and warm-grey limestone, its dense fine calcareous groundmass holding a few small curved shell fragments and faint fossil cross-sections. Uneven fractures, subdued edge hatching and a narrow calcite-filled crack describe the natural unpolished specimen; one detached angular chip lies beside it.</desc>
+  <defs>
+    <linearGradient id="nivose-18-top" x1="137" y1="96" x2="197" y2="175" gradientUnits="userSpaceOnUse"><stop stop-color="#ece6d3" stop-opacity=".76"/><stop offset=".53" stop-color="#d8d3c3" stop-opacity=".8"/><stop offset="1" stop-color="#c8c2b3" stop-opacity=".85"/></linearGradient>
+    <linearGradient id="nivose-18-face" x1="128" y1="144" x2="212" y2="276" gradientUnits="userSpaceOnUse"><stop stop-color="#eee9d9" stop-opacity=".87"/><stop offset=".53" stop-color="#ddd7c6" stop-opacity=".88"/><stop offset="1" stop-color="#c6bfad" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="nivose-18-side" x1="252" y1="161" x2="285" y2="240" gradientUnits="userSpaceOnUse"><stop stop-color="#c4bfb1" stop-opacity=".79"/><stop offset="1" stop-color="#a7a18f" stop-opacity=".88"/></linearGradient>
+    <linearGradient id="nivose-18-chip" x1="76" y1="284" x2="96" y2="302" gradientUnits="userSpaceOnUse"><stop stop-color="#e6dfcd" stop-opacity=".86"/><stop offset="1" stop-color="#bcb39e" stop-opacity=".9"/></linearGradient>
+  </defs>
+  <!-- A weathered rear ridge and broad fresh fracture establish the dense block. -->
+  <path d="M69 153L78 140L91 134L99 120L114 117L125 103L141 103L152 95L173 98L185 94L199 101L214 102L224 111L241 114L248 124L263 128L271 141L265 153L250 158L236 155L224 161L207 158L194 167L177 163L163 171L145 168L132 176L117 172L106 177L92 169L79 170L72 162Z" fill="url(#nivose-18-top)" stroke="#8c8371" stroke-width="1.35"/>
+  <path d="M79 170L92 169L106 177L117 172L132 176L145 168L163 171L177 163L194 167L207 158L224 161L236 155L250 158L256 171L253 187L260 199L256 216L260 228L252 240L248 257L233 265L223 274L204 274L192 281L173 277L159 282L143 275L128 275L117 264L100 262L96 251L83 246L84 231L74 222L77 204L71 190L75 181Z" fill="url(#nivose-18-face)" stroke="#89806d" stroke-width="1.5"/>
+  <path d="M250 158L265 153L271 141L281 150L279 164L288 177L284 190L290 204L285 216L289 229L280 240L277 254L262 259L248 257L252 240L260 228L256 216L260 199L253 187L256 171Z" fill="url(#nivose-18-side)" stroke="#847c6a" stroke-width="1.25"/>
+  <!-- Unequal thin washes retain a fine, homogeneous calcareous matrix. -->
+  <path d="M91 186C107 181 122 190 135 185C153 181 161 187 179 180C195 174 211 178 227 168L242 169C231 186 218 196 196 197C178 199 171 190 150 197C128 204 112 195 96 201Z" fill="#f0e9d8" fill-opacity=".32"/>
+  <path d="M87 224C104 226 114 233 133 230C152 227 161 238 179 234C199 230 205 238 223 232C236 229 244 222 255 218L259 228L252 240L248 257L233 265L223 274L204 274L192 281L173 277L159 282L143 275L128 275L117 264L100 262L96 251L83 246L84 231Z" fill="#b8ae98" fill-opacity=".14"/>
+  <path d="M106 129L127 111L141 111L151 105L171 107L181 104L195 110L211 112L221 120L239 123L252 135C229 127 216 134 197 127C177 120 160 131 143 124C128 121 119 131 106 129Z" fill="#f7f0db" fill-opacity=".27"/>
+  <path d="M85 167L93 160L104 164M111 171L126 167L133 169M145 163L160 166L172 157M181 159L192 161L206 153M216 155L227 152L236 150M260 156L265 149" stroke="#f5efdd" stroke-width="1.05" opacity=".9"/>
+  <!-- Small embedded shell sections are broken, flattened and part of the matrix. -->
+  <g stroke="#a69a7f" stroke-width=".8">
+    <path d="M115 203C118 191 131 187 141 194C135 194 127 196 124 201C122 205 122 208 123 212C119 210 116 207 115 203Z" fill="#f0e7d0" fill-opacity=".87"/>
+    <path d="M118 202C120 195 130 191 137 194M119 204C120 200 123 198 127 196M121 207L122 204" stroke="#bdb195" stroke-width=".6"/>
+    <path d="M182 220C190 214 199 215 205 220C203 225 197 230 190 230C184 229 182 225 182 220ZM186 221C190 218 197 219 200 221C197 225 193 227 189 226C187 225 186 224 186 221Z" fill="#ece3cb" fill-opacity=".68" fill-rule="evenodd"/>
+    <path d="M183 222L187 222M186 227L189 225M194 229L194 226M201 225L198 224" stroke-width=".5" opacity=".75"/>
+    <path d="M218 187C223 178 231 175 239 178L235 180C229 179 225 185 224 190Z" fill="#f3ead6" fill-opacity=".84"/>
+    <path d="M222 186C224 181 229 178 234 179" stroke-width=".5"/>
+    <path d="M154 249L162 244L169 246L163 248L157 252Z" fill="#ede3cc" fill-opacity=".8"/>
+    <path d="M102 146C110 139 116 137 121 141C115 141 111 144 108 148Z" fill="#eee5ce" fill-opacity=".72"/>
+    <path d="M199 137L208 132L215 135L207 136L202 140Z" fill="#eee6d3" fill-opacity=".7"/>
+    <path d="M268 206C267 200 270 195 275 194C274 198 272 200 273 205L272 211Z" fill="#ddd4bd" fill-opacity=".75"/>
+  </g>
+  <!-- A narrow pale calcite seam is subordinate to the unpolished rock. -->
+  <path d="M160 173L166 185L162 197L170 208L169 219L177 231L177 240" stroke="#b2a892" stroke-width="2.8" opacity=".37"/>
+  <path d="M159 173L165 185L161 197L169 208L168 219L176 232L176 240" stroke="#f4edde" stroke-width="1.75" opacity=".86"/>
+  <path d="M165 185L174 187L179 194M168 219L159 224L157 231" stroke="#eee7d8" stroke-width=".9" opacity=".8"/>
+  <!-- Short stepped fractures and curved hatching describe hard broken margins. -->
+  <g stroke="#9c927e" stroke-width=".78" opacity=".76">
+    <path d="M78 186L88 182L94 187M79 208L88 213L87 223M86 238L98 239L105 250L115 251M127 268L132 257L145 256M160 276L168 266L178 269M193 274L202 264L213 265M231 260L231 249L240 241M257 196L266 191L275 192M259 224L270 220L279 226M279 161L271 166L267 175"/>
+    <path d="M89 153L99 151L106 155M125 119L133 124L142 122M157 102L164 111L178 114M196 106L194 115L204 120M228 118L226 127L234 134M241 146L247 142L256 145"/>
+  </g>
+  <g stroke="#948974" stroke-width=".55" opacity=".65">
+    <path d="M80 192L88 198M79 197L87 203M82 207L87 210M84 217L91 223M89 232L97 238M93 231L101 238M99 246L106 254M104 244L112 254M111 249L119 259M126 263L130 268M132 261L139 270M137 261L145 273M145 261L151 271M157 271L161 276M171 270L177 274M177 265L184 274M184 264L190 274M204 267L210 270M211 264L216 270M223 259L227 264M232 250L238 255M235 246L242 252M240 242L247 247M246 237L251 242"/>
+    <path d="M262 173L270 179M263 179L273 185M265 184L271 188M270 196L280 202M271 202L281 208M270 212L281 218M266 226L275 233M263 231L272 239M259 240L267 247M258 246L263 251M281 230L285 231"/>
+    <path d="M78 153L85 151M82 158L91 156M94 139L98 143M103 125L107 129M112 120L116 125M129 109L131 114M143 106L146 111M184 100L187 106M216 109L217 114M248 129L249 134M258 135L259 141"/>
+  </g>
+  <!-- Sparse microscopic groundmass markings; no coarse mineral mosaic. -->
+  <g stroke="#a39882" stroke-width=".48" opacity=".61">
+    <path d="M101 190q2-1 4 0M147 191l3 1M188 184q2-1 4 0M207 194l2 1M229 199q2-1 4 0M91 219l2 1M106 222q2-1 4 0M136 214l2 1M147 230q2-1 4 0M111 240l3 0M129 247l2 1M188 250l3-1M208 241q2-1 4 0M225 222l2 1M238 207l2 0M241 227l3-1M151 204l2 0M177 204l3 1M197 206l2-1M101 159l3 0M121 150l3-1M147 141q2-1 4 0M166 134l3 1M185 150l2-1M219 143l2 0M265 156l2 1M275 175l2 1M269 239l2-1M198 257l2 0M178 259l2 1"/>
+    <path d="M94 194l.6 .3M108 208l.5 .2M141 201l.6 .1M154 217l.5 .2M174 187l.7 .1M190 196l.5 .1M213 208l.6 .3M222 237l.5 .1M202 249l.6 .2M181 242l.6 .1M137 238l.6 .2M121 229l.4 .1M231 214l.5 .2M242 183l.5 .2M115 158l.5 .1M131 140l.5 .1M155 119l.6 .1M181 124l.5 .1M214 124l.4 .2" stroke-width=".9"/>
+  </g>
+  <g stroke="#f3eddd" stroke-width=".65" opacity=".77"><path d="M95 180L100 183M103 215L109 215M127 220L134 221M142 245L148 243M187 235L194 236M219 247L225 245M230 194L235 194M185 172L191 173M149 152L156 150M165 144L170 145M114 130L120 128M265 215L269 216"/></g>
+  <!-- A single hard chip shows an angular fracture rather than soft crumbs. -->
+  <path d="M62 287L72 277L85 280L95 277L108 290L103 301L87 307L71 301L64 298Z" fill="url(#nivose-18-chip)" stroke="#8f826c" stroke-width="1.1"/>
+  <path d="M62 287L78 290L87 287L95 277M78 290L82 300L87 307M87 287L108 290M82 300L103 301" stroke="#a2967e" stroke-width=".75"/>
+  <path d="M67 286L73 281L84 284M67 294L73 298M70 291L77 299M91 297L98 295M93 301L99 299" stroke="#b5a98d" stroke-width=".55"/>
+</svg>

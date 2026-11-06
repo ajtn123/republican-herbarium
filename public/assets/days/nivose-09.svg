@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-09-title nivose-09-desc">
+<title id="nivose-09-title">Salpêtre — efflorescence de nitrate de potassium</title>
+<desc id="nivose-09-desc">Fine whitish, elongated prismatic saltpetre crystals grow in unequal sprays from fissures in a small porous earth and stone matrix. An irregular ivory crystalline crust follows the crevices, with slender growth lines, minute broken prisms and a few loose needles beside the specimen.</desc>
+<defs>
+ <linearGradient id="nivose-09-earth" x1="121" y1="157" x2="201" y2="282" gradientUnits="userSpaceOnUse"><stop stop-color="#c8bba3" stop-opacity=".67"/><stop offset=".53" stop-color="#ad9d82" stop-opacity=".76"/><stop offset="1" stop-color="#92836e" stop-opacity=".83"/></linearGradient>
+ <linearGradient id="nivose-09-face" x1="162" y1="222" x2="198" y2="285" gradientUnits="userSpaceOnUse"><stop stop-color="#a79780" stop-opacity=".2"/><stop offset="1" stop-color="#817562" stop-opacity=".57"/></linearGradient>
+ <linearGradient id="nivose-09-crystal" x1="136" y1="93" x2="192" y2="229" gradientUnits="userSpaceOnUse"><stop stop-color="#fffdf5" stop-opacity=".9"/><stop offset=".57" stop-color="#f3f0e4" stop-opacity=".86"/><stop offset="1" stop-color="#ddd8c8" stop-opacity=".92"/></linearGradient>
+ <linearGradient id="nivose-09-crust" x1="134" y1="174" x2="173" y2="247" gradientUnits="userSpaceOnUse"><stop stop-color="#fffdf4" stop-opacity=".95"/><stop offset="1" stop-color="#e6e1d1" stop-opacity=".9"/></linearGradient>
+</defs>
+<!-- The earth is a low, naturally porous clod, with rounded eroded edges. -->
+<path d="M59 223C55 213 62 201 72 199C72 187 81 178 92 179C96 168 110 171 119 172C130 160 141 165 151 165C159 156 170 161 178 158C188 148 199 154 205 160C218 157 225 162 231 171C246 166 258 174 260 184C271 182 278 194 278 204C292 210 297 219 291 229C304 235 303 247 294 253C295 265 282 272 271 271C263 284 248 280 238 283C228 291 214 286 205 287C193 294 184 285 173 286C159 290 151 281 140 282C127 284 116 277 108 273C95 275 86 266 80 262C67 263 61 254 64 245C52 239 51 229 59 223Z" fill="url(#nivose-09-earth)" stroke="#857968" stroke-width="1.3"/>
+<path d="M61 227C80 228 84 239 99 235C113 232 119 245 132 240C148 236 151 252 169 247C183 243 194 256 208 249C222 243 232 252 247 243C263 247 270 232 292 230C304 237 302 247 294 253C295 265 282 272 271 271C263 284 248 280 238 283C228 291 214 286 205 287C193 294 184 285 173 286C159 290 151 281 140 282C127 284 116 277 108 273C95 275 86 266 80 262C67 263 61 254 64 245C54 241 54 234 61 227Z" fill="url(#nivose-09-face)"/>
+<!-- Recessed pores have broken lips and softly shaded interiors. -->
+<g fill="#776d5c" fill-opacity=".33" stroke="#8c7e68" stroke-width=".75">
+<path d="M76 208C79 202 86 202 89 206C87 212 79 214 76 208Z"/>
+<path d="M131 185C133 180 141 179 144 183C144 188 135 190 131 185Z"/>
+<path d="M203 179C205 173 214 175 215 180C212 184 204 184 203 179Z"/>
+<path d="M250 193C252 189 259 190 261 194C259 199 253 199 250 193Z"/>
+<path d="M269 223C270 216 278 216 280 220C278 224 274 227 269 223Z"/>
+<path d="M84 245C87 239 94 239 96 244C94 248 88 249 84 245Z"/>
+<path d="M119 258C121 253 128 252 130 257C129 262 122 262 119 258Z"/>
+<path d="M179 267C181 261 189 261 193 266C190 271 183 272 179 267Z"/>
+<path d="M234 265C236 260 243 259 246 263C244 268 238 269 234 265Z"/>
+</g>
+<g stroke="#d8ccb6" stroke-width=".7" opacity=".8"><path d="M76 212Q82 216 89 210M131 189Q139 192 144 187M203 183Q210 187 216 181M250 198Q257 202 262 196M269 226Q276 230 281 222M85 248Q91 252 96 247M120 262Q126 265 131 259M179 271Q187 275 194 268M235 269Q242 272 247 266"/></g>
+<!-- Narrow shaded clefts branch through the friable surface. -->
+<g stroke="#7e705c" stroke-width="1" opacity=".8"><path d="M86 220C96 214 104 216 112 208L120 194M111 209L128 211L138 217M134 238L144 226L158 224L169 210L175 187M144 226L141 215M169 210L189 205L198 194M195 235L210 226L216 212L232 206L242 188M216 212L207 201M210 226L228 231L240 226M256 244L264 239L275 242M98 253L103 263L115 269M158 260L163 272L174 278M218 262L217 275L226 282"/></g>
+<g stroke="#a08f74" stroke-width=".65" opacity=".8"><path d="M67 221Q72 216 77 218M91 188L98 184L105 185M118 175L125 177M147 170L153 173M184 164L191 162M220 177L228 182M270 205L266 209M280 251L275 258L267 260M100 231Q107 228 112 232M145 253L149 249L154 252M196 254L201 257M251 274L255 270M74 235L77 240M87 260L94 264"/></g>
+<g stroke="#7c705d" stroke-width=".52" opacity=".63"><path d="M62 224L66 220M64 228L71 221M68 230L74 224M72 231L77 228M78 251L81 256M83 253L88 260M89 254L95 261M97 266L101 270M106 244L111 247M110 241L116 247M115 242L121 249M128 267L133 274M132 266L139 276M137 265L145 275M143 268L149 278M155 278L160 281M164 250L169 255M169 252L174 258M174 252L180 259M184 278L189 285M191 275L195 283M197 278L202 285M208 250L214 256M215 248L219 254M222 246L226 252M229 277L233 282M239 275L243 280M257 251L261 257M261 249L266 255M277 263L283 257M283 261L288 255M286 237L293 234M286 243L295 240M281 230L286 227M67 208L71 204M70 211L74 207M97 178L101 175M143 175L146 179M220 170L224 174M255 181L257 185"/></g>
+<!-- The white crust follows the seams rather than covering the host uniformly. -->
+<g fill="url(#nivose-09-crust)" stroke="#aaa290" stroke-width=".75">
+<path d="M83 213L88 207L93 209L95 202L100 203L100 194L105 195L107 186L112 190L118 186L120 194L125 192L127 200L132 200L131 207L139 211L135 217L128 214L125 219L119 216L113 221L108 217L101 221L96 217L90 220L90 215Z"/>
+<path d="M150 195L153 188L158 188L160 181L166 184L166 174L173 177L176 166L181 169L185 161L190 166L195 164L198 172L204 171L205 180L200 185L202 191L195 193L194 201L187 200L182 207L176 204L171 211L165 206L159 208L158 201Z"/>
+<path d="M217 217L221 210L227 212L231 203L236 205L237 195L243 199L247 189L252 195L257 193L260 201L266 201L264 208L269 212L263 217L265 222L256 224L252 230L246 226L241 231L236 226L228 229L226 223L220 224Z"/>
+<path d="M128 232L134 227L139 229L144 221L148 223L152 218L157 223L163 220L166 225L174 226L172 232L177 236L171 240L170 247L164 246L159 251L154 247L147 250L143 245L135 247L136 240L130 239Z"/>
+<path d="M190 239L198 235L200 229L205 231L210 223L216 227L222 224L226 231L231 231L230 237L235 241L231 247L224 245L220 250L214 247L207 250L204 245L198 247L197 242Z"/>
+</g>
+
+<!-- Sparse incrustation spreads along damp fissures between the larger sprays. -->
+<g fill="#f1eee2" fill-opacity=".8" stroke="#aca491" stroke-width=".55">
+<path d="M127 210Q131 207 135 211L139 209L142 213L147 211L149 215L156 214L159 209L163 210L168 205L171 208L166 213L164 219L158 217L154 221L148 219L142 221L139 218L134 219L132 215L128 215Z"/>
+<path d="M193 204L198 200L201 202L204 198L209 200L212 196L215 198L218 193L221 196L217 202L212 203L209 208L204 207L202 211L197 208L193 210Z"/>
+<path d="M225 234L230 230L234 231L238 226L242 229L247 227L250 231L246 235L241 234L237 238L233 236L229 239Z"/>
+</g>
+<g stroke="#b6af9c" stroke-width=".45"><path d="M133 212L135 215M139 214L141 217M145 215L148 217M155 216L158 214M161 215L164 211M197 205L200 203M204 205L207 202M212 200L215 198M232 234L235 233M239 233L242 231M244 232L247 231"/></g>
+<!-- Fine sprays on the left fissure. -->
+<path d="M110.31 206.08L76.41 157.66L74.16 156.89L73.52 159.10L107.69 207.92Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M109.34 206.76L75.05 157.94L73.52 159.10L107.69 207.92Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M109.34 206.76L75.05 157.94L76.41 157.66M75.05 157.94L73.52 159.10" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M102.23 198.33L80.88 167.83" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M109.89 203.21L82.84 138.48L80.23 136.91L78.82 139.49L106.11 204.79Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M108.49 203.79L81.06 138.47L78.82 139.49L106.11 204.79Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M108.49 203.79L81.06 138.47L82.84 138.48M81.06 138.47L78.82 139.49" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M102.28 192.22L85.20 151.35" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M113.16 201.57L97.67 123.16L95.26 120.95L93.23 123.37L108.84 202.43Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M111.56 201.89L95.80 122.77L93.23 123.37L108.84 202.43Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M111.56 201.89L95.80 122.77L97.67 123.16M95.80 122.77L93.23 123.37" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M107.34 187.57L97.58 138.16" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M114.10 200.88L109.24 115.40L107.25 112.99L105.01 115.01L109.90 201.12Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M112.55 200.97L107.52 114.78L105.01 115.01L109.90 201.12Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M112.55 200.97L107.52 114.78L109.24 115.40M107.52 114.78L105.01 115.01" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M110.35 185.20L107.30 131.52" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M117.68 201.26L127.36 139.28L126.20 137.03L124.08 138.25L114.32 200.74Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M116.44 201.07L126.11 138.50L124.08 138.25L114.32 200.74Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M116.44 201.07L126.11 138.50L127.36 139.28M126.11 138.50L124.08 138.25" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M117.20 189.39L123.30 150.35" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M117.51 206.67L140.70 154.48L140.18 152.08L137.89 152.69L114.49 205.33Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M116.39 206.17L139.73 153.43L137.89 152.69L114.49 205.33Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M116.39 206.17L139.73 153.43L140.70 154.48M139.73 153.43L137.89 152.69" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M119.78 196.04L134.42 163.10" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M106.96 209.85L72.34 181.00L70.12 180.86L70.08 183.02L105.04 212.15Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M106.25 210.70L71.18 181.60L70.08 183.02L105.04 212.15Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M106.25 210.70L71.18 181.60L72.34 181.00M71.18 181.60L70.08 183.02" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M99.17 206.01L77.21 187.71" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M114.60 206.42L95.29 153.34L93.19 151.93L91.93 154.02L111.40 207.58Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M113.42 206.85L93.82 153.26L91.93 154.02L111.40 207.58Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M113.42 206.85L93.82 153.26L95.29 153.34M93.82 153.26L91.93 154.02" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M108.82 197.31L96.62 163.76" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M118.20 208.11L121.06 151.75L119.26 149.01L116.70 150.87L113.80 207.89Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M116.57 208.03L119.34 150.91L116.70 150.87L113.80 207.89Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M116.57 208.03L119.34 150.91L121.06 151.75M119.34 150.91L116.70 150.87" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M115.75 197.34L117.58 161.35" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M122.50 211.90L142.42 178.70L142.18 176.11L139.69 176.45L119.50 210.10Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M121.39 211.23L141.53 177.47L139.69 176.45L119.50 210.10Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M121.39 211.23L141.53 177.47L142.42 178.70M141.53 177.47L139.69 176.45" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M124.24 204.38L137.05 183.03" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M106.70 210.15L89.72 176.19L87.20 174.90L86.07 177.38L103.30 211.85Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M105.44 210.78L88.07 176.29L86.07 177.38L103.30 211.85Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M105.44 210.78L88.07 176.29L89.72 176.19M88.07 176.29L86.07 177.38" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M101.15 204.83L90.17 182.87" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M112.99 212.83L109.20 169.22L107.24 166.98L105.16 168.97L109.01 213.17Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M111.52 212.95L107.55 168.68L105.16 168.97L109.01 213.17Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M111.52 212.95L107.55 168.68L109.20 169.22M107.55 168.68L105.16 168.97" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M109.56 204.78L107.12 176.72" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M123.36 211.35L131.94 177.98L131.16 176.04L129.33 176.87L120.64 210.65Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M122.35 211.09L130.97 177.24L129.33 176.87L120.64 210.65Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M122.35 211.09L130.97 177.24L131.94 177.98M130.97 177.24L129.33 176.87" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M123.13 204.57L128.62 183.22" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<!-- A taller spray rises from the recessed central seam. -->
+<path d="M178.38 193.18L141.36 130.83L139.17 129.90L138.36 132.06L175.62 194.82Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M177.36 193.79L139.98 131.02L138.36 132.06L175.62 194.82Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M177.36 193.79L139.98 131.02L141.36 130.83M139.98 131.02L138.36 132.06" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M169.66 182.77L146.48 143.73" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M183.14 189.30L155.98 106.86L153.26 104.92L151.50 107.63L178.86 190.70Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M181.56 189.82L154.03 106.70L151.50 107.63L178.86 190.70Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M181.56 189.82L154.03 106.70L155.98 106.86M154.03 106.70L151.50 107.63" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M175.19 174.95L158.11 123.10" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M185.19 187.82L176.41 83.45L174.26 80.98L171.97 83.16L180.81 188.18Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M183.57 187.95L174.60 82.85L171.97 83.16L180.81 188.18Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M183.57 187.95L174.60 82.85L176.41 83.45M174.60 82.85L171.97 83.16" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M180.59 168.81L175.10 103.54" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M189.10 188.07L192.02 96.59L190.25 94.01L187.84 95.82L184.90 187.93Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M187.55 188.02L190.36 95.82L187.84 95.82L184.90 187.93Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M187.55 188.02L190.36 95.82L192.02 96.59M190.36 95.82L187.84 95.82" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M186.78 171.06L188.61 113.72" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M190.76 188.40L206.28 119.50L205.21 117.05L202.89 118.18L187.24 187.60Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M189.46 188.10L205.01 118.59L202.89 118.18L187.24 187.60Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M189.46 188.10L205.01 118.59L206.28 119.50M205.01 118.59L202.89 118.18" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M191.25 175.08L201.01 131.77" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M192.58 190.96L222.43 141.86L222.19 139.12L219.55 139.46L189.42 189.04Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M191.41 190.25L221.49 140.55L219.55 139.46L189.42 189.04Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M191.41 190.25L221.49 140.55L222.43 141.86M221.49 140.55L219.55 139.46" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M196.01 180.47L214.92 149.36" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M176.51 198.23L153.44 153.04L151.18 151.91L150.18 154.14L173.49 199.77Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M175.39 198.80L151.97 153.15L150.18 154.14L173.49 199.77Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M175.39 198.80L151.97 153.15L153.44 153.04M151.97 153.15L150.18 154.14" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M170.13 190.82L155.49 162.15" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M183.00 198.56L167.53 127.96L165.24 125.95L163.39 128.24L179.00 199.44Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M181.52 198.89L165.78 127.63L163.39 128.24L179.00 199.44Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M181.52 198.89L165.78 127.63L167.53 127.96M165.78 127.63L163.39 128.24" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M177.40 186.02L167.64 141.49" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M189.40 196.85L184.58 121.72L182.29 118.98L179.74 121.31L184.60 197.15Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M187.62 196.96L182.61 121.03L179.74 121.31L184.60 197.15Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M187.62 196.96L182.61 121.03L184.58 121.72M182.61 121.03L179.74 121.31" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M185.24 183.02L182.19 135.44" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M193.77 195.52L208.15 146.65L207.21 144.06L204.76 145.08L190.23 194.48Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M192.46 195.14L206.91 145.63L204.76 145.08L190.23 194.48Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M192.46 195.14L206.91 145.63L208.15 146.65M206.91 145.63L204.76 145.08" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M194.06 185.63L203.21 154.52" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M196.19 194.07L221.90 165.50L222.14 163.13L219.85 163.00L193.81 191.93Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M195.31 193.28L221.32 164.24L219.85 163.00L193.81 191.93Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M195.31 193.28L221.32 164.24L221.90 165.50M221.32 164.24L219.85 163.00" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M199.43 187.21L215.90 168.91" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M175.30 196.25L161.20 171.81L159.16 170.91L158.38 172.92L172.70 197.75Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M174.34 196.81L159.90 171.97L158.38 172.92L172.70 197.75Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M174.34 196.81L159.90 171.97L161.20 171.81M159.90 171.97L158.38 172.92" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M185.03 201.69L178.40 158.12L176.24 155.96L174.25 158.13L180.97 202.31Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M183.53 201.92L176.67 157.68L174.25 158.13L180.97 202.31Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M183.53 201.92L176.67 157.68L178.40 158.12M176.67 157.68L174.25 158.13" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M181.01 193.83L176.74 165.77" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M194.53 199.46L202.98 171.30L202.18 169.06L200.05 169.92L191.47 198.54Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M193.40 199.12L201.91 170.41L200.05 169.92L191.47 198.54Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M193.40 199.12L201.91 170.41L202.98 171.30M201.91 170.41L200.05 169.92" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<!-- Lower right needles emerge obliquely and do not form a second crown. -->
+<path d="M247.75 219.00L247.75 163.10L246.21 161.00L244.25 162.57L244.25 219.00Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M246.46 219.00L246.35 162.50L244.25 162.57L244.25 219.00Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M246.46 219.00L246.35 162.50L247.75 163.10M246.35 162.50L244.25 162.57" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M245.37 208.56L245.37 173.18" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M250.03 218.54L267.39 152.97L266.24 150.06L263.49 151.29L245.97 217.46Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M248.53 218.14L265.94 151.85L263.49 151.29L245.97 217.46Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M248.53 218.14L265.94 151.85L267.39 152.97M265.94 151.85L263.49 151.29" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M250.51 205.57L261.49 164.09" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M252.69 220.98L283.51 168.00L283.20 165.12L280.43 165.54L249.31 219.02Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M251.44 220.25L282.49 166.65L280.43 165.54L249.31 219.02Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M251.44 220.25L282.49 166.65L283.51 168.00M282.49 166.65L280.43 165.54" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M256.15 209.75L275.67 176.20" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M255.95 222.23L294.48 192.36L295.11 190.15L292.95 189.63L254.05 219.77Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M255.25 221.32L294.14 191.06L292.95 189.63L254.05 219.77Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M255.25 221.32L294.14 191.06L294.48 192.36M294.14 191.06L292.95 189.63" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M261.86 214.98L286.26 196.07" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M242.51 219.47L228.14 178.29L226.18 176.94L224.96 178.89L239.49 220.53Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M241.39 219.86L226.76 178.19L224.96 178.89L239.49 220.53Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M241.39 219.86L226.76 178.19L228.14 178.29M226.76 178.19L224.96 178.89" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M237.76 212.45L228.61 186.22" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M246.79 225.21L251.54 184.35L250.21 182.02L248.02 183.40L243.21 224.79Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M245.46 225.05L250.18 183.58L248.02 183.40L243.21 224.79Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M245.46 225.05L250.18 183.58L251.54 184.35M250.18 183.58L248.02 183.40" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M245.26 217.19L248.31 190.96" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M252.42 225.93L274.30 192.64L274.17 190.11L271.74 190.35L249.58 224.07Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M251.37 225.24L273.48 191.41L271.74 190.35L249.58 224.07Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M251.37 225.24L273.48 191.41L274.30 192.64M273.48 191.41L271.74 190.35" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M254.63 218.36L268.66 197.01" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M241.58 221.72L236.91 195.61L235.19 193.97L233.68 195.70L238.42 222.28Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M240.41 221.93L235.56 195.30L233.68 195.70L238.42 222.28Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M240.41 221.93L235.56 195.30L236.91 195.61M235.56 195.30L233.68 195.70" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M256.61 223.26L282.09 210.99L283.07 209.15L281.26 208.29L255.39 220.74Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M256.16 222.33L282.04 209.77L281.26 208.29L255.39 220.74Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M256.16 222.33L282.04 209.77L282.09 210.99M282.04 209.77L281.26 208.29" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<!-- Short surface prisms and fractured cream crust. -->
+<path d="M145.50 238.32L136.32 218.12L134.18 216.92L133.11 219.03L142.50 239.68Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M144.39 238.82L134.89 218.16L133.11 219.03L142.50 239.68Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M144.39 238.82L134.89 218.16L136.32 218.12M134.89 218.16L133.11 219.03" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M152.75 240.90L150.87 208.99L149.21 206.99L147.35 208.68L149.25 241.10Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M151.45 240.97L149.44 208.48L147.35 208.68L149.25 241.10Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M151.45 240.97L149.44 208.48L150.87 208.99M149.44 208.48L147.35 208.68" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M150.01 234.92L148.79 214.18" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M157.53 242.61L168.80 214.45L168.18 212.07L165.92 212.77L154.47 241.39Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M156.40 242.16L167.78 213.44L165.92 212.77L154.47 241.39Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M156.40 242.16L167.78 213.44L168.80 214.45M167.78 213.44L165.92 212.77" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M157.61 236.38L164.93 218.08" stroke="#fffdf7" stroke-width=".65" opacity=".85"/>
+<path d="M162.89 240.08L178.59 227.15L179.11 225.13L177.14 224.72L161.11 237.92Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M162.23 239.28L178.25 225.98L177.14 224.72L161.11 237.92Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M162.23 239.28L178.25 225.98L178.59 227.15M178.25 225.98L177.14 224.72" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M139.99 241.01L127.18 228.20L125.12 227.88L124.90 229.88L138.01 242.99Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M139.26 241.74L126.05 228.65L124.90 229.88L138.01 242.99Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M139.26 241.74L126.05 228.65L127.18 228.20M126.05 228.65L124.90 229.88" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M208.50 239.59L202.98 219.39L201.18 217.95L199.87 219.75L205.50 240.41Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M207.39 239.89L201.65 219.20L199.87 219.75L205.50 240.41Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M207.39 239.89L201.65 219.20L202.98 219.39M201.65 219.20L199.87 219.75" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M215.56 241.37L221.11 218.24L220.19 216.04L218.11 217.03L212.44 240.63Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M214.40 241.10L219.99 217.41L218.11 217.03L212.44 240.63Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M214.40 241.10L219.99 217.41L221.11 218.24M219.99 217.41L218.11 217.03" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M220.92 241.99L234.74 229.09L235.11 227.12L233.19 226.84L219.08 240.01Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M220.24 241.26L234.34 227.99L233.19 226.84L219.08 240.01Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M220.24 241.26L234.34 227.99L234.74 229.09M234.34 227.99L233.19 226.84" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+
+<!-- Broken crystal edges and delicate fibrous growth within the crust. -->
+<g stroke="#a7a08f" stroke-width=".52" opacity=".9"><path d="M89 214L94 212L98 217M99 212L103 207M116 214L120 209L125 212M125 204L128 206M132 211L134 214M160 196L165 192M165 201L169 197L171 201M177 204L180 198M193 185L197 181M194 195L198 194M232 220L235 215M238 225L241 222M253 225L256 220M259 212L263 211M139 238L143 235M145 245L150 241M159 246L162 242M167 235L170 232M201 240L205 237M209 246L211 241M224 242L228 239"/></g>
+<g stroke="#fffdf3" stroke-width=".72" opacity=".9"><path d="M91 211L95 209M99 217L103 216M124 214L127 211M155 196L158 193M167 206L171 203M188 200L191 196M220 219L224 216M231 225L235 224M248 228L251 225M132 237L136 235M147 247L151 245M165 243L168 240M196 239L200 237M217 247L220 245M226 244L229 242"/></g>
+<!-- Loose, small pale prisms show the same narrow habit beside the host. -->
+
+<path d="M79.74 289.70L100.70 280.58L102.09 278.20L99.74 276.97L78.26 286.30Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M79.19 288.44L100.69 278.97L99.74 276.97L78.26 286.30Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M79.19 288.44L100.69 278.97L100.70 280.58M100.69 278.97L99.74 276.97" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M84.53 299.46L107.77 291.09L109.06 289.18L107.16 288.01L83.47 296.54Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M84.14 298.38L107.85 289.74L107.16 288.01L83.47 296.54Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M84.14 298.38L107.85 289.74L107.77 291.09M107.85 289.74L107.16 288.01" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M261.12 301.34L277.51 287.69L278.13 285.16L275.67 284.66L258.88 298.66Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M260.29 300.35L277.07 286.23L275.67 284.66L258.88 298.66Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M260.29 300.35L277.07 286.23L277.51 287.69M277.07 286.23L275.67 284.66" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M270.34 304.56L291.46 299.97L293.04 298.19L291.25 296.74L269.66 301.44Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M270.09 303.41L291.72 298.60L291.25 296.74L269.66 301.44Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M270.09 303.41L291.72 298.60L291.46 299.97M291.72 298.60L291.25 296.74" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M284.86 288.11L292.53 282.14L293.10 280.13L291.15 279.67L283.14 285.89Z" fill="url(#nivose-09-crystal)" stroke="#9b9586" stroke-width=".7"/>
+<path d="M284.22 287.29L292.22 280.96L291.15 279.67L283.14 285.89Z" fill="#bcb8ab" fill-opacity="0.19"/>
+<path d="M284.22 287.29L292.22 280.96L292.53 282.14M292.22 280.96L291.15 279.67" stroke="#aaa596" stroke-width=".43" opacity=".8"/>
+<path d="M119 292L123 289L127 292L124 295Z" fill="#a18f72" fill-opacity=".62" stroke="#938167" stroke-width=".65"/>
+<path d="M66 278L71 276L74 280L70 282Z" fill="#b2a083" fill-opacity=".7" stroke="#99866a" stroke-width=".6"/>
+</svg>

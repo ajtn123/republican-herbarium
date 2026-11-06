@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-29-title nivose-29-desc">
+  <title id="nivose-29-title">Mercure — mercury</title>
+  <desc id="nivose-29-desc">Opaque silver liquid mercury rests as a broad, rounded pool in a very shallow plain porcelain dish. Its smooth convex meniscus carries warm cream reflections and subdued grey-green shading, with fine curved engraving along the rolled edge. Three separate, nearly spherical beads on the exposed porcelain show the metal's strong surface tension.</desc>
+  <defs>
+    <linearGradient id="nivose-29-porcelain" x1="115" y1="119" x2="207" y2="266" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eee8d9" stop-opacity=".83"/>
+      <stop offset=".58" stop-color="#ded9ca" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#c3c3b5" stop-opacity=".88"/>
+    </linearGradient>
+    <linearGradient id="nivose-29-lip" x1="176" y1="205" x2="179" y2="269" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e8e3d5" stop-opacity=".9"/>
+      <stop offset=".71" stop-color="#d4d1c2" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#b9baab" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="nivose-29-silver" x1="148" y1="127" x2="187" y2="242" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#aab4ac"/>
+      <stop offset=".24" stop-color="#c8cdc1"/>
+      <stop offset=".48" stop-color="#d9dbce"/>
+      <stop offset=".73" stop-color="#b8c2b9"/>
+      <stop offset=".91" stop-color="#8d9e95"/>
+      <stop offset="1" stop-color="#687c73"/>
+    </linearGradient>
+    <linearGradient id="nivose-29-roll" x1="172" y1="207" x2="174" y2="241" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9cafa4" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="#859c8e" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#586f64" stop-opacity=".85"/>
+    </linearGradient>
+    <radialGradient id="nivose-29-bead" cx=".3" cy=".24" r=".86">
+      <stop stop-color="#eee9d9"/>
+      <stop offset=".29" stop-color="#d1d7ca"/>
+      <stop offset=".62" stop-color="#a5b4aa"/>
+      <stop offset=".87" stop-color="#71877a"/>
+      <stop offset="1" stop-color="#607367"/>
+    </radialGradient>
+    <clipPath id="nivose-29-pool-clip">
+      <path d="M70 172C76 152 102 137 135 131C167 124 201 128 224 138C246 148 259 163 262 181C267 198 254 215 232 226C211 237 180 242 149 239C118 238 92 227 79 212C67 199 64 185 70 172Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Only the low wall and narrow lip of an undecorated porcelain saucer. -->
+  <path d="M44 186C46 225 100 261 178 268C252 272 307 240 315 201L315 186C315 226 255 256 181 257C108 259 47 226 44 186Z" fill="url(#nivose-29-lip)" stroke="#9a9b8a" stroke-width="1.15"/>
+  <path d="M315 186C315 226 254 258 180 258C106 258 44 226 44 186C44 146 105 114 180 114C255 114 315 146 315 186Z" fill="url(#nivose-29-porcelain)" stroke="#969888" stroke-width="1.35"/>
+  <path d="M305 185C305 220 249 249 180 249C111 249 54 220 54 185C54 151 111 123 180 123C249 123 305 151 305 185Z" fill="#ebe7d8" fill-opacity=".69" stroke="#b1b2a1" stroke-width=".78"/>
+  <path d="M52 169C66 141 117 120 179 119C238 118 291 140 306 168" stroke="#f1ecdd" stroke-width="1.2" opacity=".9"/>
+  <path d="M58 219C81 244 126 261 179 263C230 265 279 249 301 225" stroke="#a7aa99" stroke-width=".72" opacity=".78"/>
+  <path d="M67 227C94 249 133 260 171 262M235 257C257 251 276 242 287 233" stroke="#eeeadb" stroke-width=".8" opacity=".72"/>
+  <g stroke="#a8ac9a" stroke-width=".52" opacity=".62">
+    <path d="M51 205Q52 211 56 216M56 209Q58 215 62 220M64 217Q67 222 72 226M74 230Q79 234 85 237M85 237Q91 241 97 243M271 246Q278 243 283 239M285 237Q291 233 295 228M299 223Q303 218 305 212M306 209Q309 204 309 199"/>
+  </g>
+
+  <!-- A contiguous, opaque pool: the raised edge has no facets or rock texture. -->
+  <path d="M70 172C76 152 102 137 135 131C167 124 201 128 224 138C246 148 259 163 262 181C267 198 254 215 232 226C211 237 180 242 149 239C118 238 92 227 79 212C67 199 64 185 70 172Z" fill="url(#nivose-29-silver)" stroke="#69776d" stroke-width="1.4"/>
+  <g clip-path="url(#nivose-29-pool-clip)">
+    <path d="M68 184C70 210 111 232 151 234C194 238 231 225 252 207C259 201 262 195 265 187L266 218L220 246L126 249L75 224Z" fill="url(#nivose-29-roll)"/>
+    <!-- A restrained window of reflected warm light bends over the upper dome. -->
+    <path d="M85 169C96 151 120 140 146 137C167 134 185 135 200 140C181 139 162 141 146 146C122 153 106 166 98 183C94 190 87 191 84 185C81 180 82 174 85 169Z" fill="#eee9d9" fill-opacity=".86"/>
+    <path d="M99 164C110 153 130 145 149 142C161 140 169 140 177 141C155 144 134 151 120 160C110 167 104 176 100 183" stroke="#f1ecdf" stroke-width="1.4" opacity=".79"/>
+    <path d="M121 190C142 178 165 175 187 179C208 182 221 183 235 177C231 188 215 195 197 194C178 194 167 190 152 190C142 190 132 192 123 196C119 197 117 194 121 190Z" fill="#e0e2d4" fill-opacity=".56"/>
+    <path d="M220 144C240 154 252 170 252 185C252 200 241 212 225 220C245 217 260 204 263 191C266 173 249 152 229 143Z" fill="#8d9e95" fill-opacity=".39"/>
+    <path d="M80 192C84 211 117 228 149 231C185 236 221 226 239 214" stroke="#dde0d0" stroke-width="1.1" opacity=".78"/>
+    <path d="M95 213C111 224 134 232 155 233C186 235 214 229 233 219" stroke="#5f7568" stroke-width=".73" opacity=".78"/>
+    <path d="M91 155C110 141 136 134 162 133M181 132C196 133 212 138 220 143M234 152C242 159 248 168 250 176" stroke="#7e9084" stroke-width=".62" opacity=".66"/>
+    <g stroke="#697f71" stroke-width=".52" opacity=".64">
+      <path d="M73 190Q75 200 83 208M76 191Q79 201 87 209M81 199Q86 208 95 215M86 204Q93 213 101 216M95 213Q104 220 114 223M103 218Q113 225 123 226M114 223Q125 229 135 230M127 228Q138 232 147 233M140 232Q151 235 162 235M158 235Q170 236 181 235M177 236Q188 235 197 233M194 234Q205 232 213 229M207 230Q218 226 225 222M220 225Q230 221 236 215M232 219Q242 213 246 206M241 213Q249 206 253 198M248 205Q254 198 256 191"/>
+    </g>
+    <g stroke="#71877a" stroke-width=".46" opacity=".45">
+      <path d="M114 142Q125 137 137 136M121 145Q133 140 145 139M175 135Q188 135 199 138M184 138Q194 139 203 142M236 155Q245 165 246 174M240 166Q244 173 244 181"/>
+    </g>
+  </g>
+  <path d="M70 179C67 191 72 204 82 214M146 239C178 242 210 236 231 226C251 217 265 200 262 182" stroke="#5f7467" stroke-width=".8" opacity=".86"/>
+
+  <!-- Separate rounded drops rest on the exposed inner dish. -->
+  <path d="M271 179C276 182 287 182 291 177" stroke="#a6aa99" stroke-width="1.05" opacity=".68"/>
+  <path d="M269 167C269 159 275 153 282 153C290 153 295 159 295 167C295 175 289 181 282 181C275 181 269 175 269 167Z" fill="url(#nivose-29-bead)" stroke="#758273" stroke-width="1.05"/>
+  <path d="M273 164C274 159 278 157 282 157C284 157 286 158 287 159C280 158 277 161 275 166" stroke="#f0eadb" stroke-width="1.7" opacity=".86"/>
+  <path d="M272 171C275 177 283 179 289 174M274 174Q278 178 282 178M277 176Q281 179 285 176" stroke="#6c8171" stroke-width=".55" opacity=".78"/>
+  <path d="M274 216C277 218 286 218 289 215" stroke="#a3aa98" stroke-width=".8" opacity=".64"/>
+  <path d="M273 208C273 202 277 198 283 198C288 198 292 203 291 209C291 215 287 218 282 218C277 218 273 214 273 208Z" fill="url(#nivose-29-bead)" stroke="#768574" stroke-width=".95"/>
+  <path d="M276 206C277 203 280 201 283 202M276 211Q278 215 283 215M281 216L285 215" stroke="#ecE8d8" stroke-width=".85"/>
+  <path d="M286 213Q289 210 289 207M278 214Q281 217 286 214" stroke="#697e6d" stroke-width=".48"/>
+  <path d="M255 239C255 235 258 232 261 232C265 232 267 235 267 239C267 243 265 245 261 245C258 245 255 242 255 239Z" fill="url(#nivose-29-bead)" stroke="#7d8977" stroke-width=".8"/>
+  <path d="M257 238Q258 234 262 235" stroke="#f0eadb" stroke-width="1"/>
+  <path d="M257 241Q260 244 264 241" stroke="#6e816e" stroke-width=".48"/>
+</svg>

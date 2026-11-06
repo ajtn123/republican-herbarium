@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-13-title nivose-13-desc">
+  <title id="nivose-13-title">Ardoise — 板岩</title>
+  <desc id="nivose-13-desc">A dark muted blue-grey slate hand specimen, split into close, flat cleavage plates. Its irregular chipped outline encloses broad fine-grained surfaces with sparse silky foliation; straight parallel cleavage seams and shallow stepped splittings show along the thin edges. A detached paper-thin flake lies below.</desc>
+  <defs>
+    <linearGradient id="nivose-13-surface" x1="104" y1="103" x2="224" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#8a9497" stop-opacity=".84"/><stop offset=".42" stop-color="#687882" stop-opacity=".88"/><stop offset="1" stop-color="#53636e" stop-opacity=".94"/></linearGradient>
+    <linearGradient id="nivose-13-edge" x1="114" y1="191" x2="157" y2="249" gradientUnits="userSpaceOnUse"><stop stop-color="#59636b" stop-opacity=".92"/><stop offset=".48" stop-color="#394b58" stop-opacity=".95"/><stop offset="1" stop-color="#67757c" stop-opacity=".93"/></linearGradient>
+    <linearGradient id="nivose-13-cleft" x1="151" y1="117" x2="219" y2="199" gradientUnits="userSpaceOnUse"><stop stop-color="#8b979d" stop-opacity=".66"/><stop offset=".68" stop-color="#62747e" stop-opacity=".82"/><stop offset="1" stop-color="#516470" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="nivose-13-flake" x1="238" y1="272" x2="278" y2="298" gradientUnits="userSpaceOnUse"><stop stop-color="#8b979b" stop-opacity=".83"/><stop offset=".58" stop-color="#6d7c84" stop-opacity=".88"/><stop offset="1" stop-color="#526772" stop-opacity=".93"/></linearGradient>
+  </defs>
+  <!-- The lowermost split has only a narrow visible edge. -->
+  <path d="M57 176L71 155L88 146L102 121L126 109L149 88L174 86L190 94L215 95L239 111L259 122L270 143L286 153L280 168L290 178L275 197L261 222L237 235L224 246L195 250L181 256L155 247L135 247L115 233L95 225L81 209L65 204L65 192L57 186Z" fill="url(#nivose-13-edge)" stroke="#505a60" stroke-width="1.45"/>
+  <path d="M58 177L79 187L93 188L108 203L134 214L151 226L173 226L192 234L210 228L232 228L255 213L273 192L288 178L280 192L262 221L239 232L224 244L195 248L181 253L156 244L135 244L115 230L96 222L82 206L66 202L66 191L58 185Z" fill="#3c4d59" fill-opacity=".53"/>
+  <!-- Broad matte upper face, with angular bites rather than a dressed rectangular edge. -->
+  <path d="M59 174L73 153L90 143L103 118L126 106L149 84L174 82L191 90L214 91L240 108L258 119L270 140L284 150L277 165L286 175L272 191L256 211L233 225L210 226L192 232L173 224L152 224L134 212L110 202L94 186L79 185Z" fill="url(#nivose-13-surface)" stroke="#536069" stroke-width="1.25"/>
+  <path d="M63 174L79 181L96 182L113 199L137 208L155 220L175 220L192 228L211 222L232 221L254 208L268 190L281 175" stroke="#a6afb0" stroke-width=".75" opacity=".69"/>
+  <!-- A compact plate lifts away on a small natural cleavage step. -->
+  <path d="M88 152L104 131L125 121L137 105L158 97L177 98L188 105L209 104L227 117L244 125L255 142L266 149L258 165L243 179L223 194L202 198L188 204L164 196L150 196L130 181L109 174L100 161Z" fill="#344955" fill-opacity=".48" stroke="#485963" stroke-width="1"/>
+  <path d="M88 148L103 127L124 117L136 101L157 93L177 94L189 101L209 100L228 113L244 121L255 138L265 145L258 160L242 175L222 189L202 193L188 199L165 191L151 191L132 177L111 170L101 157Z" fill="url(#nivose-13-cleft)" stroke="#53626a" stroke-width="1.05"/>
+  <path d="M90 149L103 155L113 168L134 175L153 189L166 189L188 197L203 191L222 187L241 173L256 159L262 147" stroke="#aeb8b8" stroke-width=".65" opacity=".64"/>
+  <!-- A second, very shallow terrace ends in a fine blade-like lip. -->
+  <path d="M129 129L143 112L163 106L178 108L192 114L210 114L226 126L237 132L247 147L234 160L220 167L205 181L185 184L167 178L156 177L143 165L124 158L116 148Z" fill="#839299" fill-opacity=".34"/>
+  <path d="M116 148L125 156L143 163L157 175L168 176L185 182L205 179L220 165L234 158L247 145" stroke="#4d606d" stroke-width=".9" opacity=".82"/>
+  <path d="M119 147L127 153L145 160L159 172L171 173L185 179L204 176L219 162L232 156" stroke="#b1bbbc" stroke-width=".55" opacity=".56"/>
+  <!-- Short, closely parallel seams describe the exposed thin edge. -->
+  <g stroke="#344955" stroke-width=".68" opacity=".88">
+    <path d="M62 181L80 190L94 191L111 207L135 217L153 229L173 229L192 237L211 231L233 231L257 216L274 195L284 184"/>
+    <path d="M65 187L80 194L94 195L110 211L135 221L153 233L173 233L192 241L211 235L233 235L257 220L269 204"/>
+    <path d="M68 194L81 199L96 202L112 217L136 227L154 239L174 239L192 247L211 241L232 240L253 227"/>
+    <path d="M83 205L96 208L114 224L136 233L154 245M199 247L212 244L229 245L240 235"/>
+  </g>
+  <g stroke="#a8b1b1" stroke-width=".5" opacity=".65">
+    <path d="M69 186L81 192L94 193L109 207M115 212L134 220L153 232L171 232M177 235L192 240L209 234L228 233M239 229L255 218L270 200"/>
+    <path d="M82 200L96 204L112 219M120 225L136 231L155 243M177 241L192 246M211 239L232 238L248 229"/>
+    <path d="M96 155L102 159L112 172L131 179M139 184L151 194L166 194L187 202M204 196L221 192L238 179M249 170L259 159"/>
+  </g>
+  <!-- Silky foliation stays sparse on the broad, dense cleavage planes. -->
+  <g stroke="#4b606d" stroke-width=".55" opacity=".56">
+    <path d="M110 133L122 127L135 122M130 139L149 127L162 122M149 143L168 130L180 126M173 152L192 140L207 134M193 163L212 151L224 144M211 176L226 166L234 159"/>
+    <path d="M102 144L113 136M112 149L128 138M143 156L159 145M155 164L174 151M178 173L196 161M202 120L216 127L223 128M225 133L236 141"/>
+    <path d="M75 169L86 160M82 177L96 167M114 190L125 185M137 203L148 199M160 213L175 205M189 217L201 209M217 213L230 204M243 197L252 188M269 166L276 157"/>
+  </g>
+  <g stroke="#b7bfbe" stroke-width=".5" opacity=".43">
+    <path d="M111 136L122 130L135 125M132 141L149 130L160 125M152 145L169 133L182 128M176 154L194 142L204 138M196 165L213 154L223 147M157 165L173 154M179 176L195 165"/>
+    <path d="M81 171L88 166M118 193L126 189M141 206L150 202M164 216L175 209M192 219L201 213M219 215L229 208M244 201L252 193"/>
+  </g>
+  <!-- Delicate hatch clusters at chipped lips explain density without coarse grains. -->
+  <g stroke="#53616a" stroke-width=".48" opacity=".7">
+    <path d="M105 120L107 125M109 117L111 123M114 114L116 120M137 98L140 102M141 94L144 99M146 91L149 96M163 84L163 90M168 85L168 90M219 97L217 102M224 100L222 105M230 104L229 109M245 114L242 117M249 116L247 120M260 126L256 129M263 130L259 132"/>
+    <path d="M99 177L96 181M102 180L100 184M106 183L104 188M123 196L120 200M128 198L125 203M132 200L130 205M152 213L150 217M157 214L155 219M162 213L160 220M182 221L183 226M186 222L188 227M219 219L219 223M224 217L225 222M228 215L229 221M252 205L255 207M255 201L259 203M258 197L262 199"/>
+  </g>
+  <g stroke="#c3c8c5" stroke-width=".55" opacity=".54">
+    <path d="M150 88L158 86L171 85M195 94L207 94M233 107L240 112M105 130L111 126M138 104L145 100L155 97M179 99L187 104M210 104L220 111M247 129L252 136M114 171L124 174M152 192L164 193M223 190L234 182M274 170L280 174"/>
+  </g>
+  <!-- The detached flake is a thin chipped leaf of rock, with just a dark rim. -->
+  <path d="M214 285L229 275L238 273L251 262L269 257L279 263L292 264L301 274L291 282L282 294L264 299L252 307L235 303L225 296L217 294Z" fill="#4b606c" fill-opacity=".91" stroke="#52616a" stroke-width="1.15"/>
+  <path d="M214 282L229 272L239 270L251 259L269 254L279 260L292 261L301 271L290 279L281 291L264 296L252 304L235 300L225 293L217 291Z" fill="url(#nivose-13-flake)" stroke="#5c6970" stroke-width="1.05"/>
+  <path d="M219 283L230 275L240 273L253 262L268 258M222 290L237 297L251 301L265 293L280 288L289 277" stroke="#b2bdbd" stroke-width=".6" opacity=".65"/>
+  <path d="M230 283L246 276L256 268M243 292L257 282L268 278M264 289L279 279L287 275" stroke="#4b626f" stroke-width=".58" opacity=".67"/>
+  <path d="M233 284L248 277L258 271M247 292L259 284L269 280M269 291L278 285" stroke="#bcc5c2" stroke-width=".48" opacity=".53"/>
+  <g stroke="#4a5e69" stroke-width=".5" opacity=".74"><path d="M228 291L226 293M232 294L231 297M238 297L237 299M246 300L246 302M272 294L273 297M277 292L279 293M287 283L290 284M291 275L294 277M262 258L262 261M266 257L267 260M273 260L272 263"/></g>
+</svg>

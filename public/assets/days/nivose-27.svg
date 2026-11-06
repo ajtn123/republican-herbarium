@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-27-title nivose-27-desc">
+  <title id="nivose-27-title">Plomb — 铅</title>
+  <desc id="nivose-27-desc">A heavy cut sheet of soft lead, dull blue grey beneath a dark oxide skin. Its thick sheared edges are rounded and compressed, with shallow dents in the broad face. One corner is folded back over the sheet in a blunt yielding curve, revealing the weight and malleability of the metal. A small flattened offcut lies separately below. Fine curved engraving and restrained translucent washes describe the subdued surface.</desc>
+  <defs>
+    <linearGradient id="nivose-27-face" x1="103" y1="109" x2="249" y2="257" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#929b9d" stop-opacity=".87"/>
+      <stop offset=".36" stop-color="#7d898e" stop-opacity=".91"/>
+      <stop offset=".74" stop-color="#747e83" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#697277" stop-opacity=".94"/>
+    </linearGradient>
+    <linearGradient id="nivose-27-edge" x1="187" y1="247" x2="195" y2="282" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#929b9b" stop-opacity=".95"/>
+      <stop offset=".34" stop-color="#a1a8a5" stop-opacity=".93"/>
+      <stop offset=".65" stop-color="#7c8584" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#616a6d" stop-opacity=".98"/>
+    </linearGradient>
+    <linearGradient id="nivose-27-left" x1="70" y1="165" x2="115" y2="251" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7b8586" stop-opacity=".93"/>
+      <stop offset=".5" stop-color="#626c70" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#767f7e" stop-opacity=".96"/>
+    </linearGradient>
+    <linearGradient id="nivose-27-fold" x1="242" y1="106" x2="220" y2="167" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#737e83" stop-opacity=".96"/>
+      <stop offset=".25" stop-color="#a1a9a9" stop-opacity=".92"/>
+      <stop offset=".55" stop-color="#8c9699" stop-opacity=".93"/>
+      <stop offset="1" stop-color="#69757b" stop-opacity=".97"/>
+    </linearGradient>
+    <linearGradient id="nivose-27-offcut" x1="56" y1="290" x2="108" y2="307" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8f999a" stop-opacity=".91"/>
+      <stop offset="1" stop-color="#6c777b" stop-opacity=".95"/>
+    </linearGradient>
+  </defs>
+  <!-- A low broad sheet, with a visibly thick and slightly squeezed sheared edge. -->
+  <path d="M68 138C69 131 74 128 81 126L217 88C229 85 238 87 247 95C263 108 271 126 278 148L302 219C305 226 306 234 301 239C295 243 284 246 278 248L135 289C127 291 120 288 116 280L70 155C68 150 67 144 68 138Z" fill="url(#nivose-27-left)" stroke="#555d5e" stroke-width="1.6"/>
+  <path d="M119 267C125 272 130 271 139 269L288 226C294 224 299 222 302 219C305 226 306 234 301 239C296 242 285 246 278 248L135 289C128 291 120 288 116 280Z" fill="url(#nivose-27-edge)" stroke="#596060" stroke-width="1.15"/>
+  <path d="M68 138C69 131 74 128 81 126L217 88C229 85 238 87 247 95C263 108 271 126 278 148L302 219C299 223 293 225 286 227L137 270C129 272 122 272 119 267L70 148C68 144 67 141 68 138Z" fill="url(#nivose-27-face)" stroke="#5d6464" stroke-width="1.4"/>
+  <!-- Thin, uneven oxide washes remain broad; the material is smooth and yielding. -->
+  <path d="M84 137C112 129 144 119 171 114C188 112 196 121 194 133C188 149 161 149 150 162C142 172 149 184 139 188C128 190 116 180 107 173C96 163 87 151 84 137Z" fill="#526168" fill-opacity=".19"/>
+  <path d="M163 171C180 154 205 155 218 167C229 176 246 174 261 168L275 201C263 211 243 212 235 225C223 238 199 241 180 235C167 230 168 217 177 207C184 197 167 188 163 171Z" fill="#4b5c64" fill-opacity=".16"/>
+  <path d="M87 163C98 178 100 196 112 212C121 224 133 227 145 231C153 237 152 250 143 257L128 260C116 240 109 213 101 194Z" fill="#afb2a7" fill-opacity=".12"/>
+  <path d="M167 127C178 117 188 119 198 122L211 130C215 137 205 144 192 145C181 145 173 138 167 127Z" fill="#b1b7b3" fill-opacity=".13"/>
+  <path d="M239 202C250 196 264 194 276 197L284 211C271 214 261 215 251 222C245 226 235 222 235 217C235 211 242 209 239 202Z" fill="#bbc0b8" fill-opacity=".1"/>
+  <!-- A shallow thumb-like compression in the face, and two less definite knocks. -->
+  <path d="M121 166C127 157 142 152 153 155C161 158 162 164 156 169C149 174 134 177 127 173" stroke="#57666b" stroke-width=".9" opacity=".69"/>
+  <path d="M126 168C134 171 145 168 152 164" stroke="#bac0b9" stroke-width=".85" opacity=".57"/>
+  <path d="M127 159C135 155 146 153 153 156M122 163C130 157 139 156 145 156" stroke="#66747a" stroke-width=".5" opacity=".52"/>
+  <path d="M205 225C211 219 222 217 228 219C232 221 231 225 226 227" stroke="#536167" stroke-width=".75" opacity=".62"/>
+  <path d="M211 227C217 228 224 226 227 223M169 204C175 205 182 202 185 198" stroke="#b4bbb5" stroke-width=".65" opacity=".53"/>
+  <path d="M163 201C165 195 174 191 181 192" stroke="#59696f" stroke-width=".72" opacity=".58"/>
+  <!-- The folded corner has a rounded bend rather than a brittle, angular break. -->
+  <path d="M218 94C211 110 204 133 201 151C200 158 201 165 207 169C214 173 228 172 241 170L278 159L276 146C266 117 247 94 229 91Z" fill="#45545c" fill-opacity=".43" stroke="#59646a" stroke-width=".95"/>
+  <path d="M217 89C227 85 235 88 244 95C259 107 270 126 277 146C279 152 280 157 277 160C269 162 256 163 245 165C231 167 218 170 210 166C205 163 205 157 207 148L217 106C220 97 219 92 217 89Z" fill="url(#nivose-27-fold)" stroke="#5c6669" stroke-width="1.3"/>
+  <path d="M217 89C227 95 240 111 250 124C262 140 269 152 277 160" stroke="#69767b" stroke-width="1.1" opacity=".79"/>
+  <path d="M223 91C237 99 251 117 262 136C266 144 270 150 274 154" stroke="#c4c6bb" stroke-width=".95" opacity=".54"/>
+  <path d="M211 149C209 156 209 160 213 162C222 166 239 162 249 161L270 157" stroke="#b7beb9" stroke-width=".8" opacity=".66"/>
+  <path d="M210 166C219 170 234 166 246 165L277 160L278 165C267 169 255 171 244 173C229 175 215 178 207 172C204 170 202 166 202 162" fill="#636f74" fill-opacity=".91" stroke="#505e64" stroke-width=".86"/>
+  <!-- Sparse engraving follows the bending metal, worn skin, and compressed edges. -->
+  <g stroke="#58676c" stroke-width=".55" opacity=".63">
+    <path d="M224 106C233 114 240 123 247 132M222 116C228 122 233 129 237 136M217 133C223 140 227 144 233 146M215 144L220 151M239 151L249 149M253 145L261 148"/>
+    <path d="M88 140C99 137 110 134 120 132M98 144L113 140M133 126L150 121M155 127L162 125M85 151L94 148M100 187L107 199M106 204L114 216M125 230L138 227M135 237L148 233M155 248L172 244M177 239L189 237M193 255L208 251M232 240L248 236M258 225L271 222M273 187L278 199M257 181L265 177"/>
+    <path d="M156 183C166 180 176 176 187 175M172 186L184 182M196 184L210 181M189 208L199 205M132 204L142 201M139 209L152 205M232 194L242 191M251 229L257 227"/>
+  </g>
+  <g stroke="#c2c6bc" stroke-width=".62" opacity=".47">
+    <path d="M78 137L102 130M119 125L139 120M151 117L164 114M76 145C82 159 86 171 92 183M95 189L100 201M113 231L118 243M125 262C130 265 137 263 144 261M153 258L176 251M198 245L215 240M243 231L267 224M279 219L291 215M147 181L160 177M185 166L194 165M195 197L208 193"/>
+  </g>
+  <path d="M126 278C131 281 137 279 145 277L278 239C287 236 295 233 301 230" stroke="#c1c5b9" stroke-width=".85" opacity=".62"/>
+  <path d="M134 285L155 279M165 277L181 272M195 269L216 263M230 259L250 253M264 250L281 244M289 241L298 237" stroke="#505f63" stroke-width=".65" opacity=".81"/>
+  <g stroke="#59686b" stroke-width=".5" opacity=".72">
+    <path d="M133 274L136 281M143 272L146 279M153 269L156 276M163 267L165 273M174 264L176 270M187 260L190 267M201 256L204 263M214 252L217 259M227 248L230 255M239 245L242 251M251 241L254 247M263 237L266 243M277 233L280 239M290 229L292 235"/>
+    <path d="M72 149L76 156M78 165L83 174M85 184L89 193M93 206L98 215M104 235L108 244M112 257L116 266M118 274L122 280"/>
+  </g>
+  <!-- A blunt offcut repeats the thick, soft sheared lip on a smaller scale. -->
+  <path d="M52 288C59 284 69 282 77 279L103 286C110 288 115 291 113 296L108 305C105 309 97 310 89 308L56 300C51 299 49 293 52 288Z" fill="#626f74" fill-opacity=".96" stroke="#596466" stroke-width="1.2"/>
+  <path d="M52 288L77 279C85 280 92 283 101 285C107 286 112 289 113 292C109 296 105 297 101 298L61 291Z" fill="url(#nivose-27-offcut)" stroke="#617074" stroke-width="1"/>
+  <path d="M52 288C56 291 65 292 73 294L101 300C107 300 111 297 113 294L108 305C105 309 97 310 89 308L56 300C52 299 50 294 52 288Z" fill="url(#nivose-27-edge)" stroke="#5b6769" stroke-width=".85"/>
+  <path d="M61 295L91 302C98 304 103 303 107 302M60 286L75 282M81 285L94 288" stroke="#bac0b6" stroke-width=".6" opacity=".59"/>
+  <path d="M62 293L63 299M72 295L74 302M84 298L86 305M97 300L98 306M68 287L77 289M86 291L94 293" stroke="#5a696d" stroke-width=".52" opacity=".7"/>
+</svg>

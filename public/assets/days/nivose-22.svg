@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-22-title nivose-22-desc">
+  <title id="nivose-22-title">Sel — halite naturelle</title>
+  <desc id="nivose-22-desc">An unequal group of translucent ivory rock-salt cubes, with chipped corners, square cleavage terraces and cloudy mineral inclusions. Smaller intergrown blocks gather at the foot of the largest crystal; several detached cubic salt grains lie nearby.</desc>
+  <defs>
+    <linearGradient id="nivose-22-top" x1="135" y1="98" x2="215" y2="165" gradientUnits="userSpaceOnUse"><stop stop-color="#f6f3e9" stop-opacity=".74"/><stop offset=".56" stop-color="#ece9df" stop-opacity=".6"/><stop offset="1" stop-color="#d8d3c6" stop-opacity=".71"/></linearGradient>
+    <linearGradient id="nivose-22-front" x1="126" y1="146" x2="190" y2="244" gradientUnits="userSpaceOnUse"><stop stop-color="#f4f1e7" stop-opacity=".66"/><stop offset=".46" stop-color="#e4e0d5" stop-opacity=".68"/><stop offset="1" stop-color="#c4bdae" stop-opacity=".76"/></linearGradient>
+    <linearGradient id="nivose-22-side" x1="205" y1="129" x2="236" y2="218" gradientUnits="userSpaceOnUse"><stop stop-color="#d7d3c7" stop-opacity=".6"/><stop offset=".58" stop-color="#c9c3b5" stop-opacity=".66"/><stop offset="1" stop-color="#aaa393" stop-opacity=".77"/></linearGradient>
+    <linearGradient id="nivose-22-low" x1="137" y1="208" x2="190" y2="287" gradientUnits="userSpaceOnUse"><stop stop-color="#eeeadf" stop-opacity=".86"/><stop offset=".5" stop-color="#dcd6c8" stop-opacity=".8"/><stop offset="1" stop-color="#bcb3a1" stop-opacity=".82"/></linearGradient>
+    <linearGradient id="nivose-22-small" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#f2eee3" stop-opacity=".84"/><stop offset="1" stop-color="#c8c0ae" stop-opacity=".82"/></linearGradient>
+  </defs>
+
+  <!-- A little salt-stained matrix remains between the lowermost cubes. -->
+  <path d="M85 242L101 235L118 237L127 233L146 239L165 234L185 239L201 235L216 240L233 236L250 246L264 250L264 260L252 266L247 274L231 276L218 282L201 278L187 286L169 282L155 285L139 279L125 280L112 273L98 272L88 263L80 260Z" fill="#b8aa91" fill-opacity=".3" stroke="#a69a83" stroke-width=".85"/>
+  <path d="M84 254L97 252L110 259M118 268L127 263L137 267M160 277L172 274L184 278M232 265L243 259L255 262M249 250L256 252" stroke="#9f9179" stroke-width=".6" opacity=".65"/>
+
+  <!-- The rear companion is partly hidden, set obliquely against the larger cube. -->
+  <g stroke="#a29987" stroke-width="1.05">
+    <path d="M221 156L254 131L285 151L251 177Z" fill="url(#nivose-22-top)"/>
+    <path d="M221 156L251 177L247 223L216 202Z" fill="url(#nivose-22-front)"/>
+    <path d="M251 177L285 151L281 196L247 223Z" fill="url(#nivose-22-side)"/>
+  </g>
+  <path d="M229 155L253 137L276 152M258 144L268 151L259 158M255 181L279 162L276 194L253 212M260 181L274 170L272 185M224 168L244 181L242 206" stroke="#b0a794" stroke-width=".6" opacity=".8"/>
+  <path d="M253 180L250 215M225 157L247 173M257 136L275 148" stroke="#fffdf5" stroke-width=".9" opacity=".8"/>
+  <path d="M278 153L284 151L283 157L279 159Z" fill="#d9d2c3" stroke="#9f9581" stroke-width=".6"/>
+
+  <!-- A large cubic crystal: all three faces retain parallel cleavage directions. -->
+  <path d="M115 135L155 90L159 88L230 104L234 108L193 152Z" fill="url(#nivose-22-top)" stroke="#a39987" stroke-width="1.25"/>
+  <path d="M115 135L193 152L192 235L188 240L119 225L114 220Z" fill="url(#nivose-22-front)" stroke="#9b927f" stroke-width="1.25"/>
+  <path d="M193 152L234 108L235 187L232 193L192 235Z" fill="url(#nivose-22-side)" stroke="#968d7b" stroke-width="1.15"/>
+  <!-- Thin watercolour veils, with cloudy inclusions below the transparent faces. -->
+  <path d="M125 146L181 158L181 210C168 203 160 216 146 205C135 198 145 186 136 176C130 169 132 157 125 146Z" fill="#fffdf6" fill-opacity=".27"/>
+  <path d="M144 162C153 158 164 164 164 172C166 178 177 176 178 184C174 194 164 191 161 185C155 178 144 182 140 174C138 169 139 164 144 162Z" fill="#b7b0a0" fill-opacity=".13"/>
+  <path d="M151 174C154 171 160 174 159 178L154 180L149 178Z" fill="#a99f8a" fill-opacity=".19"/>
+  <path d="M209 153C217 147 226 149 227 158C222 163 226 172 219 178C213 184 211 193 203 195L204 178C210 170 205 164 209 153Z" fill="#9d9583" fill-opacity=".12"/>
+  <path d="M144 118C153 112 161 119 170 117C180 115 186 120 194 121L184 131C176 130 174 124 163 127C154 128 151 121 144 123Z" fill="#fffdf7" fill-opacity=".4"/>
+
+  <!-- Broken square terraces on the top, rather than pointed terminations. -->
+  <g stroke="#b0a794" stroke-width=".62" opacity=".83">
+    <path d="M122 133L159 95L222 110L194 139M129 131L160 101L210 113L192 132M141 128L161 109L196 117L184 130"/>
+    <path d="M128 121L147 125L153 119L170 123L177 116M155 98L166 101M197 104L195 107L213 111M211 123L202 133L194 131L188 138L178 136L172 142"/>
+    <path d="M166 113L177 116L170 123L160 121Z"/>
+  </g>
+  <!-- Rectilinear cleavage steps descend the front face in unequal lengths. -->
+  <g stroke="#a69c87" stroke-width=".65" opacity=".78">
+    <path d="M121 146L120 212L178 225L178 215L186 217M126 153L125 206L169 216M132 171L131 200L154 205L154 195L169 198L169 183"/>
+    <path d="M181 158L180 190L173 189L172 208M121 158L137 162L137 171L149 174M143 218L143 211M158 222L158 218M181 226L181 232L187 233"/>
+    <path d="M198 155L199 219L226 190L226 151M205 151L205 199L219 184L218 164M211 153L211 175L220 165M230 121L230 145L221 155L221 168"/>
+  </g>
+  <path d="M116 140L187 156L187 216M197 153L230 116M120 142L119 179M123 217L145 222M197 226L219 203" stroke="#fffdf6" stroke-width="1" opacity=".77"/>
+  <!-- Small damaged corners and minute negative cubic inclusions. -->
+  <g stroke="#9f9580" stroke-width=".55" opacity=".68">
+    <path d="M155 90L158 95L163 94M229 105L227 111L231 112M115 135L120 139L120 145M188 240L186 235L192 231"/>
+    <path d="M147 187L152 188L152 193L147 192ZM164 169L168 170L168 174L164 173ZM215 184L219 180L219 185L215 189Z"/>
+  </g>
+  <g stroke="#a0947f" stroke-width=".5" opacity=".57">
+    <path d="M122 194L126 198M121 198L127 204M122 203L127 208M169 219L173 225M173 221L178 228M177 222L182 230M225 184L230 180M225 189L231 183M223 195L228 190M209 120L214 116M204 124L209 120M143 112L147 108"/>
+  </g>
+
+  <!-- A smaller cube sits across the near left corner, its corner slightly abraded. -->
+  <g stroke="#a19784" stroke-width="1.1">
+    <path d="M65 188L101 159L106 159L149 177L112 207Z" fill="url(#nivose-22-top)"/>
+    <path d="M65 188L112 207L111 263L70 246L66 240Z" fill="url(#nivose-22-front)"/>
+    <path d="M112 207L149 177L148 231L111 263Z" fill="url(#nivose-22-side)"/>
+  </g>
+  <path d="M73 188L103 165L139 179L112 200M82 186L104 172L126 180L111 192M72 198L72 237L102 249L103 215M78 205L78 232L94 238L95 220M117 211L116 250L140 229L141 194M123 214L123 237L134 228L134 212" stroke="#afa48f" stroke-width=".62" opacity=".8"/>
+  <path d="M71 194L106 209L106 246M117 207L143 185M78 189L102 170" stroke="#fffdf4" stroke-width=".9" opacity=".82"/>
+  <path d="M85 211C94 208 97 215 97 222C93 227 97 235 91 238C86 233 90 227 84 222C81 218 82 214 85 211Z" fill="#a69c87" fill-opacity=".14"/>
+  <path d="M67 233L72 236L72 244M110 254L115 250L115 257M101 160L103 165L108 166M130 190L135 187L135 191L131 194Z" stroke="#9d927d" stroke-width=".58" opacity=".7"/>
+  <path d="M74 239L78 245M78 241L82 247M82 242L87 249M137 229L141 225M137 234L143 228" stroke="#a0927b" stroke-width=".5" opacity=".62"/>
+
+  <!-- The low foreground block has a broad rectangular cleavage flake missing. -->
+  <path d="M143 236L172 211L223 224L241 212L258 217L230 244L211 239L195 253Z" fill="url(#nivose-22-top)" stroke="#a19885" stroke-width="1.05"/>
+  <path d="M143 236L195 253L194 286L145 270L141 266Z" fill="url(#nivose-22-low)" stroke="#9d927e" stroke-width="1.1"/>
+  <path d="M195 253L211 239L230 244L258 217L257 250L229 276L212 272L194 286Z" fill="url(#nivose-22-side)" stroke="#978c76" stroke-width="1.05"/>
+  <path d="M211 239L211 252L230 257L230 244M211 252L198 265M230 257L252 235" stroke="#a69b85" stroke-width=".75"/>
+  <path d="M149 236L173 217L214 228L199 242L178 236L166 246M158 235L174 223L200 230M149 246L149 265L186 277L186 258M156 250L156 260L179 268M202 269L202 276L210 270M237 260L250 248L251 239" stroke="#b0a48c" stroke-width=".62" opacity=".8"/>
+  <path d="M149 241L190 255L190 278M199 254L208 246M216 242L228 246M236 243L251 229" stroke="#fffdf5" stroke-width=".9" opacity=".77"/>
+  <path d="M161 254L166 256L166 261L161 259M180 272L184 273L184 277M217 260L222 261L221 266L217 265" stroke="#a2967f" stroke-width=".55" opacity=".6"/>
+  <path d="M148 265L152 270M152 267L156 272M156 268L160 274M179 277L182 282M183 278L187 284M238 257L243 254M237 262L243 258" stroke="#9b8c73" stroke-width=".5" opacity=".6"/>
+
+  <!-- Loose grains reveal cubic cleavage at a second, smaller scale. -->
+  <g stroke="#a29985" stroke-width=".9">
+    <path d="M63 288L75 277L91 282L80 294Z" fill="url(#nivose-22-top)"/>
+    <path d="M63 288L80 294L80 308L65 302Z" fill="url(#nivose-22-small)"/>
+    <path d="M80 294L91 282L92 296L80 308Z" fill="#c5bdad" fill-opacity=".69"/>
+    <path d="M271 275L283 265L300 272L288 282Z" fill="url(#nivose-22-top)"/>
+    <path d="M271 275L288 282L287 299L273 293Z" fill="url(#nivose-22-small)"/>
+    <path d="M288 282L300 272L299 289L287 299Z" fill="#bfb6a3" fill-opacity=".73"/>
+    <path d="M112 291L119 285L128 288L121 295L122 304L113 301Z" fill="url(#nivose-22-small)"/>
+    <path d="M121 295L128 288L128 297L122 304" fill="#c1b9a7" fill-opacity=".66"/>
+  </g>
+  <g stroke="#b2a690" stroke-width=".55">
+    <path d="M68 288L76 282L84 284M67 293L67 299L76 303M84 296L88 291M276 275L283 270L292 273M275 281L275 290L283 293M291 284L296 280L295 287M115 292L119 294L119 299"/>
+  </g>
+  <path d="M67 290L77 294M275 277L285 282M115 291L120 293" stroke="#fffdf5" stroke-width=".8" opacity=".8"/>
+  <g fill="#e9e3d5" fill-opacity=".8" stroke="#aaa08a" stroke-width=".65">
+    <path d="M246 299L251 295L256 298L253 304L248 304Z"/>
+    <path d="M95 276L99 273L103 276L100 280L96 279Z"/>
+    <path d="M137 307L140 304L145 306L143 311L139 310Z"/>
+  </g>
+</svg>

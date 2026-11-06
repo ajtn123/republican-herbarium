@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-21-title nivose-21-desc">
+  <title id="nivose-21-title">Pierre à plâtre — gypse sélénite</title>
+  <desc id="nivose-21-desc">A few broad, elongated, translucent gypsum blades rise from a small earthy matrix. Their oblique, blunt ends, thin layered edges, pearly flat faces and sparse lengthwise striations show the soft mineral's perfect sheetlike cleavage. Small detached lamellar chips lie beside the specimen.</desc>
+  <defs>
+    <linearGradient id="nivose-21-earth" x1="131" y1="224" x2="195" y2="291" gradientUnits="userSpaceOnUse"><stop stop-color="#c5b9a2" stop-opacity=".72"/><stop offset=".55" stop-color="#ab9b81" stop-opacity=".82"/><stop offset="1" stop-color="#94836b" stop-opacity=".87"/></linearGradient>
+    <linearGradient id="nivose-21-earth-face" x1="179" y1="258" x2="192" y2="291" gradientUnits="userSpaceOnUse"><stop stop-color="#b1a187" stop-opacity=".22"/><stop offset="1" stop-color="#80735f" stop-opacity=".65"/></linearGradient>
+    <linearGradient id="nivose-21-main" x1="118" y1="145" x2="182" y2="140" gradientUnits="userSpaceOnUse"><stop stop-color="#d5d1c2" stop-opacity=".63"/><stop offset=".2" stop-color="#f1eee2" stop-opacity=".76"/><stop offset=".57" stop-color="#fffdf5" stop-opacity=".6"/><stop offset="1" stop-color="#e4e0d2" stop-opacity=".63"/></linearGradient>
+    <linearGradient id="nivose-21-side" x1="184" y1="148" x2="247" y2="171" gradientUnits="userSpaceOnUse"><stop stop-color="#e9e6d9" stop-opacity=".62"/><stop offset=".48" stop-color="#f9f6eb" stop-opacity=".77"/><stop offset="1" stop-color="#d4d0c2" stop-opacity=".6"/></linearGradient>
+    <linearGradient id="nivose-21-left" x1="80" y1="161" x2="138" y2="185" gradientUnits="userSpaceOnUse"><stop stop-color="#e4dfd0" stop-opacity=".69"/><stop offset=".45" stop-color="#faf7ed" stop-opacity=".76"/><stop offset="1" stop-color="#cbc6b7" stop-opacity=".62"/></linearGradient>
+    <linearGradient id="nivose-21-front" x1="151" y1="211" x2="179" y2="251" gradientUnits="userSpaceOnUse"><stop stop-color="#faf8ef" stop-opacity=".79"/><stop offset=".47" stop-color="#ede9dc" stop-opacity=".81"/><stop offset="1" stop-color="#ccc7b7" stop-opacity=".79"/></linearGradient>
+    <linearGradient id="nivose-21-chip" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#f5f1e4" stop-opacity=".78"/><stop offset="1" stop-color="#d7d0bd" stop-opacity=".8"/></linearGradient>
+  </defs>
+
+  <!-- A small friable host is visible between the broad gypsum plates. -->
+  <path d="M91 248L96 236L109 233L118 223L135 226L146 219L165 225L178 220L192 228L208 224L222 233L238 232L247 242L262 245L265 257L278 264L272 276L258 279L250 288L232 286L219 294L202 288L189 292L173 286L157 290L145 282L128 285L118 276L105 276L100 265L88 260Z" fill="url(#nivose-21-earth)" stroke="#887b66" stroke-width="1.25"/>
+  <path d="M91 253L109 250L123 259L141 256L159 265L178 261L196 270L214 263L232 269L249 258L264 258L278 264L272 276L258 279L250 288L232 286L219 294L202 288L189 292L173 286L157 290L145 282L128 285L118 276L105 276L100 265L88 260Z" fill="url(#nivose-21-earth-face)"/>
+  <g stroke="#887b64" stroke-width=".8" opacity=".83">
+    <path d="M101 243L110 241L116 245M107 252L111 262L120 267L128 284M140 257L145 269L141 278M157 265L165 272L172 286M194 269L191 280L189 292M218 263L220 277L232 286M248 260L249 274L258 279M265 261L266 270"/>
+    <path d="M119 232L127 235L132 231M145 227L150 232M177 228L182 232L190 230M232 239L238 243L247 242M115 272L119 270L124 274M153 280L157 277L161 281M205 281L210 278L215 282M258 253L263 255"/>
+  </g>
+  <g stroke="#786f5e" stroke-width=".5" opacity=".68">
+    <path d="M95 253L100 258M99 250L106 257M103 250L110 257M112 263L116 271M116 261L121 269M127 273L131 280M132 271L138 280M147 266L151 274M151 264L156 272M169 272L174 280M174 271L180 280M180 272L184 279M197 277L201 284M202 275L206 282M222 280L227 286M228 277L234 284M236 275L241 282M255 270L261 266M259 273L266 268M267 267L272 264M97 239L101 235M240 235L244 239"/>
+  </g>
+  <g fill="#786d58" fill-opacity=".28" stroke="#8d7f65" stroke-width=".55">
+    <path d="M97 246Q101 242 105 246Q102 251 97 246Z"/><path d="M131 267Q135 263 138 267Q136 272 131 267Z"/><path d="M181 275Q185 271 189 275Q187 279 181 275Z"/><path d="M236 252Q240 248 243 252Q242 257 236 252Z"/>
+  </g>
+
+  <!-- Rear blade: a broad parallel-sided tablet, with an oblique flat end. -->
+  <path d="M73 132L100 113L110 115L150 231L119 250L111 246Z" fill="url(#nivose-21-left)" stroke="#969183" stroke-width="1.05"/>
+  <path d="M100 113L110 115L150 231L142 236Z" fill="#c8c4b6" fill-opacity=".52" stroke="#aaa394" stroke-width=".7"/>
+  <path d="M73 132L100 113L110 115L83 136Z" fill="#f2eee0" fill-opacity=".75" stroke="#a69f8e" stroke-width=".65"/>
+  <path d="M83 136L119 244L142 236M80 137L116 245" stroke="#b2ad9d" stroke-width=".58" opacity=".74"/>
+  <path d="M86 145L114 227M94 139L112 190M116 200L126 229M102 148L125 215" stroke="#bdb8a8" stroke-width=".58" opacity=".7"/>
+  <path d="M86 156L104 144M95 180L111 169M110 224L133 209M112 229L135 214" stroke="#b4ad9c" stroke-width=".58" opacity=".59"/>
+  <path d="M82 140L91 166M105 179L119 219" stroke="#fffdf5" stroke-width="1.3" opacity=".75"/>
+
+  <!-- An unequal second blade shows the large pearly cleavage face in a different plane. -->
+  <path d="M220 112L255 96L263 101L229 244L191 259L186 252Z" fill="url(#nivose-21-side)" stroke="#979182" stroke-width="1.15"/>
+  <path d="M255 96L263 101L229 244L221 247Z" fill="#c8c4b6" fill-opacity=".46" stroke="#a59e8f" stroke-width=".7"/>
+  <path d="M220 112L255 96L263 101L227 118Z" fill="#f4f0e4" fill-opacity=".69" stroke="#aaa393" stroke-width=".66"/>
+  <path d="M227 118L194 253L221 247M222 120L191 249" stroke="#b8b1a0" stroke-width=".58" opacity=".78"/>
+  <path d="M232 125L218 183M237 130L214 224M248 111L237 155M233 177L220 230" stroke="#bcb6a6" stroke-width=".58" opacity=".64"/>
+  <path d="M217 141L250 126M212 162L245 148M199 217L231 204M198 223L229 210" stroke="#b3ac9b" stroke-width=".6" opacity=".58"/>
+  <path d="M224 125L214 166M205 204L198 239M248 111L243 132" stroke="#fffdf7" stroke-width="1.3" opacity=".77"/>
+  <path d="M244 104L248 103L251 105M233 245L230 240" stroke="#a89f8c" stroke-width=".55"/>
+
+  <!-- The principal selenite tablet has broad un-faceted faces and thin stepped laminae. -->
+  <path d="M113 76L155 63L166 69L187 238L145 255L134 249Z" fill="url(#nivose-21-main)" stroke="#928d80" stroke-width="1.2"/>
+  <path d="M155 63L166 69L187 238L178 242L156 77Z" fill="#c6c2b4" fill-opacity=".46" stroke="#9e9888" stroke-width=".7"/>
+  <path d="M113 76L155 63L166 69L123 83Z" fill="#f7f3e7" fill-opacity=".77" stroke="#a19a89" stroke-width=".7"/>
+  <path d="M123 83L145 250L178 242M119 85L140 247" stroke="#b6af9d" stroke-width=".65" opacity=".8"/>
+  <path d="M129 87L147 228M138 91L148 173M151 181L158 237M149 81L156 134M160 153L169 224" stroke="#b8b2a2" stroke-width=".59" opacity=".67"/>
+  <path d="M119 113L158 101M124 153L163 141M134 220L174 205M135 225L175 210" stroke="#b0a996" stroke-width=".62" opacity=".63"/>
+  <path d="M127 118L139 114M146 112L158 108M131 156L143 152M151 149L162 145" stroke="#c7bfad" stroke-width=".48" opacity=".71"/>
+  <path d="M126 88L130 120M137 165L144 216M152 85L155 110" stroke="#fffdf6" stroke-width="1.45" opacity=".8"/>
+  <path d="M134 80L142 77L147 78M142 249L147 247L151 248M172 221L175 239" stroke="#a69e8b" stroke-width=".6" opacity=".75"/>
+  <!-- A slightly lifted, very thin cleavage leaf remains attached along one edge. -->
+  <path d="M137 192L169 181L177 234L146 246Z" fill="#f7f2e5" fill-opacity=".3" stroke="#b4ac99" stroke-width=".62"/>
+  <path d="M139 196L170 185M146 239L175 228" stroke="#bfb7a4" stroke-width=".48" opacity=".64"/>
+
+  <!-- A low oblique blade lies across the bases, exposing its sheetlike broken edge. -->
+  <path d="M100 253L184 180L218 184L225 191L142 269L107 265Z" fill="url(#nivose-21-front)" stroke="#958e7e" stroke-width="1.1"/>
+  <path d="M184 180L218 184L225 191L190 187L107 260L100 253Z" fill="#f6f2e6" fill-opacity=".67" stroke="#a89f8d" stroke-width=".66"/>
+  <path d="M107 260L141 263L225 191L142 269L107 265Z" fill="#c7c1af" fill-opacity=".5" stroke="#a39a87" stroke-width=".65"/>
+  <path d="M111 263L141 266L220 197M115 257L147 259L218 195" stroke="#b3a995" stroke-width=".55" opacity=".8"/>
+  <path d="M124 247L179 199M140 243L191 199M166 234L206 199" stroke="#b4aa97" stroke-width=".56" opacity=".62"/>
+  <path d="M154 207L186 211M141 218L173 222M116 240L149 244" stroke="#b2a893" stroke-width=".57" opacity=".58"/>
+  <path d="M112 251L139 228M176 200L188 190M151 251L180 226" stroke="#fffdf5" stroke-width="1.15" opacity=".8"/>
+  <path d="M141 269L147 270L152 265M105 265L111 269M218 197L221 197L225 192" stroke="#9b927e" stroke-width=".68"/>
+
+  <!-- Small cleaved scales still lodged in the matrix retain thin parallel edges. -->
+  <g fill="url(#nivose-21-chip)" stroke="#a29782" stroke-width=".8">
+    <path d="M234 246L250 233L261 236L247 252L236 251Z"/>
+    <path d="M234 246L247 248L261 236M247 248L247 252" stroke-width=".55"/>
+    <path d="M162 264L177 254L188 256L175 269L165 270Z"/>
+    <path d="M162 264L175 266L188 256M175 266L175 269" stroke-width=".55"/>
+    <path d="M216 275L225 263L237 265L228 279L218 279Z"/>
+    <path d="M216 275L228 276L237 265M228 276L228 279" stroke-width=".55"/>
+  </g>
+  <path d="M242 245L252 237M169 264L179 258M222 273L228 267" stroke="#fffaf0" stroke-width=".75" opacity=".85"/>
+
+  <!-- Loose cleavage pieces are thin overlapping plates, rather than equant crystal gems. -->
+  <g stroke="#9f9581" stroke-width=".85">
+    <path d="M56 290L87 280L108 286L77 300L58 297Z" fill="url(#nivose-21-chip)"/>
+    <path d="M56 290L77 295L108 286L107 291L78 304L58 301L58 297" fill="#cec5b0" fill-opacity=".6"/>
+    <path d="M60 295L78 299L101 291M61 300L79 302" stroke-width=".55"/>
+    <path d="M68 282L87 276L101 280L82 289L69 286Z" fill="#f3eee1" fill-opacity=".81"/>
+    <path d="M69 286L83 291L101 282L101 280M83 289L83 291" stroke-width=".55"/>
+    <path d="M264 300L282 282L305 286L289 306L267 305Z" fill="url(#nivose-21-chip)"/>
+    <path d="M264 300L286 301L305 286L303 292L289 311L267 309L267 305" fill="#cec4ad" fill-opacity=".58"/>
+    <path d="M268 304L288 306L301 292M269 308L288 309" stroke-width=".55"/>
+    <path d="M278 285L290 274L306 277L294 289L280 289Z" fill="#f5f0e3" fill-opacity=".78"/>
+    <path d="M280 289L294 292L306 279L306 277M294 289L294 292" stroke-width=".55"/>
+  </g>
+  <g stroke="#b6aa92" stroke-width=".5" opacity=".73">
+    <path d="M68 290L87 284M81 293L97 287M275 296L285 286M286 298L297 287M284 283L292 278M76 282L84 280"/>
+  </g>
+  <path d="M117 296L122 292L128 294L126 298L120 299Z" fill="#b4a185" fill-opacity=".62" stroke="#9d8d71" stroke-width=".6"/>
+  <path d="M249 300L253 297L258 300L255 303Z" fill="#aa987b" fill-opacity=".64" stroke="#9d8b6e" stroke-width=".6"/>
+</svg>

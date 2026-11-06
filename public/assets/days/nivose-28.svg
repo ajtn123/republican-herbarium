@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-28-title nivose-28-desc">
+  <title id="nivose-28-title">Zinc — 锌</title>
+  <desc id="nivose-28-desc">A solid, brittle specimen of pale bluish silver zinc, with a broad cut surface and a thick angular crystalline fracture. Unequal cleavage-like plates catch restrained silvery light, fine engraved grain follows their different directions, and small chalk-white oxide blooms dull the older edges. A single detached splinter shows the same metal.</desc>
+  <defs>
+    <linearGradient id="nivose-28-mass" x1="103" y1="112" x2="246" y2="257" gradientUnits="userSpaceOnUse"><stop stop-color="#c7d1d3" stop-opacity=".85"/><stop offset=".47" stop-color="#b5c2c8" stop-opacity=".88"/><stop offset="1" stop-color="#89999f" stop-opacity=".94"/></linearGradient>
+    <linearGradient id="nivose-28-cut" x1="152" y1="100" x2="182" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#e0e3df" stop-opacity=".88"/><stop offset=".35" stop-color="#c7d2d4" stop-opacity=".88"/><stop offset=".63" stop-color="#d8dfdd" stop-opacity=".9"/><stop offset="1" stop-color="#b4c3c8" stop-opacity=".95"/></linearGradient>
+    <linearGradient id="nivose-28-front" x1="143" y1="204" x2="173" y2="275" gradientUnits="userSpaceOnUse"><stop stop-color="#c0cdd0" stop-opacity=".86"/><stop offset=".45" stop-color="#9eafb6" stop-opacity=".92"/><stop offset="1" stop-color="#b3bfc1" stop-opacity=".96"/></linearGradient>
+    <linearGradient id="nivose-28-side" x1="258" y1="157" x2="271" y2="245" gradientUnits="userSpaceOnUse"><stop stop-color="#a8b8bf" stop-opacity=".94"/><stop offset=".56" stop-color="#8e9fa7" stop-opacity=".92"/><stop offset="1" stop-color="#b9c5c7" stop-opacity=".91"/></linearGradient>
+    <linearGradient id="nivose-28-chip" x1="94" y1="275" x2="124" y2="305" gradientUnits="userSpaceOnUse"><stop stop-color="#d7dfde" stop-opacity=".92"/><stop offset=".5" stop-color="#b1c0c6" stop-opacity=".94"/><stop offset="1" stop-color="#8d9ea5" stop-opacity=".95"/></linearGradient>
+  </defs>
+
+  <!-- A heavy piece of brittle metal: one cut plane above an irregular crystalline break. -->
+  <path d="M67 175L81 150L102 140L126 112L151 100L183 88L203 95L219 92L251 113L266 134L284 144L295 170L288 191L294 210L279 230L262 236L243 257L210 273L188 268L168 275L141 261L122 263L105 246L91 242L82 224L70 214L66 194Z" fill="url(#nivose-28-mass)" stroke="#7d827f" stroke-width="1.45"/>
+  <path d="M67 175L81 150L102 140L126 112L151 100L183 88L203 95L219 92L251 113L266 134L284 144L281 166L259 176L246 194L222 201L209 219L181 232L157 223L135 226L116 210L95 206L80 188Z" fill="url(#nivose-28-cut)" stroke="#8d9694" stroke-width="1"/>
+  <path d="M67 175L80 188L95 206L116 210L135 226L157 223L181 232L209 219L222 201L226 225L212 244L210 273L188 268L168 275L141 261L122 263L105 246L91 242L82 224L70 214L66 194Z" fill="url(#nivose-28-front)" stroke="#818b8b" stroke-width=".9"/>
+  <path d="M222 201L246 194L259 176L281 166L284 144L295 170L288 191L294 210L279 230L262 236L243 257L210 273L212 244L226 225Z" fill="url(#nivose-28-side)" stroke="#7e898c" stroke-width=".95"/>
+
+  <!-- Broad cold, gently uneven silver washes retain the weight of a cut metallic surface. -->
+  <path d="M87 153L130 118L158 108L183 96L203 103L219 100L246 117L259 137L235 126L206 115L183 114L153 127L117 150L96 172L80 174Z" fill="#f0eee2" fill-opacity=".23"/>
+  <path d="M109 158L155 125L183 115L207 118L245 137L261 151L247 159L215 142L188 133L158 145L123 172L104 190L95 181Z" fill="#b0c0c8" fill-opacity=".24"/>
+  <path d="M116 192L140 171L168 156L191 151L217 163L239 181L222 194L206 211L181 224L160 215L139 218Z" fill="#e7e9e1" fill-opacity=".25"/>
+  <path d="M130 120L151 111L183 99M87 154L104 147L124 124M204 105L217 103L245 120M252 127L261 141" stroke="#f0eee1" stroke-width="1.1" opacity=".8"/>
+
+  <!-- Fine grain on the cut plane, in interrupted domains rather than a rock-like vein network. -->
+  <g stroke="#899797" stroke-width=".48" opacity=".56">
+    <path d="M106 153L128 136M111 155L135 137M119 155L140 139M125 157L144 143M132 157L151 144M138 160L157 147M146 159L164 147M153 159L171 148"/>
+    <path d="M157 119L173 114M161 122L178 116M167 124L183 119M174 126L188 122M180 129L193 125M189 131L199 128"/>
+    <path d="M213 120L222 126M215 125L227 133M218 131L234 142M226 143L241 153M232 151L244 159M238 159L249 166M245 166L254 172"/>
+    <path d="M101 178L108 172M105 182L114 174M110 185L120 178M115 189L126 180M121 193L132 183M127 198L138 187M133 202L144 191M139 206L150 195"/>
+    <path d="M166 181L186 172M169 185L189 176M172 189L192 180M176 192L195 183M181 195L200 187M186 198L204 190M191 201L209 193M196 204L212 197"/>
+  </g>
+  <g stroke="#f2efe3" stroke-width=".57" opacity=".78">
+    <path d="M119 153L137 140M143 158L161 146M165 121L179 117M178 126L189 123M220 131L231 139M237 156L247 163M111 185L123 175M130 200L141 189M172 185L188 178M183 194L198 187M195 201L208 195"/>
+  </g>
+  <path d="M98 163L119 148M147 132L158 126M195 137L211 143M139 183L151 174M197 161L207 166M156 209L166 214M215 183L223 188" stroke="#879592" stroke-width=".55" opacity=".47"/>
+
+  <!-- The fracture exposes unequal flat crystalline grains with sharp, stepped lips. -->
+  <path d="M83 196L96 211L116 214L128 226L114 229L101 222L91 223L84 213Z" fill="#dde3df" fill-opacity=".62" stroke="#899593" stroke-width=".6"/>
+  <path d="M96 211L105 222L114 229M105 222L116 214M101 224L108 237L119 242L128 235L128 226" stroke="#7e8d91" stroke-width=".65"/>
+  <path d="M120 218L135 230L157 227L168 238L151 247L135 243L128 235L138 235Z" fill="#d7e0dd" fill-opacity=".54" stroke="#819194" stroke-width=".66"/>
+  <path d="M139 246L151 248L161 244L171 254L168 269L152 260L140 259L130 250Z" fill="#a4b4bb" fill-opacity=".68" stroke="#7f8c8e" stroke-width=".62"/>
+  <path d="M157 227L181 237L192 230L202 236L195 250L180 254L168 238Z" fill="#dce3de" fill-opacity=".65" stroke="#859193" stroke-width=".64"/>
+  <path d="M180 254L195 250L208 240L207 260L197 267L186 262L171 269L171 255Z" fill="#859ba5" fill-opacity=".42" stroke="#7f8d91" stroke-width=".6"/>
+  <path d="M206 225L218 212L222 221L213 232L212 244L201 249L202 236L192 230Z" fill="#a8b9c1" fill-opacity=".63" stroke="#7d8e94" stroke-width=".62"/>
+  <path d="M239 203L247 198L258 182L266 184L258 204L245 213L237 231L227 238L230 219Z" fill="#dde2dc" fill-opacity=".66" stroke="#819093" stroke-width=".64"/>
+  <path d="M267 173L279 170L286 180L278 195L267 201L258 204L266 184Z" fill="#b9c9cc" fill-opacity=".77" stroke="#7e8c91" stroke-width=".67"/>
+  <path d="M278 195L285 193L289 208L277 217L263 219L258 230L246 235L245 213L258 204L267 201L267 213Z" fill="#9caeb7" fill-opacity=".55" stroke="#7f8d93" stroke-width=".66"/>
+  <path d="M229 240L240 233L246 235L258 230L255 239L241 251L217 264L218 252Z" fill="#d3dedc" fill-opacity=".73" stroke="#839294" stroke-width=".65"/>
+  <path d="M272 219L278 220L272 228L260 232L257 241L244 253L243 247L255 235L258 230L263 219Z" fill="#e0e5dd" fill-opacity=".55"/>
+
+  <!-- Short engraved bundles describe cleavage direction within each grain. -->
+  <g stroke="#77878a" stroke-width=".48" opacity=".7">
+    <path d="M89 206L94 211M91 210L96 215M105 214L112 217M109 220L115 223M113 234L118 237M120 231L124 233M133 230L139 234M137 229L143 233M143 231L148 234M149 230L154 235M133 245L139 250M138 245L144 251M144 248L150 254M151 250L158 258M157 249L164 258M174 244L181 246M177 241L185 243M182 238L190 240M189 237L195 238M176 259L180 264M182 257L187 262M190 255L194 260M199 253L201 259M205 225L211 220M205 231L214 224M206 235L212 231M236 214L241 207M237 219L243 211M239 225L244 219M232 230L235 226M249 204L255 197M252 206L258 198M270 179L276 176M270 184L279 180M268 189L277 185M270 193L279 189M275 204L282 200M274 209L283 205M272 213L282 210M249 222L254 215M251 225L257 217M250 229L255 223M229 248L237 244M229 253L238 248M234 254L243 248M246 244L252 239"/>
+  </g>
+  <g stroke="#f2eee1" stroke-width=".7" opacity=".82">
+    <path d="M83 196L96 209L115 212M121 219L135 227L155 225M160 228L181 234L191 228M132 244L139 243L150 246M171 254L180 252L194 248M205 226L217 214M239 202L246 196L258 180M269 174L279 172L284 178M260 204L267 201M245 234L257 228M230 240L240 235M220 262L238 253M273 219L279 219"/>
+  </g>
+
+  <!-- Thin, local oxide bloom lies over older edges without hiding the metal beneath. -->
+  <path d="M147 102L158 98L165 99L174 94L183 92L190 96L180 100L173 102L166 100L157 105L149 108L141 109Z" fill="#f1eee0" fill-opacity=".68"/>
+  <path d="M78 183L85 191L88 202L95 208L97 214L90 211L86 205L83 204L82 196L76 191Z" fill="#eeeede" fill-opacity=".58"/>
+  <path d="M127 250L135 254L144 254L150 260L160 265L166 270L157 269L148 264L140 263L134 258L128 259L122 254Z" fill="#e9e9dc" fill-opacity=".62"/>
+  <path d="M278 149L284 152L288 165L285 175L282 167L278 164L280 158Z" fill="#e6e8dc" fill-opacity=".59"/>
+  <g stroke="#b4bcb1" stroke-width=".46" opacity=".69">
+    <path d="M150 105l4-2M159 102l3-1M173 99l3-2M181 96l3 1M80 189l2 3M85 197l2 3M90 206l3 3M131 254l3 2M142 258l4 1M151 263l4 2M159 267l3 1M282 155l2 5M282 163l2 3"/>
+  </g>
+
+  <!-- A detached angular splinter repeats the zinc fracture, at a smaller scale. -->
+  <path d="M79 284L95 272L110 275L121 286L135 290L128 306L112 310L101 303L88 301Z" fill="url(#nivose-28-chip)" stroke="#808b8a" stroke-width="1.05"/>
+  <path d="M79 284L95 272L110 275L121 286L107 286L96 294L87 291Z" fill="#d9e1de" fill-opacity=".77" stroke="#8a9795" stroke-width=".65"/>
+  <path d="M96 294L107 286L121 286L135 290L122 294L116 304L112 310L101 303L88 301L87 291Z" fill="#9eafb7" fill-opacity=".54" stroke="#7f8d91" stroke-width=".6"/>
+  <path d="M97 276L106 278L115 285M82 284L88 289L96 291M107 288L120 288M115 303L122 295L131 292" stroke="#efeddf" stroke-width=".75" opacity=".85"/>
+  <g stroke="#7c8c8e" stroke-width=".46" opacity=".71"><path d="M91 283L97 278M94 285L102 279M99 285L106 281M103 294L108 291M105 298L112 293M110 301L114 297M120 299L125 296M92 296L96 300M97 295L102 301"/></g>
+  <path d="M86 292L89 296L93 299L100 301L103 305L95 302L88 301Z" fill="#e7e8da" fill-opacity=".64"/>
+</svg>

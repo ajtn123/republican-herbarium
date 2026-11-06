@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="nivose-26-title nivose-26-desc">
+  <title id="nivose-26-title">Étain — Tin</title>
+  <desc id="nivose-26-desc">A small rounded cast button of pale silvery-white tin rests beside a narrow strip of the same soft metal, bent into a loose, open curve. The low cast button has an uneven cooled rim, shallow contraction wrinkles and a small sunken casting mark. Broad warm silver washes, very fine curved engraving and the thin turned edge of the pliant ribbon describe the modest lustre and malleability of tin.</desc>
+  <defs>
+    <linearGradient id="nivose-26-button" x1="91" y1="176" x2="168" y2="258" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e9e8dc" stop-opacity=".84"/><stop offset=".35" stop-color="#f0eee3" stop-opacity=".85"/><stop offset=".7" stop-color="#d5d4cc" stop-opacity=".88"/><stop offset="1" stop-color="#c0c1b9" stop-opacity=".89"/>
+    </linearGradient>
+    <linearGradient id="nivose-26-rim" x1="129" y1="225" x2="132" y2="283" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d5d5cd" stop-opacity=".86"/><stop offset=".53" stop-color="#c2c2b9" stop-opacity=".9"/><stop offset="1" stop-color="#b2b3a9" stop-opacity=".88"/>
+    </linearGradient>
+    <linearGradient id="nivose-26-ribbon" x1="247" y1="93" x2="285" y2="255" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e5e4dc" stop-opacity=".88"/><stop offset=".2" stop-color="#f0eee2" stop-opacity=".9"/><stop offset=".39" stop-color="#cecec5" stop-opacity=".88"/><stop offset=".58" stop-color="#e7e5dc" stop-opacity=".86"/><stop offset=".8" stop-color="#f0eee2" stop-opacity=".88"/><stop offset="1" stop-color="#cdcec4" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="nivose-26-turn" x1="269" y1="125" x2="303" y2="148" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#bdbfb5" stop-opacity=".8"/><stop offset=".55" stop-color="#deded2" stop-opacity=".87"/><stop offset="1" stop-color="#c9cbc0" stop-opacity=".88"/>
+    </linearGradient>
+  </defs>
+  <!-- A hand-bent strip, with broad bends and a thin turned edge rather than thick folds. -->
+  <path d="M247 87C263 92 281 103 294 117C306 130 309 141 303 152C296 164 278 171 264 183C251 194 250 207 252 223C254 244 248 259 232 273L216 258C228 246 232 236 230 221C227 199 232 180 247 166C258 155 275 148 279 139C283 130 271 118 258 109L237 98Z" fill="url(#nivose-26-ribbon)" stroke="#8a8c81" stroke-width="1.35"/>
+  <!-- Only a slender thickness is visible along the outward curve. -->
+  <path d="M294 117C306 130 309 141 303 152C296 164 278 171 264 183C251 194 250 207 252 223C254 244 248 259 232 273L231 276C248 262 257 246 255 224C253 209 253 197 266 186C280 174 298 167 306 154C312 142 309 130 296 117Z" fill="#b9bdb1" fill-opacity=".78" stroke="#8d9184" stroke-width=".85"/>
+  <path d="M216 258L232 273L231 276L215 261Z" fill="#c4c7ba" fill-opacity=".83" stroke="#8c8f81" stroke-width=".75"/>
+  <path d="M279 139C285 131 275 120 264 112C280 119 293 128 299 138C303 145 299 152 295 157C290 162 284 166 276 170C285 159 285 147 279 139Z" fill="url(#nivose-26-turn)" opacity=".56"/>
+  <!-- The pale central wash stays soft, without a mirror-like reflection. -->
+  <path d="M244 96C257 100 271 108 283 119C288 123 292 128 294 132C282 120 271 115 257 107L242 100Z" fill="#f7f3e8" fill-opacity=".54"/>
+  <path d="M240 186C235 197 235 207 237 220C239 239 234 248 224 260L229 265C241 252 245 241 243 223C241 208 241 197 248 185C253 177 263 169 269 166C255 172 247 178 240 186Z" fill="#f7f4e7" fill-opacity=".45"/>
+  <g stroke="#9a9d90" stroke-width=".62" opacity=".7">
+    <path d="M244 97C257 102 268 109 276 117M280 120C286 125 289 129 290 133M294 139C297 146 292 153 287 158M272 169C258 177 246 190 244 201M243 207C243 218 246 228 244 239M242 246C239 253 234 259 230 263"/>
+    <path d="M249 91L245 97M255 94L251 100M261 97L258 103M267 101L264 107M273 105L270 111M279 110L276 115M295 129L299 134M297 136L302 141M294 151L298 153M288 158L292 161M280 164L284 166M255 185L259 188M252 192L256 195M249 201L252 203M249 212L252 214M250 222L253 225M248 239L252 241M245 248L249 249M239 259L243 261"/>
+  </g>
+  <g stroke="#f6f2e6" stroke-width=".7" opacity=".82">
+    <path d="M239 98C250 103 260 110 268 116M290 123C296 129 301 137 300 143M265 176C250 187 247 195 247 209M247 217C250 234 246 248 236 260M220 260L231 270"/>
+  </g>
+  <!-- A low cast button has an irregular softened circumference and a shallow edge. -->
+  <path d="M53 218C54 201 74 187 97 181C124 173 155 175 180 185C202 193 216 206 217 220L216 233C213 254 184 272 152 279C117 285 82 277 65 262C55 254 51 246 52 237Z" fill="url(#nivose-26-rim)" stroke="#8d9082" stroke-width="1.4"/>
+  <path d="M53 218C55 201 74 187 97 181C123 174 155 175 180 185C202 193 216 206 217 220C218 237 200 251 176 259C150 268 119 269 92 261C67 254 50 236 53 218Z" fill="url(#nivose-26-button)" stroke="#919286" stroke-width="1.35"/>
+  <!-- Broad uneven translucent cooling washes give the surface its soft silver tone. -->
+  <path d="M68 214C79 198 106 187 133 188C153 188 169 192 183 200C159 196 147 199 128 197C104 195 88 207 68 214Z" fill="#f9f5e9" fill-opacity=".46"/>
+  <path d="M68 233C87 249 118 252 143 248C171 244 188 233 208 227C201 242 181 252 160 257C125 265 88 256 68 242Z" fill="#c8ccbf" fill-opacity=".22"/>
+  <path d="M101 213C111 203 131 201 145 205C155 207 163 211 168 217C155 214 147 215 140 220C129 225 110 221 101 213Z" fill="#cfd1c5" fill-opacity=".26"/>
+  <!-- A small casting sink and shallow contraction rings remain visibly unpolished. -->
+  <path d="M118 216C123 211 133 209 141 212C145 213 147 216 145 219C142 223 129 224 122 221C119 220 117 218 118 216Z" fill="#c6c9bc" fill-opacity=".42" stroke="#a0a295" stroke-width=".68"/>
+  <path d="M122 216C126 214 133 214 138 215M123 220C130 222 138 221 142 219" stroke="#b4b7a9" stroke-width=".6"/>
+  <path d="M109 214C111 208 121 205 130 205M145 207C154 209 159 213 159 218M155 225C145 231 130 233 116 228M108 224C104 222 102 219 102 217" stroke="#a3a79a" stroke-width=".65" opacity=".68"/>
+  <path d="M100 207C109 199 123 197 136 199M151 202C166 205 175 214 174 223M166 232C157 238 142 240 129 239M115 238C104 236 96 230 93 224" stroke="#b8bbae" stroke-width=".57" opacity=".7"/>
+  <!-- Short fine engraving describes the cooled lip and its slight casting wrinkles. -->
+  <g stroke="#999d8e" stroke-width=".6" opacity=".74">
+    <path d="M59 217C62 207 71 200 82 195M59 226C61 237 68 243 78 248M87 253C101 259 114 261 127 261M141 262C159 261 176 256 189 249M199 243C208 237 212 229 212 221M182 190C193 194 202 201 207 207M100 183C116 179 133 179 149 181"/>
+    <path d="M57 224L63 226M59 231L66 233M62 238L70 239M67 245L75 245M75 251L82 250M86 256L91 253M98 260L103 256M111 262L115 258M124 264L127 260M139 264L140 261M153 263L153 259M167 259L165 256M180 255L177 252M191 250L188 247M201 244L198 241M209 235L205 234M213 226L209 227M211 215L207 216M205 205L201 208M194 198L191 201M180 191L178 194M164 184L163 188M148 181L148 185M129 179L130 183M111 180L113 184M92 185L95 189M77 192L81 196M65 202L69 205"/>
+    <path d="M58 244L63 250M64 251L68 256M73 259L78 264M84 265L88 270M97 270L101 274M110 273L113 277M125 275L128 279M141 275L143 278M155 273L158 277M170 270L173 273M184 265L188 267M197 258L201 260M207 248L211 249M213 239L216 239"/>
+  </g>
+  <g stroke="#faf6e9" stroke-width=".78" opacity=".8">
+    <path d="M65 210C76 197 96 189 115 187M126 185C143 184 159 187 171 191M59 220C58 228 63 237 69 242M89 252C106 259 122 260 139 259M159 256C175 253 187 248 197 240M77 263C94 273 117 277 138 276"/>
+    <path d="M113 213C118 207 130 205 140 208M119 226C133 231 147 227 153 223" stroke-width=".6" opacity=".74"/>
+  </g>
+  <!-- Sparse shallow scuffs distinguish raw casting from a finished polished object. -->
+  <g stroke="#adb1a2" stroke-width=".5" opacity=".65">
+    <path d="M81 215C86 210 91 207 97 205M86 220L93 217M90 224L98 222M153 194L161 197M170 202L178 206M179 213L187 217M173 239L184 233M158 244L165 242M94 241L102 244M107 246L115 247M72 226L78 231M194 220L199 222"/>
+  </g>
+</svg>
