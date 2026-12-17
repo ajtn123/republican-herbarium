@@ -1,0 +1,59 @@
+---
+import data from '../data/calendar.json';
+import { dayArtwork } from '../lib/day-art';
+// Only what the browser cannot infer: day illustrations that do not follow
+// the /assets/days/<slug>.svg pattern, and the month accents.
+const unusualArt: Record<number, string | null> = {};
+data.days.forEach((d, i) => {
+  const asset = dayArtwork[d.slug]?.asset ?? null;
+  if (asset !== `/assets/days/${d.slug}.svg`) unusualArt[i] = asset;
+});
+const colors = data.months.map(m => m.color);
+---
+<section class="today-plate" id="today-plate" aria-labelledby="today-name" data-art={JSON.stringify(unusualArt)} data-colors={JSON.stringify(colors)}>
+  <a class="today-mount" id="today-mount" href="/atlas/" tabindex="-1" aria-hidden="true" hidden><img id="today-art" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'/%3E" width="360" height="360" alt="" decoding="async"/></a>
+  <div class="today-name-block">
+    <p class="today-kicker">今日之名</p>
+    <h2 id="today-name">让此刻拥有另一个名字</h2>
+    <p class="today-fr" id="today-fr" lang="fr" hidden></p>
+    <a class="text-link" id="today-link" href="/atlas/">查看每日图谱</a>
+  </div>
+  <div class="today-date">
+    <p class="today-date-line" id="republican-date">共和历的今天</p>
+    <p id="today-decade"></p>
+    <a href="/method/">时钟与日期的换算依据 →</a>
+  </div>
+</section>
+<script>
+import {fromGregorian,roman} from '../lib/calendar';
+import data from '../data/client-calendar.json';
+const pad=(n:number)=>String(n).padStart(2,'0');
+const plate=document.querySelector<HTMLElement>('#today-plate')!;
+const unusual:Record<string,string|null>=JSON.parse(plate.dataset.art||'{}');
+const colors:string[]=JSON.parse(plate.dataset.colors||'[]');
+const $=<T extends HTMLElement>(id:string)=>document.querySelector<T>('#'+id)!;
+let shown='';
+function render(){
+  const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  const key=`${p.year}-${p.month}-${p.day}`;if(key===shown)return;shown=key;
+  const r=fromGregorian(new Date(Date.UTC(Number(p.year),Number(p.month)-1,Number(p.day))));
+  let zh:string,fr:string,href:string,art:string|null,date:string,decade:string,color:string;
+  if(r.festival){
+    const f=data.festivals[r.day-1];
+    zh=`${f.zh}节`;fr=f.fr;href=`/festivals/${f.slug}/`;art=`/assets/festivals/${f.slug}.svg`;
+    date=`共和 ${roman(r.year)} 年 · 补充日`;decade=`第 ${r.day} 个补充日`;color='#8b7451';
+  }else{
+    const v=data.days[r.ordinal],m=data.months[r.month-1],slug=`${m.slug}-${pad(r.day)}`;
+    zh=v.zh;fr=v.fr;href=`/days/${slug}/`;art=r.ordinal in unusual?unusual[r.ordinal]:`/assets/days/${slug}.svg`;
+    date=`共和 ${roman(r.year)} 年 · ${m.zh} ${r.day} 日`;decade=`第 ${Math.ceil(r.day/10)} 旬 · ${data.weekdays[(r.day-1)%10]}`;color=colors[r.month-1];
+  }
+  plate.style.setProperty('--accent',color);
+  $('today-name').textContent=zh;
+  const frEl=$('today-fr');frEl.textContent=fr;frEl.hidden=false;
+  const link=$<HTMLAnchorElement>('today-link');link.textContent='读今天的日名';link.href=href;
+  $('republican-date').textContent=date;$('today-decade').textContent=decade;
+  const mount=$<HTMLAnchorElement>('today-mount');mount.href=href;
+  if(art){$<HTMLImageElement>('today-art').src=art;mount.hidden=false;plate.classList.add('has-art')}else{mount.hidden=true;plate.classList.remove('has-art')}
+}
+render();setInterval(render,60000);
+</script>

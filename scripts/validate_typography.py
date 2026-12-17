@@ -9,7 +9,7 @@ font=root/'dist'/manifest['file']
 assert hashlib.sha256(font.read_bytes()).hexdigest()==manifest['sha256'],'Font coverage manifest does not match shipped asset'
 coverage=set(manifest['codepoints'])
 VOID={'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
-SERIF_CLASSES={'brand','root-line','dialog-top','today-strip'}
+SERIF_CLASSES={'brand','root-line','dialog-top','today-date-line'}
 class SerifText(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
